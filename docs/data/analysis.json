@@ -392,20 +392,20 @@
   },
   "by_entity_type": {
     "SL": {
-      "sum": 14759412.72,
-      "count": 3943
+      "sum": 14790606.91,
+      "count": 3961
     },
     "Autónomo": {
-      "sum": 4934085.14,
-      "count": 1883
+      "sum": 4956849.27,
+      "count": 1895
     },
     "SA": {
       "sum": 1767428.35,
       "count": 529
     },
     "Asociación": {
-      "sum": 995970.99,
-      "count": 354
+      "sum": 997025.99,
+      "count": 355
     },
     "UTE": {
       "sum": 329405.37,
@@ -416,8 +416,8 @@
       "count": 105
     },
     "Desconocido": {
-      "sum": 236873.9,
-      "count": 86
+      "sum": 181860.58000000002,
+      "count": 55
     },
     "Sociedad Civil": {
       "sum": 173389.94,
