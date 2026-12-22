@@ -190,7 +190,7 @@ function miniTableHeaders(cif) {
     const { key: sk, order: so } = contractorSortState[cif] || { key: 'fecha_adjudicacion', order: 'desc' };
     const ind = k => sk === k ? (so === 'asc' ? ' ↑' : ' ↓') : '';
     const th = (label, k, cls = '') =>
-        `<th class="sortable-mini${cls}" onclick="sortContractorBy('${cif}', '${k}')">${label}${ind(k)}</th>`;
+        `<th class="sortable-mini${cls}" data-cif="${esc(cif)}" data-key="${k}" onclick="sortContractorBy(this.dataset.cif, this.dataset.key)">${label}${ind(k)}</th>`;
     return `<tr>
         ${th('Fecha', 'fecha_adjudicacion')}
         ${th('Objeto', 'objeto')}
@@ -205,10 +205,10 @@ function miniTableRows(contratos, cif) {
     return sortedContratos(contratos, cif).map(contract => `
         <tr>
             <td class="text-muted" style="white-space:nowrap">${formatDate(contract.fecha_adjudicacion)}</td>
-            <td>${contract.objeto}</td>
-            <td class="text-muted">${contract.area || '—'}</td>
-            <td>${contract.tipo_contrato_limpio ? `<small class="tipo-tag ${contract.tipo_contrato_limpio.toLowerCase()}">${contract.tipo_contrato_limpio}</small>` : '—'}</td>
-            <td class="text-muted">${contract.expediente || '---'}</td>
+            <td>${esc(contract.objeto)}</td>
+            <td class="text-muted">${esc(contract.area || '—')}</td>
+            <td>${contract.tipo_contrato_limpio ? `<small class="tipo-tag ${esc(contract.tipo_contrato_limpio.toLowerCase())}">${esc(contract.tipo_contrato_limpio)}</small>` : '—'}</td>
+            <td class="text-muted">${esc(contract.expediente || '---')}</td>
             <td class="text-right"><strong>${formatCurrency(contract.importe)}</strong></td>
         </tr>
     `).join('');
@@ -237,20 +237,20 @@ window.sortContractorBy = (cif, key) => {
 function renderContractors() {
     const container = document.getElementById('contractorsList');
     container.innerHTML = filteredContractors.map((c, idx) => `
-        <div class="contractor-card" id="contractor-${c.cif}">
-            <div class="contractor-header" onclick="toggleContractor('${c.cif}')">
+        <div class="contractor-card" id="contractor-${esc(c.cif)}">
+            <div class="contractor-header" data-cif="${esc(c.cif)}" onclick="toggleContractor(this.dataset.cif)">
                 <div class="contractor-main-info">
                     <div class="contractor-rank">#${idx + 1}</div>
                     <div class="contractor-details">
                         <h3>
-                            ${c.nombre || 'Desconocido'}
-                            ${c.tipo_entidad && c.tipo_entidad !== 'Desconocido' ? `<span class="entity-type type-${getEntityClass(c.tipo_entidad)}" style="margin-left:.5rem;vertical-align:middle">${c.tipo_entidad}</span>` : ''}
+                            ${esc(c.nombre || 'Desconocido')}
+                            ${c.tipo_entidad && c.tipo_entidad !== 'Desconocido' ? `<span class="entity-type type-${getEntityClass(c.tipo_entidad)}" style="margin-left:.5rem;vertical-align:middle">${esc(c.tipo_entidad)}</span>` : ''}
                         </h3>
                         <div class="contractor-meta">
-                            <span><i data-lucide="hash" style="width:12px"></i> ${c.cif}</span>
-                            <span><i data-lucide="map-pin" style="width:12px"></i> ${c.direccion || 'No disponible'}</span>
-                            ${c.sector ? `<span class="badge-sector"><i data-lucide="tag" style="width:11px"></i> ${c.sector}</span>` : ''}
-                            ${c.fecha_constitucion ? `<span class="badge-meta">${c.fecha_constitucion}</span>` : ''}
+                            <span><i data-lucide="hash" style="width:12px"></i> ${esc(c.cif)}</span>
+                            <span><i data-lucide="map-pin" style="width:12px"></i> ${esc(c.direccion || 'No disponible')}</span>
+                            ${c.sector ? `<span class="badge-sector"><i data-lucide="tag" style="width:11px"></i> ${esc(c.sector)}</span>` : ''}
+                            ${c.fecha_constitucion ? `<span class="badge-meta">${esc(c.fecha_constitucion)}</span>` : ''}
                             ${c.estado_registral === 'BAJA' ? `<span class="badge-baja">BAJA</span>` : ''}
                         </div>
                     </div>
@@ -265,18 +265,18 @@ function renderContractors() {
             </div>
             <div class="contractor-expanded">
                 <div class="expanded-content">
-                    <div class="contractor-mini-charts" id="mc-wrap-${c.cif}">
+                    <div class="contractor-mini-charts" id="mc-wrap-${esc(c.cif)}">
                         <div class="mini-chart-wrap">
                             <div class="mini-chart-label">Gasto por año</div>
-                            <div class="mini-chart-canvas-box"><canvas id="mc-year-${c.cif}"></canvas></div>
+                            <div class="mini-chart-canvas-box"><canvas id="mc-year-${esc(c.cif)}"></canvas></div>
                         </div>
                         <div class="mini-chart-wrap">
                             <div class="mini-chart-label">Gasto por área</div>
-                            <div class="mini-chart-canvas-box"><canvas id="mc-area-${c.cif}"></canvas></div>
+                            <div class="mini-chart-canvas-box"><canvas id="mc-area-${esc(c.cif)}"></canvas></div>
                         </div>
                         <div class="mini-chart-wrap">
                             <div class="mini-chart-label">Gasto por tipo</div>
-                            <div class="mini-chart-canvas-box"><canvas id="mc-tipo-${c.cif}"></canvas></div>
+                            <div class="mini-chart-canvas-box"><canvas id="mc-tipo-${esc(c.cif)}"></canvas></div>
                         </div>
                     </div>
                     <table class="mini-contracts-table">
@@ -778,20 +778,20 @@ function renderTable() {
     body.innerHTML = pageData.map(c => `
         <tr>
             <td class="text-muted" style="width: 100px">${formatDate(c.fecha_adjudicacion)}</td>
-            <td style="width: 25%"><strong>${c.adjudicatario_unificado || c.adjudicatario || '---'}</strong></td>
+            <td style="width: 25%"><strong>${esc(c.adjudicatario_unificado || c.adjudicatario || '---')}</strong></td>
             <td class="hide-mobile" style="width: 90px">
                 <div class="nif-cell">
-                    <span class="nif-tag">${c.cif || '---'}</span>
-                    ${c.tipo_entidad && c.tipo_entidad !== 'Desconocido' ? `<span class="entity-type type-${getEntityClass(c.tipo_entidad)}">${c.tipo_entidad}</span>` : ''}
+                    <span class="nif-tag">${esc(c.cif || '---')}</span>
+                    ${c.tipo_entidad && c.tipo_entidad !== 'Desconocido' ? `<span class="entity-type type-${getEntityClass(c.tipo_entidad)}">${esc(c.tipo_entidad)}</span>` : ''}
                 </div>
             </td>
             <td style="width: 40%">
                 <div class="objeto-cell">
-                    ${c.objeto}
-                    <small class="tipo-tag ${c.tipo_contrato_limpio ? c.tipo_contrato_limpio.toLowerCase() : 'otros'}">${c.tipo_contrato_limpio || 'Otros'}</small>
+                    ${esc(c.objeto)}
+                    <small class="tipo-tag ${esc((c.tipo_contrato_limpio || 'Otros').toLowerCase())}">${esc(c.tipo_contrato_limpio || 'Otros')}</small>
                 </div>
             </td>
-            <td style="width: 150px"><span class="area-badge">${c.area || 'N/A'}</span></td>
+            <td style="width: 150px"><span class="area-badge">${esc(c.area || 'N/A')}</span></td>
             <td class="text-right" style="width: 110px"><strong>${formatCurrency(c.importe)}</strong></td>
         </tr>
     `).join('');
@@ -1155,6 +1155,14 @@ function setupSearch() {
 
 
 // ── 5. Utilidades ────────────────────────────────────────────
+
+// Escapa un valor para insertarlo en innerHTML o en un atributo entre comillas.
+// Obligatorio en todo dato externo (Excel municipal, apiempresas.es). No sirve dentro
+// del código de un onclick: ahí el valor se pasa por data-* y se lee con this.dataset.
+const HTML_ESCAPES = { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' };
+function esc(val) {
+    return String(val ?? '').replace(/[&<>"']/g, ch => HTML_ESCAPES[ch]);
+}
 
 function downloadCSV() {
     const headers = ['Fecha', 'Adjudicatario', 'NIF', 'Tipo entidad', 'Objeto', 'Área', 'Tipo contrato', 'Importe (€)', 'Expediente'];
