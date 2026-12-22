@@ -10,17 +10,22 @@ Reglas de enmascaramiento (solo para tipo_entidad == 'Autónomo'):
               Si el valor es None, vacío o 'No disponible', se deja como está.
   - cif/nif:  se sustituyen las posiciones 3ª, 4ª, 5ª y 6ª (base-1) por '****'
               Ejemplo: '12345678A' → '12****78A'
+
+Además, y sea cual sea el tipo_entidad, todo NIF/NIE de persona física que aparezca
+dentro de un texto (adjudicatario, objeto…) se enmascara antes de escribir el fichero.
 """
 import json
 import os
-import shutil
+import re
 from datetime import datetime
 from pathlib import Path
+
+from process_data import validate_spanish_id
 
 PROCESSED_DIR = Path('data/processed')
 PUBLIC_DIR    = Path('docs/data')
 
-# Ficheros sin datos personales: copia directa
+# Ficheros sin campos personales propios: solo se enmascaran NIF incrustados en textos
 COPY_AS_IS = [
     'analysis.json',
     'audit_summary.json',
@@ -35,6 +40,36 @@ def mask_nif(nif: str) -> str:
         return nif
     end = min(6, len(nif))
     return nif[:2] + '*' * (end - 2) + nif[6:]
+
+
+# DNI (7-8 cifras, con o sin puntos) o NIE seguido de su letra de control
+RE_NIF_EN_TEXTO = re.compile(
+    r'(?<![A-Z0-9*])(\d{1,2}\.?\d{3}\.?\d{3}|[XYZ][ .\-]?\d{7})[ .\-]{0,2}([A-Z])(?![A-Z0-9])',
+    re.IGNORECASE,
+)
+
+
+def mask_nifs_in_text(text):
+    """Enmascara los NIF/NIE válidos de persona física incrustados en un texto libre."""
+    if not text:
+        return text
+
+    def _mask(m):
+        nif = re.sub(r'[^A-Z0-9]', '', (m.group(1) + m.group(2)).upper()).zfill(9)
+        return mask_nif(nif) if validate_spanish_id(nif)[0] else m.group(0)
+
+    return RE_NIF_EN_TEXTO.sub(_mask, text)
+
+
+def mask_nifs(data):
+    """Aplica mask_nifs_in_text a todos los textos (y claves) de una estructura JSON."""
+    if isinstance(data, str):
+        return mask_nifs_in_text(data)
+    if isinstance(data, list):
+        return [mask_nifs(v) for v in data]
+    if isinstance(data, dict):
+        return {mask_nifs(k): mask_nifs(v) for k, v in data.items()}
+    return data
 
 
 def mask_direccion(direccion) -> str:
@@ -64,6 +99,11 @@ def load_json(path: Path):
 def save_json(path: Path, data):
     with open(path, 'w', encoding='utf-8') as f:
         json.dump(data, f, indent=2, ensure_ascii=False)
+
+
+def save_public(fname: str, data):
+    """Única vía de escritura a docs/data/: garantiza que no sale ningún NIF en claro."""
+    save_json(PUBLIC_DIR / fname, mask_nifs(data))
 
 
 ENRICHED_CACHE = Path('data/enriched/companies_cache.json')
@@ -214,11 +254,11 @@ def _update_sitemap(analysis_path: Path) -> None:
 def publish():
     PUBLIC_DIR.mkdir(parents=True, exist_ok=True)
 
-    # --- Copia directa (sin datos personales) ---
+    # --- Sin campos personales propios ---
     for fname in COPY_AS_IS:
         src = PROCESSED_DIR / fname
         if src.exists():
-            shutil.copy2(src, PUBLIC_DIR / fname)
+            save_public(fname, load_json(src))
             print(f'  copiado  {fname}')
         else:
             print(f'  omitido  {fname} (no existe)')
@@ -234,7 +274,7 @@ def publish():
             if r.get('tipo_entidad') == 'Autónomo' and r.get('cif'):
                 r['cif'] = mask_nif(r['cif'])
             masked.append(r)
-        save_json(PUBLIC_DIR / 'contracts.json', masked)
+        save_public('contracts.json', masked)
         print(f'  enmascarado  contracts.json')
 
     # --- contractors_summary.json: enmascarar + fusionar datos enriquecidos ---
@@ -258,7 +298,7 @@ def publish():
                 if nombre_api:
                     row['nombre'] = nombre_api
             masked.append(row)
-        save_json(PUBLIC_DIR / 'contractors_summary.json', masked)
+        save_public('contractors_summary.json', masked)
         print(f'  enmascarado+enriquecido  contractors_summary.json')
 
     # --- dim_contractors.json: enmascarar cif y direccion de autónomos ---
@@ -266,7 +306,7 @@ def publish():
     if src.exists():
         data = load_json(src)
         masked = [mask_record(c) for c in data]
-        save_json(PUBLIC_DIR / 'dim_contractors.json', masked)
+        save_public('dim_contractors.json', masked)
         print(f'  enmascarado  dim_contractors.json')
 
     # --- fact_contracts.json: enmascarar cif usando lookup desde dim_contractors ---
@@ -288,7 +328,7 @@ def publish():
             if r.get('cif') in autonomo_cifs:
                 r['cif'] = mask_nif(r['cif'])
             masked.append(r)
-        save_json(PUBLIC_DIR / 'fact_contracts.json', masked)
+        save_public('fact_contracts.json', masked)
         print(f'  enmascarado  fact_contracts.json')
 
     # --- social-preview.png: imagen OG con KPIs reales ---

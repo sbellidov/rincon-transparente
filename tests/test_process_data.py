@@ -348,6 +348,24 @@ class TestParseAdjDomCif:
         assert cif == ''
         assert direccion == ''
 
+    @pytest.mark.parametrize('texto, cif', [
+        ('ANA EJEMPLO. NIF 12345678-Z.AVDA DEL MAR 1. 29730 RINCON', '12345678Z'),
+        ('ANA EJEMPLO. NIF 12345678-Z.CALLE SOL , , PORTAL 2', '12345678Z'),
+        ('ANA EJEMPLO. DNI 12345678-Z. CALLE SOL, 9', '12345678Z'),
+        ('ANA EJEMPLO. NFI 12345678-Z. CALLE SOL, 9', '12345678Z'),
+        ('ANA EJEMPLO. 12345678-Z. CALLE SOL, S/N', '12345678Z'),
+        ('ANA EJEMPLO. 12345678Z. CALLE SOL, N 9', '12345678Z'),
+        ('JOHN EXAMPLE. X-1234567-L. CALLE SOL, 9', 'X1234567L'),
+        ('EMPRESA SL. CIF B-12345674.CALLE LOS PINOS, 9', 'B12345674'),
+        ('EMPRESA SL. B-12345674. AVDA DEL MAR, 9', 'B12345674'),
+    ])
+    def test_codigo_pegado_a_la_direccion_o_con_etiqueta_erronea(self, texto, cif):
+        """Si no se separa el NIF, nombre, NIF y domicilio se publican en claro."""
+        nombre, extraido, direccion = parse_adj_dom_cif(texto)
+        assert extraido == cif
+        assert nombre == texto.split('.')[0]
+        assert direccion.startswith(('AVDA', 'CALLE'))
+
     def test_sin_cif(self):
         s = 'EMPRESA SIN CODIGO FISCAL'
         nombre, cif, _ = parse_adj_dom_cif(s)
