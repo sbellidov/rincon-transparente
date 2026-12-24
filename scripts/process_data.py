@@ -250,6 +250,12 @@ RE_ADJ_CODIGO = re.compile(
     + _CODIGO_FISCAL,
     re.IGNORECASE,
 )
+# Inicio del domicilio cuando no hay código: tras un punto, un tipo de vía conocido
+# o un tramo con número de portal ('. RONDA DEL SOL, 9').
+RE_INICIO_DOMICILIO = re.compile(
+    r'\.\s*(?=(?:C/|(?:CALLE|AVDA|AVENIDA|PLAZA|PZA|PASEO|POL|CTRA|CARRETERA|CAMINO|URB)\b)|[^.]*,\s*\d)',
+    re.IGNORECASE,
+)
 
 
 def parse_adj_dom_cif(combined):
@@ -290,6 +296,10 @@ def parse_adj_dom_cif(combined):
         if len(cif_raw) == 9:
             address = m2.group(2).strip().rstrip('.')
             return name, cif_raw, address
+    # Sin código fiscal: separar al menos el domicilio, que no debe publicarse como nombre
+    dom = RE_INICIO_DOMICILIO.search(s)
+    if dom:
+        return s[:dom.start()].strip(), "", s[dom.end():].rstrip('. ')
     return s, "", ""
 
 
