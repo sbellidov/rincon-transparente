@@ -238,6 +238,20 @@ def find_header_row(df_raw):
     return None
 
 
+# Forma exacta de un NIF/NIE/CIF, con separadores opcionales ('12345678-Z', 'B-12345674').
+# Al exigir la forma completa no absorbe la dirección cuando va pegada ('12345678-Z.AVDA…').
+_CODIGO_FISCAL = (
+    r'((?:\d{8}|[XYZ][ .\-]?\d{7})[ .\-]?[A-Z]'
+    r'|[A-HJNP-SUVW][ .\-]?\d{7}[ .\-]?[A-Z0-9])(?![A-Z0-9])'
+)
+RE_ADJ_CODIGO = re.compile(
+    r'(?:[.,]\s*(?:[A-Z]{2,5}[:\s.\-]+)?'                    # tras separador, etiqueta opcional (o con errata)
+    r'|\s(?:N{1,2}IF|NIE|DNI|CIF{1,2})[:\s.\-]+)'            # o tras espacio, con etiqueta conocida
+    + _CODIGO_FISCAL,
+    re.IGNORECASE,
+)
+
+
 def parse_adj_dom_cif(combined):
     """Parsea el formato 2022: 'NOMBRE. NIF/CIF CÓDIGO. DIRECCIÓN'.
 
@@ -251,7 +265,13 @@ def parse_adj_dom_cif(combined):
     if pd.isna(combined):
         return "", "", ""
     s = str(combined).strip()
-    # Intento principal: etiqueta NIF/NIE/CIF seguida de separador y código
+    # Intento principal: código con forma exacta de NIF/NIE/CIF
+    m = RE_ADJ_CODIGO.search(s)
+    if m:
+        name = s[:m.start()].strip().rstrip('.,')
+        address = s[m.end():].lstrip(' .,-').rstrip('. ')
+        return name, re.sub(r'[^A-Z0-9]', '', m.group(1).upper()), address
+    # Códigos con separadores atípicos: etiqueta NIF/NIE/CIF seguida de 8-12 caracteres
     m = re.search(
         r'[.,\s]\s*(?:N{1,2}IF|NIE|CIF{1,2})[:\s\.\-]+([\w.\-]{8,12})[\.,]?\s*(.*)',
         s, re.IGNORECASE
