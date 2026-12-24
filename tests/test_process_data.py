@@ -366,6 +366,24 @@ class TestParseAdjDomCif:
         assert nombre == texto.split('.')[0]
         assert direccion.startswith(('AVDA', 'CALLE'))
 
+    @pytest.mark.parametrize('texto, nombre, direccion', [
+        ('ANA EJEMPLO. AVDA DEL MAR, 9, PORTAL 2, 9º-A. 29730 RINCON', 'ANA EJEMPLO', 'AVDA DEL MAR'),
+        ('ANA EJEMPLO. RONDA DEL SOL, 99 A, 9º-A. RINCON', 'ANA EJEMPLO', 'RONDA DEL SOL'),
+        ('A. EJEMPLO GARCIA. C/ SOL, S/N. RINCON', 'A. EJEMPLO GARCIA', 'C/ SOL'),
+        ('EMPRESA S.L. CALLE SOL, 9. 29730 RINCON', 'EMPRESA S.L', 'CALLE SOL'),
+        ('EMPRESA.SL. POL. IND. EL SOL, CALLE MAR, 9', 'EMPRESA.SL', 'POL. IND. EL SOL'),
+    ])
+    def test_sin_codigo_separa_el_domicilio_del_nombre(self, texto, nombre, direccion):
+        """Sin NIF que sirva de separador, el domicilio se publicaba como parte del nombre."""
+        obtenido, cif, dom = parse_adj_dom_cif(texto)
+        assert obtenido == nombre
+        assert cif == ''
+        assert dom.startswith(direccion)
+
+    @pytest.mark.parametrize('texto', ['ACTIVIDADES 2000, S.L.', 'ACTIVIDADES 2000. S.L.', 'J. EJEMPLO GARCIA'])
+    def test_sin_codigo_ni_domicilio_conserva_el_nombre(self, texto):
+        assert parse_adj_dom_cif(texto) == (texto, '', '')
+
     def test_sin_cif(self):
         s = 'EMPRESA SIN CODIGO FISCAL'
         nombre, cif, _ = parse_adj_dom_cif(s)
