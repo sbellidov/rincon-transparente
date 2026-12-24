@@ -281,7 +281,7 @@
   },
   {
     "cif": "76****76V",
-    "nombre": "MARTA MÉNDEZ VÁQUEZ",
+    "nombre": "MARTA MÉNDEZ VÁZQUEZ",
     "direccion": "No disponible",
     "tipo_entidad": "Autónomo",
     "tipo_id": "NIF"
@@ -343,6 +343,13 @@
     "tipo_id": "CIF"
   },
   {
+    "cif": "74****07B",
+    "nombre": "ASUNCIÓN DÍAZ GARCÍA",
+    "direccion": "No disponible",
+    "tipo_entidad": "Autónomo",
+    "tipo_id": "NIF"
+  },
+  {
     "cif": "G93669885",
     "nombre": "ASOCIACIÓN SIRONA",
     "direccion": "",
@@ -355,6 +362,13 @@
     "direccion": ". Calle Tres de Abril de 1979, nº18. 29004 Málaga",
     "tipo_entidad": "Cooperativa",
     "tipo_id": "CIF"
+  },
+  {
+    "cif": "44****95M",
+    "nombre": "Lorenzo Olea Guerrero",
+    "direccion": "C/ Juan Montoya***************",
+    "tipo_entidad": "Autónomo",
+    "tipo_id": "NIF"
   },
   {
     "cif": "J93563393",
@@ -383,6 +397,13 @@
     "direccion": "No disponible",
     "tipo_entidad": "Autónomo",
     "tipo_id": "NIF"
+  },
+  {
+    "cif": "B92050681",
+    "nombre": "GAP Producciones-Cine-Video-Televisión y Publicidad, S.L.",
+    "direccion": "Paseo Miramar, 10, 29001 Málaga",
+    "tipo_entidad": "SL",
+    "tipo_id": "CIF"
   },
   {
     "cif": "74****66G",
@@ -1120,6 +1141,13 @@
     "tipo_id": "CIF"
   },
   {
+    "cif": "B92009075",
+    "nombre": "Turismo García, S.L.",
+    "direccion": "C/ Los Cabrera, 9, 29738 Torre de Benagalbón (Málaga)",
+    "tipo_entidad": "SL",
+    "tipo_id": "CIF"
+  },
+  {
     "cif": "A29575933",
     "nombre": "Baloncesto Málaga SAD",
     "direccion": "Avda. Gregorio Diego, 44, 29044 Málaga",
@@ -1144,6 +1172,13 @@
     "cif": "B92091941",
     "nombre": "Confecciones Iruka Textil",
     "direccion": "C/ Jimera de Líbar, 29. 29006 Málaga",
+    "tipo_entidad": "SL",
+    "tipo_id": "CIF"
+  },
+  {
+    "cif": "B93146264",
+    "nombre": "Publired Impresión, S.L.",
+    "direccion": "C/ Polideportivo , 3, Local 8, 29700 Vélez Málaga",
     "tipo_entidad": "SL",
     "tipo_id": "CIF"
   },
@@ -1305,13 +1340,6 @@
     "cif": "B93411262",
     "nombre": "La Máquina Imaginaria, S.L.",
     "direccion": "C/ Cánovas del Castillo, 46, 29130 Alhaurín de la Torre (Málaga)",
-    "tipo_entidad": "SL",
-    "tipo_id": "CIF"
-  },
-  {
-    "cif": "B92009075",
-    "nombre": "Turismo García, S.L.",
-    "direccion": "C/ Los Cabrera, 9, 29738 Torre de Benagalbón (Málaga)",
     "tipo_entidad": "SL",
     "tipo_id": "CIF"
   },
@@ -1680,6 +1708,13 @@
     "tipo_id": "CIF"
   },
   {
+    "cif": "B92804640",
+    "nombre": "Bárbol, SL",
+    "direccion": ". Cortijo Los Palmas, 12 29738 Torre de Benagalbón. Málaga",
+    "tipo_entidad": "SL",
+    "tipo_id": "CIF"
+  },
+  {
     "cif": "44****54D",
     "nombre": "Álvaro Alcaide Molina",
     "direccion": ". Calle Malaqui***************",
@@ -2030,6 +2065,13 @@
     "tipo_id": "CIF"
   },
   {
+    "cif": "G14085674",
+    "nombre": "Federación Andaluza de Baloncesto",
+    "direccion": "Avda. de Guerrita, 31, 14005 Córdoba",
+    "tipo_entidad": "Asociación",
+    "tipo_id": "CIF"
+  },
+  {
     "cif": "B93560563",
     "nombre": "CHALAURA GASTRONÓMICA SL",
     "direccion": "",
@@ -2062,13 +2104,6 @@
     "nombre": "Provita, sociedad Cooperativa Madrileña",
     "direccion": ". Avda. Andalucía, 2 28702 San Sebastián de los Reyes. Madrid.",
     "tipo_entidad": "Cooperativa",
-    "tipo_id": "CIF"
-  },
-  {
-    "cif": "B92804640",
-    "nombre": "Bárbol, SL",
-    "direccion": ". Cortijo Los Palmas, 12 29738 Torre de Benagalbón. Málaga",
-    "tipo_entidad": "SL",
     "tipo_id": "CIF"
   },
   {
@@ -2373,6 +2408,13 @@
     "tipo_id": "CIF"
   },
   {
+    "cif": "24****97R",
+    "nombre": "ANTONIO RUIZ CALVO",
+    "direccion": "No disponible",
+    "tipo_entidad": "Autónomo",
+    "tipo_id": "NIF"
+  },
+  {
     "cif": "U01616713",
     "nombre": "UTE VILLA ROMANA COPESOL-OGENSA",
     "direccion": "",
@@ -2471,10 +2513,24 @@
     "tipo_id": "NIF"
   },
   {
+    "cif": "24****37S",
+    "nombre": "SALVADOR ALBA MUÑOZ",
+    "direccion": "No disponible",
+    "tipo_entidad": "Autónomo",
+    "tipo_id": "NIF"
+  },
+  {
     "cif": "A29364627",
     "nombre": "Añoreta Golf, SA",
     "direccion": "– Avda. Del Golf s/n 29738 Torre de Benagalbón (Málaga)",
     "tipo_entidad": "SA",
+    "tipo_id": "CIF"
+  },
+  {
+    "cif": "B06843114",
+    "nombre": "PROGRATIM 2000 SL",
+    "direccion": "",
+    "tipo_entidad": "SL",
     "tipo_id": "CIF"
   },
   {
@@ -2765,6 +2821,13 @@
     "tipo_id": "NIF"
   },
   {
+    "cif": "24****61S",
+    "nombre": "ANDRÉS OLIVARES MORILLA",
+    "direccion": "No disponible",
+    "tipo_entidad": "Autónomo",
+    "tipo_id": "NIF"
+  },
+  {
     "cif": "32****78X",
     "nombre": "ANTONIO ABEL SALAS MÉNDEZ",
     "direccion": "No disponible",
@@ -2789,13 +2852,6 @@
     "cif": "07****31B",
     "nombre": "Agustín González Julián",
     "direccion": "– Paseo Marítim***************",
-    "tipo_entidad": "Autónomo",
-    "tipo_id": "NIF"
-  },
-  {
-    "cif": "24****97R",
-    "nombre": "ANTONIO RUIZ CALVO",
-    "direccion": "No disponible",
     "tipo_entidad": "Autónomo",
     "tipo_id": "NIF"
   },
@@ -3339,6 +3395,13 @@
     "tipo_id": "CIF"
   },
   {
+    "cif": "77****99Z",
+    "nombre": "EMILIO ORTIGOSA CARRANQUE",
+    "direccion": "No disponible",
+    "tipo_entidad": "Autónomo",
+    "tipo_id": "NIF"
+  },
+  {
     "cif": "G29444569",
     "nombre": "VISION 2000",
     "direccion": "",
@@ -3815,13 +3878,6 @@
     "tipo_id": "NIF"
   },
   {
-    "cif": "B93146264",
-    "nombre": "Publired Impresión, S.L.",
-    "direccion": "C/ Polideportivo , 3, Local 8, 29700 Vélez Málaga",
-    "tipo_entidad": "SL",
-    "tipo_id": "CIF"
-  },
-  {
     "cif": "B93548303",
     "nombre": "Rivasbike 2017, S.l.",
     "direccion": "Avda. del Mediterráneo, 183, 29730 Rincón de la Victoria (Málaga)",
@@ -4176,13 +4232,6 @@
     "nombre": "Canon España, SAU.",
     "direccion": "– Avda. De Europa n.º 6 28108 Alcobendas (Madrid)",
     "tipo_entidad": "SA",
-    "tipo_id": "CIF"
-  },
-  {
-    "cif": "G14085674",
-    "nombre": "Federación Andaluza de Baloncesto",
-    "direccion": "Avda. de Guerrita, 31, 14005 Córdoba",
-    "tipo_entidad": "Asociación",
     "tipo_id": "CIF"
   },
   {
@@ -4907,13 +4956,6 @@
     "tipo_id": "NIF"
   },
   {
-    "cif": "44****95M",
-    "nombre": "Lorenzo Olea Guerrero",
-    "direccion": "C/ Juan Montoya***************",
-    "tipo_entidad": "Autónomo",
-    "tipo_id": "NIF"
-  },
-  {
     "cif": "G18916304",
     "nombre": "Fundación Díaz Caballero",
     "direccion": "C/ Malaquito, 16, 18014 Granada",
@@ -5281,13 +5323,6 @@
     "cif": "B56060247",
     "nombre": "Tienda de Oficit SLU",
     "direccion": "Avda. De la Constitución , 2, 3º. 14940 Cabra (Córdoba)",
-    "tipo_entidad": "SL",
-    "tipo_id": "CIF"
-  },
-  {
-    "cif": "B92050681",
-    "nombre": "GAP Producciones-Cine-Video-Televisión y Publicidad, S.L.",
-    "direccion": "Paseo Miramar, 10, 29001 Málaga",
     "tipo_entidad": "SL",
     "tipo_id": "CIF"
   },

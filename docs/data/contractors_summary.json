@@ -7280,104 +7280,13 @@
     ]
   },
   {
-    "cif": "U01730845",
-    "nombre": "UTE Rincón de la Victoria",
-    "direccion": "Avda. Ensanche de Vallecas, 44, 28051 Madrid",
-    "tipo_entidad": "UTE",
-    "tipo_id": "CIF",
-    "total_importe": 281025.72000000003,
-    "num_contratos": 10,
-    "contratos": [
-      {
-        "fecha_adjudicacion": "2024-12-20T00:00:00",
-        "objeto": "Mejoras en distintas zonas verdes y parques públicos municipales",
-        "expediente": "14860/24",
-        "importe": 47309.65,
-        "area": "Parques y Jardines",
-        "tipo_contrato_limpio": "Obras"
-      },
-      {
-        "fecha_adjudicacion": "2024-11-29T00:00:00",
-        "objeto": "Construcción del vallado perimetral en Parque Las Pedrizas",
-        "expediente": "14068/24",
-        "importe": 8097.44,
-        "area": "Parques y Jardines",
-        "tipo_contrato_limpio": "Obras"
-      },
-      {
-        "fecha_adjudicacion": "2024-11-26T00:00:00",
-        "objeto": "Trasplante de palmeras y estrelicias y sustrato vegetal en zona de playa de Torre de Benagalbón",
-        "expediente": "12211/24",
-        "importe": 17991.79,
-        "area": "Playas",
-        "tipo_contrato_limpio": "Servicio"
-      },
-      {
-        "fecha_adjudicacion": "2024-11-20T00:00:00",
-        "objeto": "Remodelación parterre junto paso peatones en Avda. de la Candelaria",
-        "expediente": "13202/24",
-        "importe": 47339.54,
-        "area": "Parques y Jardines",
-        "tipo_contrato_limpio": "Obras"
-      },
-      {
-        "fecha_adjudicacion": "2024-07-25T00:00:00",
-        "objeto": "Tirolina para su reposición en el Parque Huerta Julián de Rincón de la Victoria",
-        "expediente": "9082/24",
-        "importe": 18046.1,
-        "area": "Parques y Jardines",
-        "tipo_contrato_limpio": "Suministro"
-      },
-      {
-        "fecha_adjudicacion": "2024-04-29T00:00:00",
-        "objeto": "Prevención y control de procesión del pino mediante la aplicación de endoterapia",
-        "expediente": "5194/24",
-        "importe": 10079.3,
-        "area": "Sanidad y Consumo",
-        "tipo_contrato_limpio": "Servicio"
-      },
-      {
-        "fecha_adjudicacion": "2023-04-03T00:00:00",
-        "objeto": "Acondicionamiento de zona verde en calle Pitágoras con calle Platón de Torre de Benagalbón",
-        "expediente": "9130/23",
-        "importe": 26117.04,
-        "area": "Sostenibilidad Medioambiental",
-        "tipo_contrato_limpio": "Obras"
-      },
-      {
-        "fecha_adjudicacion": null,
-        "objeto": "ACONDICIONAMIENTO PARAQUE CANINO EN LA SERREZUELA",
-        "expediente": "15763/22",
-        "importe": 48350.3,
-        "area": null,
-        "tipo_contrato_limpio": "Obras"
-      },
-      {
-        "fecha_adjudicacion": null,
-        "objeto": "REMODELACIÓN DE LA PLAZA DON ANTONIO ESTRADA DE LA CALA DEL MORAL",
-        "expediente": "14550/21",
-        "importe": 9325.18,
-        "area": null,
-        "tipo_contrato_limpio": "Servicio"
-      },
-      {
-        "fecha_adjudicacion": null,
-        "objeto": "Ampliación y mejora del parque canino de Huerta Julián",
-        "expediente": "15431/22",
-        "importe": 48369.38,
-        "area": null,
-        "tipo_contrato_limpio": "Obras"
-      }
-    ]
-  },
-  {
     "cif": "B92009075",
     "nombre": "Turismo García, S.L.",
     "direccion": "C/ Los Cabrera, 9, 29738 Torre de Benagalbón (Málaga)",
     "tipo_entidad": "SL",
     "tipo_id": "CIF",
-    "total_importe": 276990.88,
-    "num_contratos": 166,
+    "total_importe": 281709.88,
+    "num_contratos": 176,
     "contratos": [
       {
         "fecha_adjudicacion": "2026-09-22T00:00:00",
@@ -8605,6 +8514,86 @@
       },
       {
         "fecha_adjudicacion": null,
+        "objeto": "BUS CON CONDUCTOR PARA TRASLADO DE LAS DIFERENTES CATEGORÍAS DE LA ESC. MUNIC. DE FUTBOL 7 A CASARES",
+        "expediente": "645/22",
+        "importe": 330.0,
+        "area": "Deportes (APAL)",
+        "tipo_contrato_limpio": "Servicio"
+      },
+      {
+        "fecha_adjudicacion": null,
+        "objeto": "ALQUILER DE AUTOBÚS CON CONDUCTOR PARA EL TRASLADO DE 4 EQUIPOS DEL CLUB DE REMO LA CALA DEL MORAL LAS VIKINGAS ROSAS",
+        "expediente": "947/22",
+        "importe": 385.0,
+        "area": "Deportes (APAL)",
+        "tipo_contrato_limpio": "Servicio"
+      },
+      {
+        "fecha_adjudicacion": null,
+        "objeto": "AUTOBUS CON CONDUCTOR PARA EL TRASLADO DE LOS ALUMNOS/AS DE LA ESCUELA MUNICIPAL DE BALONMANO A LA LOCALIDAD DE MIJAS",
+        "expediente": "1377/22",
+        "importe": 253.0,
+        "area": "Deportes (APAL)",
+        "tipo_contrato_limpio": "Servicio"
+      },
+      {
+        "fecha_adjudicacion": null,
+        "objeto": "ALQUILER DE AUTOBÚS CON CONDUCTOR PARA EL TRASLADO DE 4 EQUIPOS DE LOS ALUMNOS /AS DE LA ESCUELA MUNICIPAL DE FUTBOL 7 A OJEN",
+        "expediente": "1398/22",
+        "importe": 308.0,
+        "area": "Deportes (APAL)",
+        "tipo_contrato_limpio": "Servicio"
+      },
+      {
+        "fecha_adjudicacion": null,
+        "objeto": "AUTOBÚS CON CONDUCTOR PARA TRASLADO DEL EQUIPO DE CLUB DE HOCKEY LA CANDELARIA AL CAMPEONATO DE ESPAÑA FINAL FOUR",
+        "expediente": "1845/22",
+        "importe": 2090.0,
+        "area": "Deportes (APAL)",
+        "tipo_contrato_limpio": "Servicio"
+      },
+      {
+        "fecha_adjudicacion": null,
+        "objeto": "AUTOBÚS CON CONDUCTOR PARA EL TRASLADO DE LOS PARTICIPANTES DEL II OPEN NACIONAL DE FUTBOL CHAPAS MÁLAGA",
+        "expediente": "1989/22",
+        "importe": 165.0,
+        "area": "Deportes (APAL)",
+        "tipo_contrato_limpio": "Servicio"
+      },
+      {
+        "fecha_adjudicacion": null,
+        "objeto": "AUTOBÚS CON CONDUCTOR PARA EL TRASLADO DE LOS ALUMNOS/AS DE LA ESC. MUNICIPAL DE BALONMANO A ANTEQUERA",
+        "expediente": "2072/22",
+        "importe": 209.0,
+        "area": "Deportes (APAL)",
+        "tipo_contrato_limpio": "Servicio"
+      },
+      {
+        "fecha_adjudicacion": null,
+        "objeto": "ALQUILER DE AUTOBÚS CON CONDUCTOR PARA EL TRASLADO DE 4 EQUIPOS DE CLUB DE REMO DE LA CALA DEL MORAL A LA LINEA DE LA CONCEPCIÓN EL 5 DE MARZO PARA PARTICIPAR EN LA LIGA ANDALUZA DE REMO DE BANCO FIJO EN EL QUE REPRESENTA AL MUNICIPIO",
+        "expediente": "2469/22",
+        "importe": 385.0,
+        "area": "Deportes (APAL)",
+        "tipo_contrato_limpio": "Servicio"
+      },
+      {
+        "fecha_adjudicacion": null,
+        "objeto": "AUTOBÚS CON CONDUCTOR PARA EL TRASLADO LOS ALUMNOS/AS DE LA ESCUELA MUNICIPAL DE FÚTBOL 7 A ESTEPONA",
+        "expediente": "2835/22",
+        "importe": 330.0,
+        "area": "Deportes (APAL)",
+        "tipo_contrato_limpio": "Servicio"
+      },
+      {
+        "fecha_adjudicacion": null,
+        "objeto": "AUTOBÚS CON CONDUCTOR PARA EL TRASLADO DE LOS ALUMNOS /AS DE LA ESCUELA MUNICIPAL DE FUTBOL 7 A BENALMÁDENA",
+        "expediente": "3279/22",
+        "importe": 264.0,
+        "area": "Deportes (APAL)",
+        "tipo_contrato_limpio": "Servicio"
+      },
+      {
+        "fecha_adjudicacion": null,
         "objeto": "TRANSPORTE PARA LA REALIZACIÓN DE CURSOS DE EDUCACIÓN VIAL A LOS CENTROS ESCOLARES DEL MUNICIPIO",
         "expediente": "1391/22",
         "importe": 1188.0,
@@ -8706,6 +8695,97 @@
         "importe": 462.0,
         "area": "Deportes (APAL)",
         "tipo_contrato_limpio": "Servicio"
+      }
+    ]
+  },
+  {
+    "cif": "U01730845",
+    "nombre": "UTE Rincón de la Victoria",
+    "direccion": "Avda. Ensanche de Vallecas, 44, 28051 Madrid",
+    "tipo_entidad": "UTE",
+    "tipo_id": "CIF",
+    "total_importe": 281025.72000000003,
+    "num_contratos": 10,
+    "contratos": [
+      {
+        "fecha_adjudicacion": "2024-12-20T00:00:00",
+        "objeto": "Mejoras en distintas zonas verdes y parques públicos municipales",
+        "expediente": "14860/24",
+        "importe": 47309.65,
+        "area": "Parques y Jardines",
+        "tipo_contrato_limpio": "Obras"
+      },
+      {
+        "fecha_adjudicacion": "2024-11-29T00:00:00",
+        "objeto": "Construcción del vallado perimetral en Parque Las Pedrizas",
+        "expediente": "14068/24",
+        "importe": 8097.44,
+        "area": "Parques y Jardines",
+        "tipo_contrato_limpio": "Obras"
+      },
+      {
+        "fecha_adjudicacion": "2024-11-26T00:00:00",
+        "objeto": "Trasplante de palmeras y estrelicias y sustrato vegetal en zona de playa de Torre de Benagalbón",
+        "expediente": "12211/24",
+        "importe": 17991.79,
+        "area": "Playas",
+        "tipo_contrato_limpio": "Servicio"
+      },
+      {
+        "fecha_adjudicacion": "2024-11-20T00:00:00",
+        "objeto": "Remodelación parterre junto paso peatones en Avda. de la Candelaria",
+        "expediente": "13202/24",
+        "importe": 47339.54,
+        "area": "Parques y Jardines",
+        "tipo_contrato_limpio": "Obras"
+      },
+      {
+        "fecha_adjudicacion": "2024-07-25T00:00:00",
+        "objeto": "Tirolina para su reposición en el Parque Huerta Julián de Rincón de la Victoria",
+        "expediente": "9082/24",
+        "importe": 18046.1,
+        "area": "Parques y Jardines",
+        "tipo_contrato_limpio": "Suministro"
+      },
+      {
+        "fecha_adjudicacion": "2024-04-29T00:00:00",
+        "objeto": "Prevención y control de procesión del pino mediante la aplicación de endoterapia",
+        "expediente": "5194/24",
+        "importe": 10079.3,
+        "area": "Sanidad y Consumo",
+        "tipo_contrato_limpio": "Servicio"
+      },
+      {
+        "fecha_adjudicacion": "2023-04-03T00:00:00",
+        "objeto": "Acondicionamiento de zona verde en calle Pitágoras con calle Platón de Torre de Benagalbón",
+        "expediente": "9130/23",
+        "importe": 26117.04,
+        "area": "Sostenibilidad Medioambiental",
+        "tipo_contrato_limpio": "Obras"
+      },
+      {
+        "fecha_adjudicacion": null,
+        "objeto": "ACONDICIONAMIENTO PARAQUE CANINO EN LA SERREZUELA",
+        "expediente": "15763/22",
+        "importe": 48350.3,
+        "area": null,
+        "tipo_contrato_limpio": "Obras"
+      },
+      {
+        "fecha_adjudicacion": null,
+        "objeto": "REMODELACIÓN DE LA PLAZA DON ANTONIO ESTRADA DE LA CALA DEL MORAL",
+        "expediente": "14550/21",
+        "importe": 9325.18,
+        "area": null,
+        "tipo_contrato_limpio": "Servicio"
+      },
+      {
+        "fecha_adjudicacion": null,
+        "objeto": "Ampliación y mejora del parque canino de Huerta Julián",
+        "expediente": "15431/22",
+        "importe": 48369.38,
+        "area": null,
+        "tipo_contrato_limpio": "Obras"
       }
     ]
   },
@@ -20139,6 +20219,525 @@
     "estado_registral": "ACTIVA"
   },
   {
+    "cif": "B92202852",
+    "nombre": "Suministros de Hostelería El Gato, S.L.",
+    "direccion": "Avda. del Mediterráneo, 203-i, 29730 Rincón de la Victoria (Málaga)",
+    "tipo_entidad": "SL",
+    "tipo_id": "CIF",
+    "total_importe": 88663.54000000001,
+    "num_contratos": 63,
+    "contratos": [
+      {
+        "fecha_adjudicacion": "2026-09-22T00:00:00",
+        "objeto": "Reparación televisor del Hogar de Jubilados de Rincón de la Victoria",
+        "expediente": "000279/26",
+        "importe": 344.85,
+        "area": "Promoción a la Tercera Edad",
+        "tipo_contrato_limpio": "Servicio"
+      },
+      {
+        "fecha_adjudicacion": "2026-09-22T00:00:00",
+        "objeto": "Reparación de plancha eléctrica del Hogar de Jubilados de La Cala del Moral",
+        "expediente": "000279/26",
+        "importe": 145.2,
+        "area": "Promoción a la Tercera Edad",
+        "tipo_contrato_limpio": "Servicio"
+      },
+      {
+        "fecha_adjudicacion": "2026-09-11T00:00:00",
+        "objeto": "Alquiler de tableros (60 uds.) para Salón Manga \"Rincón Go´26\"",
+        "expediente": "013467/26",
+        "importe": 871.2,
+        "area": "Juventud",
+        "tipo_contrato_limpio": "Suministro"
+      },
+      {
+        "fecha_adjudicacion": "2026-06-05T00:00:00",
+        "objeto": "Mobiliario, enseres y equipamiento doméstico para vivienda municipal sita en C/ José Serrano Díaz, nº 4 de Benagalbón",
+        "expediente": "05985/26",
+        "importe": 1013.82,
+        "area": "Bienestar Social",
+        "tipo_contrato_limpio": "Suministro"
+      },
+      {
+        "fecha_adjudicacion": "2026-05-08T00:00:00",
+        "objeto": "Mobiliario para Centro de Participación Activa de Benagalbón",
+        "expediente": "05674/26",
+        "importe": 1104.73,
+        "area": "Bienestar Social",
+        "tipo_contrato_limpio": "Suministro"
+      },
+      {
+        "fecha_adjudicacion": "2026-05-06T00:00:00",
+        "objeto": "Alquiler mesas plegables y suministro material fungible para las Elecciones al Parlamento Andaluz",
+        "expediente": "05749/26",
+        "importe": 2027.35,
+        "area": "Obras y Servicios Generales",
+        "tipo_contrato_limpio": "Suministro"
+      },
+      {
+        "fecha_adjudicacion": "2026-01-15T00:00:00",
+        "objeto": "Reparaciones varias en el Hogar del Jubilado de La Cala del Moral",
+        "expediente": "00279/26",
+        "importe": 447.7,
+        "area": "Bienestar Social",
+        "tipo_contrato_limpio": "Suministro"
+      },
+      {
+        "fecha_adjudicacion": "2025-06-18T00:00:00",
+        "objeto": "Alquiler de 30 tableros para la Comida del Hogar de Jubilados de La Cala del Moral",
+        "expediente": "6871/25",
+        "importe": 871.2,
+        "area": "Promoción de la Tercera Edad",
+        "tipo_contrato_limpio": "Suministro"
+      },
+      {
+        "fecha_adjudicacion": "2025-06-09T00:00:00",
+        "objeto": "Alquiler de 60 tableros par ala celebración del IV Salón Manga Rincón Go",
+        "expediente": "3236/25",
+        "importe": 871.2,
+        "area": "Juventud",
+        "tipo_contrato_limpio": "Suministro"
+      },
+      {
+        "fecha_adjudicacion": "2025-02-20T00:00:00",
+        "objeto": "Alquiler de mesas para el XVII Encuentro de Ciencias Bezmiliana",
+        "expediente": "00775/25",
+        "importe": 871.2,
+        "area": "Educación",
+        "tipo_contrato_limpio": "Suministro"
+      },
+      {
+        "fecha_adjudicacion": "2025-02-05T00:00:00",
+        "objeto": "Placa vitrocerámica, desmontaje y montaje para Escuela Infantil Municipal El Bosque Encantado",
+        "expediente": "07419/24",
+        "importe": 350.9,
+        "area": "Educación",
+        "tipo_contrato_limpio": "Suministro"
+      },
+      {
+        "fecha_adjudicacion": "2024-11-18T00:00:00",
+        "objeto": "Tableros para la realización de los procesos de selección de 3 plazas de Funcionario Policía Local y una de Trabajador Social",
+        "expediente": "13473/24",
+        "importe": 1452.0,
+        "area": "Recursos Humanos",
+        "tipo_contrato_limpio": "Suministro"
+      },
+      {
+        "fecha_adjudicacion": "2024-11-07T00:00:00",
+        "objeto": "Elaboración y actualización de las Bases de Datos de bares y restaurantes, así como reparto de urnas, Ruta de la Tapa 2024",
+        "expediente": "13150/24",
+        "importe": 1936.0,
+        "area": "Turismo",
+        "tipo_contrato_limpio": "Servicio"
+      },
+      {
+        "fecha_adjudicacion": "2024-10-03T00:00:00",
+        "objeto": "Alquiler de 60 tableros para el Mercadillo de Jóvenes Artesanos, Salón Manga \"Rincón Go\"",
+        "expediente": "4753/24",
+        "importe": 871.2,
+        "area": "Juventud",
+        "tipo_contrato_limpio": "Suministro"
+      },
+      {
+        "fecha_adjudicacion": "2024-09-13T00:00:00",
+        "objeto": "Frigorífico para Sala Mare Nostrum",
+        "expediente": "10907/24",
+        "importe": 459.8,
+        "area": "Cultura",
+        "tipo_contrato_limpio": "Suministro"
+      },
+      {
+        "fecha_adjudicacion": "2024-08-28T00:00:00",
+        "objeto": "Reparto información bares, reparto boquerones y de material, XXI Edición Fiesta del Boquerón Victoriano",
+        "expediente": "8961/24",
+        "importe": 1815.0,
+        "area": "Turismo",
+        "tipo_contrato_limpio": "Servicio"
+      },
+      {
+        "fecha_adjudicacion": "2024-08-21T00:00:00",
+        "objeto": "Televisor y amplificador de antena para el Centro de Participación Activa de Benagalbon",
+        "expediente": "1136/24",
+        "importe": 865.15,
+        "area": "Bienestar Social",
+        "tipo_contrato_limpio": "Suministro"
+      },
+      {
+        "fecha_adjudicacion": "2024-06-20T00:00:00",
+        "objeto": "Alquiler de aparato de aire acondicionado para el acto central por el 50 aniversraio de la Cueva del Tesoro",
+        "expediente": "6959/24",
+        "importe": 1171.28,
+        "area": "Cueva del Tesoro",
+        "tipo_contrato_limpio": "Suministro"
+      },
+      {
+        "fecha_adjudicacion": "2024-06-20T00:00:00",
+        "objeto": "Alquiler de sillas para cubrir diversos eevntos municipales",
+        "expediente": "7765/24",
+        "importe": 871.2,
+        "area": "Obras y Servicios Generales",
+        "tipo_contrato_limpio": "Suministro"
+      },
+      {
+        "fecha_adjudicacion": "2024-06-12T00:00:00",
+        "objeto": "Alquiler de tableros para realización de exámenes del proceso de selección de Policía Local",
+        "expediente": "7462/24",
+        "importe": 726.0,
+        "area": "Recursos Humanos",
+        "tipo_contrato_limpio": "Suministro"
+      },
+      {
+        "fecha_adjudicacion": "2024-05-06T00:00:00",
+        "objeto": "Alquiler de mesas plegables y material fungible para celebración de elecciones europeas",
+        "expediente": "5449/24",
+        "importe": 1765.45,
+        "area": "Obras y Servicios Generales",
+        "tipo_contrato_limpio": "Suministro"
+      },
+      {
+        "fecha_adjudicacion": "2024-05-02T00:00:00",
+        "objeto": "Régimen de alquiler de mesas y sillas",
+        "expediente": "5259/24",
+        "importe": 1355.2,
+        "area": "Obras y Servicios Generales",
+        "tipo_contrato_limpio": "Suministro"
+      },
+      {
+        "fecha_adjudicacion": "2024-03-22T00:00:00",
+        "objeto": "Alquiler de mesas para el evento XVI Encuentro de Ciencias Bezmiliana",
+        "expediente": "359/24",
+        "importe": 871.2,
+        "area": "Educación",
+        "tipo_contrato_limpio": "Suministro"
+      },
+      {
+        "fecha_adjudicacion": "2024-02-13T00:00:00",
+        "objeto": "Reparto de urnas con motivo de la Ruta de la Cuchara",
+        "expediente": "920/24",
+        "importe": 1936.0,
+        "area": "Turismo",
+        "tipo_contrato_limpio": "Servicio"
+      },
+      {
+        "fecha_adjudicacion": "2024-01-23T00:00:00",
+        "objeto": "Tableros para la realización de proceso de selección de 2 plazas aux de biblioteca",
+        "expediente": "484/24",
+        "importe": 1082.95,
+        "area": "Recursos Humanos",
+        "tipo_contrato_limpio": "Suministro"
+      },
+      {
+        "fecha_adjudicacion": "2023-12-11T00:00:00",
+        "objeto": "Mobiliario y electrodomésticos para equipar la vivienda municipal ubicada en calle José Serrano, 4",
+        "expediente": "17070/23",
+        "importe": 1687.95,
+        "area": "Bienestar Social",
+        "tipo_contrato_limpio": "Suministro"
+      },
+      {
+        "fecha_adjudicacion": "2023-11-28T00:00:00",
+        "objeto": "Organización de Campañas Cliente Oro y Concurso de Escaparates 2023",
+        "expediente": "15819/23",
+        "importe": 18029.0,
+        "area": "Comercio",
+        "tipo_contrato_limpio": "Servicio"
+      },
+      {
+        "fecha_adjudicacion": "2023-11-06T00:00:00",
+        "objeto": "Reparto de urnas y de información por la realización de evento gastronómico Ruta de la Tapa",
+        "expediente": "15497/23",
+        "importe": 1815.0,
+        "area": "Cueva del Tesoro",
+        "tipo_contrato_limpio": "Servicio"
+      },
+      {
+        "fecha_adjudicacion": "2023-10-30T00:00:00",
+        "objeto": "Alquiler de tableros para el III Salón Manga Rincón Go",
+        "expediente": "8462/23",
+        "importe": 895.4,
+        "area": "Juventud",
+        "tipo_contrato_limpio": "Suministro"
+      },
+      {
+        "fecha_adjudicacion": "2023-09-29T00:00:00",
+        "objeto": "Alquiler de tableros plegables y sillas para varios actos conmemorativos de la Patrona de la Guardia Civil",
+        "expediente": "14184/23",
+        "importe": 2807.2,
+        "area": "Obras y Servicios Generales",
+        "tipo_contrato_limpio": "Suministro"
+      },
+      {
+        "fecha_adjudicacion": "2023-08-31T00:00:00",
+        "objeto": "Impresión de informacion y reparto de la misma por bares. Asignación boquerones y reparto material por bares y restaurantes. Fiesta boquerón victoriano 2023",
+        "expediente": "11514/23",
+        "importe": 1815.0,
+        "area": "Turismo",
+        "tipo_contrato_limpio": "Servicio"
+      },
+      {
+        "fecha_adjudicacion": "2023-08-25T00:00:00",
+        "objeto": "Grupo musical y presentador para la Gala de Distinciones 2023",
+        "expediente": "10218/23",
+        "importe": 1452.0,
+        "area": "Comercio",
+        "tipo_contrato_limpio": "Servicio"
+      },
+      {
+        "fecha_adjudicacion": "2023-07-12T00:00:00",
+        "objeto": "Alquiler de sillas para celebración fin de curso del colegio Laza Palacio",
+        "expediente": "4119/23",
+        "importe": 326.7,
+        "area": "Educación",
+        "tipo_contrato_limpio": "Suministro"
+      },
+      {
+        "fecha_adjudicacion": "2023-07-07T00:00:00",
+        "objeto": "Material para reparación de lavavajillas del Centro de Participación Activa de Mayores de la Cala del Moral",
+        "expediente": "9613/23",
+        "importe": 284.35,
+        "area": "Bienestar Social",
+        "tipo_contrato_limpio": "Suministro"
+      },
+      {
+        "fecha_adjudicacion": "2023-06-25T00:00:00",
+        "objeto": "Alquiler de mesas plegables así como material fungible con motivo de la celebración de las elecciones generales del 23 de julio",
+        "expediente": "8688/23",
+        "importe": 1422.23,
+        "area": "Obras y Servicios Generales",
+        "tipo_contrato_limpio": "Suministro"
+      },
+      {
+        "fecha_adjudicacion": "2023-06-25T00:00:00",
+        "objeto": "Alquiler de tableros para la exposición Huellas de la Península Ibérica por el Día Internacional del Medio Ambiente",
+        "expediente": "7706/23",
+        "importe": 871.2,
+        "area": "Sostenibilidad Medioambiental",
+        "tipo_contrato_limpio": "Suministro"
+      },
+      {
+        "fecha_adjudicacion": "2023-06-14T00:00:00",
+        "objeto": "Alquiler de sillas para la celebración del Pleno de constitución de la corporación municipal",
+        "expediente": "15795/22",
+        "importe": 629.2,
+        "area": "Protocolo",
+        "tipo_contrato_limpio": "Suministro"
+      },
+      {
+        "fecha_adjudicacion": "2023-05-16T00:00:00",
+        "objeto": "Alquiler de mesas plegables(60), mantel de papel, cinta de embalar y cajas de cartón sin publicidad.",
+        "expediente": "6554/23",
+        "importe": 1643.87,
+        "area": "Obras y Servicios Generales",
+        "tipo_contrato_limpio": "Suministro"
+      },
+      {
+        "fecha_adjudicacion": "2023-04-12T00:00:00",
+        "objeto": "Alquiler de tableros para los participantes en la Copa Málaga de Clubes de Ajedrez",
+        "expediente": "5241/23",
+        "importe": 1500.4,
+        "area": "Deportes (APAL)",
+        "tipo_contrato_limpio": "Suministro"
+      },
+      {
+        "fecha_adjudicacion": "2023-04-03T00:00:00",
+        "objeto": "Alquiler de mesas para el XV Encuentro de Ciencias Bezmiliana",
+        "expediente": "943/23",
+        "importe": 871.2,
+        "area": "Educación",
+        "tipo_contrato_limpio": "Suministro"
+      },
+      {
+        "fecha_adjudicacion": "2023-03-27T00:00:00",
+        "objeto": "Vestuario para encargado de playas",
+        "expediente": "4455/23",
+        "importe": 147.8,
+        "area": "Playas",
+        "tipo_contrato_limpio": "Suministro"
+      },
+      {
+        "fecha_adjudicacion": "2023-02-27T00:00:00",
+        "objeto": "Elaborar una base de datos, difusión de información y reparto de urnas, con motivo de la Ruta de la Cuchara",
+        "expediente": "2633/23",
+        "importe": 1694.0,
+        "area": "Turismo",
+        "tipo_contrato_limpio": "Servicio"
+      },
+      {
+        "fecha_adjudicacion": null,
+        "objeto": "POLOS DE MANGA CORTA, PANTALONES MULTIBOLSILLOS, PARKA, BOTAS DE SEGURIDAD Y POLOS MANGAS LARGAS PARA EL PERSONAL DE MEDIO AMBIENTE",
+        "expediente": "15581/21",
+        "importe": 273.35,
+        "area": null,
+        "tipo_contrato_limpio": "Suministro"
+      },
+      {
+        "fecha_adjudicacion": null,
+        "objeto": "40 CAJAS DE BOLSAS DE BASURAS DE 90X115 Y 30 CAJAS DE BOLSAS DE BASURA 85X105",
+        "expediente": "853/22",
+        "importe": 3509.36,
+        "area": null,
+        "tipo_contrato_limpio": "Suministro"
+      },
+      {
+        "fecha_adjudicacion": null,
+        "objeto": "UNIFORMES Y EPIS PARA PERSONAL DE RENTA BÁSICA",
+        "expediente": "1641/22",
+        "importe": 545.59,
+        "area": null,
+        "tipo_contrato_limpio": "Suministro"
+      },
+      {
+        "fecha_adjudicacion": null,
+        "objeto": "DIFUSIÓN DE INFORMACIÓN A LOS ESTABLECIMIENTOS DE RESTAURACIÓN Y DISTRIBUCIÓN DE URNAS PASAPORTES CON MOTIVO DE LA RUTA DE LA CUCHARA",
+        "expediente": "1620/22",
+        "importe": 1452.0,
+        "area": null,
+        "tipo_contrato_limpio": "Servicio"
+      },
+      {
+        "fecha_adjudicacion": null,
+        "objeto": "BATAS, PANATALONES MULTIBOLSILLOS Y ZAPATOS DE SEGURIDAD PARA EL PERSONAL DEL PLAN DE RENTA BÁSICA",
+        "expediente": "43/22",
+        "importe": 974.5,
+        "area": null,
+        "tipo_contrato_limpio": "Suministro"
+      },
+      {
+        "fecha_adjudicacion": null,
+        "objeto": "ROPA DE TRABAJO NECESARIA PARA EL PERSONAL DE LIMPIEZA Y MANTENIMIENTO INCORPORADO EN EL PLAN DE RENTA BÁSICA DE FEBRERO DE 2022",
+        "expediente": "2051/22",
+        "importe": 135.1,
+        "area": "Deportes (APAL)",
+        "tipo_contrato_limpio": "Suministro"
+      },
+      {
+        "fecha_adjudicacion": null,
+        "objeto": "MOBILIARIO PARA REALIZAR MEJORAS EN EL HOGAR DE MAYORES DE LA CALA DEL MORAL",
+        "expediente": "2312/22",
+        "importe": 1466.46,
+        "area": "Deportes (APAL)",
+        "tipo_contrato_limpio": "Suministro"
+      },
+      {
+        "fecha_adjudicacion": null,
+        "objeto": "BATAS, PANTALONES MULTIBOLSILLOS Y ZAPATOS DE SEGURIDAD PARA EL PERSONAL DE LA RENTA BASICA",
+        "expediente": "43/22",
+        "importe": 168.07,
+        "area": null,
+        "tipo_contrato_limpio": "Suministro"
+      },
+      {
+        "fecha_adjudicacion": null,
+        "objeto": "ALQUILER DE MESAS PARA EL EVENTO XIV ENCUENTRO DE CIENCIAS BEZMILIANA",
+        "expediente": "1649/22",
+        "importe": 750.2,
+        "area": null,
+        "tipo_contrato_limpio": "Suministro"
+      },
+      {
+        "fecha_adjudicacion": null,
+        "objeto": "COORD. Y REPARTO DE INFORMACIÓN PARA PARTICIPAR EN LA CAMPAÑA A TU VERA 2022",
+        "expediente": "7778/22",
+        "importe": 2057.0,
+        "area": null,
+        "tipo_contrato_limpio": "Servicio"
+      },
+      {
+        "fecha_adjudicacion": null,
+        "objeto": "20 TABLEROS DE MESA PARA EL ÁREA DE CULTURA",
+        "expediente": "8953/22",
+        "importe": 1998.1,
+        "area": null,
+        "tipo_contrato_limpio": "Suministro"
+      },
+      {
+        "fecha_adjudicacion": null,
+        "objeto": "ALQUILER DE MESAS PLEGABLES DE RESINA Y BOLSAS DE BASURA CON MOTIVO DE ATENDER LAS NECESIDADES DE MESAS PARA EL MONTAJE DE LOS COLEGIOS ELECTORALES 19/06",
+        "expediente": "9270/22",
+        "importe": 1640.7,
+        "area": null,
+        "tipo_contrato_limpio": "Suministro"
+      },
+      {
+        "fecha_adjudicacion": null,
+        "objeto": "TABLEROS PARA LOS PARTICIPANTES EN LA VIII COPA AJEDREZ MÁLAGA INFANTIL Y COPA AJEDREZ MÁLAGA ADULTOS",
+        "expediente": "8847/22",
+        "importe": 1500.4,
+        "area": "Deportes (APAL)",
+        "tipo_contrato_limpio": "Suministro"
+      },
+      {
+        "fecha_adjudicacion": null,
+        "objeto": "MATERIAL PARA ACTIVIDADES Y EVENTOS ORGANIZADOS POR BIENESTAR SOCIAL: 20 TABLEROS PLEGABLES 1,85X0,75",
+        "expediente": "13388/22",
+        "importe": 1998.1,
+        "area": null,
+        "tipo_contrato_limpio": "Suministro"
+      },
+      {
+        "fecha_adjudicacion": null,
+        "objeto": "INFORMACIÓN A BARES Y RESTAURANTES PARTICIPANTES Y DISTRIBUCIÓN DE LOS DISTINTIVOS A LOS PARTICIPANTES EN LA XIX EDICIÓN DE LA FIESTA DEL BOQUERÓN",
+        "expediente": "12759/22",
+        "importe": 1573.0,
+        "area": null,
+        "tipo_contrato_limpio": "Servicio"
+      },
+      {
+        "fecha_adjudicacion": null,
+        "objeto": "ALQUILER DE 65 TABLEROS PARA EL EVENTO SALÓN DEL MANGA",
+        "expediente": "14471/22",
+        "importe": 931.7,
+        "area": null,
+        "tipo_contrato_limpio": "Suministro"
+      },
+      {
+        "fecha_adjudicacion": null,
+        "objeto": "ALQUILER DE TABLEROS PARA LA CELEBRACIÓN DEL VI TORNEO DE AJEDREZ DE RINCÓN DE LA Vª",
+        "expediente": "13799/22",
+        "importe": 496.1,
+        "area": "Deportes (APAL)",
+        "tipo_contrato_limpio": "Suministro"
+      },
+      {
+        "fecha_adjudicacion": null,
+        "objeto": "Urnas y tapapotes del evento Ruta de la Tapa",
+        "expediente": "16056/22",
+        "importe": 1694.0,
+        "area": null,
+        "tipo_contrato_limpio": "Suministro"
+      },
+      {
+        "fecha_adjudicacion": null,
+        "objeto": "Compra de vestuario para el encargado de Sostenibilidad Medioambiental y Playas",
+        "expediente": "17384/22",
+        "importe": 203.92,
+        "area": null,
+        "tipo_contrato_limpio": "Suministro"
+      },
+      {
+        "fecha_adjudicacion": null,
+        "objeto": "TRABAJO DE CAMPO PARA ELABORACIÓN DE BASE DE DATOS DE COMERCIOS PARA EVENTO CLIENTE ORO",
+        "expediente": "17209/22",
+        "importe": 968.0,
+        "area": null,
+        "tipo_contrato_limpio": "Servicio"
+      },
+      {
+        "fecha_adjudicacion": null,
+        "objeto": "MATERIAL DE HOTELERÍA PARA E CENTRO DE PARTICIPACIÓN ACTIVA DE BENAGALBÓN",
+        "expediente": "16923/22",
+        "importe": 337.61,
+        "area": null,
+        "tipo_contrato_limpio": "Suministro"
+      }
+    ],
+    "sector": "Comercio al por mayor de productos de perfumería y cosmética",
+    "sector_cnae": "4645",
+    "fecha_constitucion": "2001",
+    "estado_registral": "ACTIVA"
+  },
+  {
     "cif": "77****23Y",
     "nombre": "Carlos Delgado Ruiz",
     "direccion": "Bda. Los Fernán***************",
@@ -20713,501 +21312,6 @@
     "sector": "Comercio al por menor de ferretería, materiales de construcción, pinturas y vidrio",
     "sector_cnae": "4759",
     "fecha_constitucion": "2005",
-    "estado_registral": "ACTIVA"
-  },
-  {
-    "cif": "B92202852",
-    "nombre": "Suministros de Hostelería El Gato, S.L.",
-    "direccion": "Avda. del Mediterráneo, 203-i, 29730 Rincón de la Victoria (Málaga)",
-    "tipo_entidad": "SL",
-    "tipo_id": "CIF",
-    "total_importe": 84160.74000000002,
-    "num_contratos": 60,
-    "contratos": [
-      {
-        "fecha_adjudicacion": "2026-09-22T00:00:00",
-        "objeto": "Reparación televisor del Hogar de Jubilados de Rincón de la Victoria",
-        "expediente": "000279/26",
-        "importe": 344.85,
-        "area": "Promoción a la Tercera Edad",
-        "tipo_contrato_limpio": "Servicio"
-      },
-      {
-        "fecha_adjudicacion": "2026-09-22T00:00:00",
-        "objeto": "Reparación de plancha eléctrica del Hogar de Jubilados de La Cala del Moral",
-        "expediente": "000279/26",
-        "importe": 145.2,
-        "area": "Promoción a la Tercera Edad",
-        "tipo_contrato_limpio": "Servicio"
-      },
-      {
-        "fecha_adjudicacion": "2026-09-11T00:00:00",
-        "objeto": "Alquiler de tableros (60 uds.) para Salón Manga \"Rincón Go´26\"",
-        "expediente": "013467/26",
-        "importe": 871.2,
-        "area": "Juventud",
-        "tipo_contrato_limpio": "Suministro"
-      },
-      {
-        "fecha_adjudicacion": "2026-06-05T00:00:00",
-        "objeto": "Mobiliario, enseres y equipamiento doméstico para vivienda municipal sita en C/ José Serrano Díaz, nº 4 de Benagalbón",
-        "expediente": "05985/26",
-        "importe": 1013.82,
-        "area": "Bienestar Social",
-        "tipo_contrato_limpio": "Suministro"
-      },
-      {
-        "fecha_adjudicacion": "2026-05-08T00:00:00",
-        "objeto": "Mobiliario para Centro de Participación Activa de Benagalbón",
-        "expediente": "05674/26",
-        "importe": 1104.73,
-        "area": "Bienestar Social",
-        "tipo_contrato_limpio": "Suministro"
-      },
-      {
-        "fecha_adjudicacion": "2026-05-06T00:00:00",
-        "objeto": "Alquiler mesas plegables y suministro material fungible para las Elecciones al Parlamento Andaluz",
-        "expediente": "05749/26",
-        "importe": 2027.35,
-        "area": "Obras y Servicios Generales",
-        "tipo_contrato_limpio": "Suministro"
-      },
-      {
-        "fecha_adjudicacion": "2026-01-15T00:00:00",
-        "objeto": "Reparaciones varias en el Hogar del Jubilado de La Cala del Moral",
-        "expediente": "00279/26",
-        "importe": 447.7,
-        "area": "Bienestar Social",
-        "tipo_contrato_limpio": "Suministro"
-      },
-      {
-        "fecha_adjudicacion": "2025-06-18T00:00:00",
-        "objeto": "Alquiler de 30 tableros para la Comida del Hogar de Jubilados de La Cala del Moral",
-        "expediente": "6871/25",
-        "importe": 871.2,
-        "area": "Promoción de la Tercera Edad",
-        "tipo_contrato_limpio": "Suministro"
-      },
-      {
-        "fecha_adjudicacion": "2025-06-09T00:00:00",
-        "objeto": "Alquiler de 60 tableros par ala celebración del IV Salón Manga Rincón Go",
-        "expediente": "3236/25",
-        "importe": 871.2,
-        "area": "Juventud",
-        "tipo_contrato_limpio": "Suministro"
-      },
-      {
-        "fecha_adjudicacion": "2025-02-20T00:00:00",
-        "objeto": "Alquiler de mesas para el XVII Encuentro de Ciencias Bezmiliana",
-        "expediente": "00775/25",
-        "importe": 871.2,
-        "area": "Educación",
-        "tipo_contrato_limpio": "Suministro"
-      },
-      {
-        "fecha_adjudicacion": "2025-02-05T00:00:00",
-        "objeto": "Placa vitrocerámica, desmontaje y montaje para Escuela Infantil Municipal El Bosque Encantado",
-        "expediente": "07419/24",
-        "importe": 350.9,
-        "area": "Educación",
-        "tipo_contrato_limpio": "Suministro"
-      },
-      {
-        "fecha_adjudicacion": "2024-11-18T00:00:00",
-        "objeto": "Tableros para la realización de los procesos de selección de 3 plazas de Funcionario Policía Local y una de Trabajador Social",
-        "expediente": "13473/24",
-        "importe": 1452.0,
-        "area": "Recursos Humanos",
-        "tipo_contrato_limpio": "Suministro"
-      },
-      {
-        "fecha_adjudicacion": "2024-11-07T00:00:00",
-        "objeto": "Elaboración y actualización de las Bases de Datos de bares y restaurantes, así como reparto de urnas, Ruta de la Tapa 2024",
-        "expediente": "13150/24",
-        "importe": 1936.0,
-        "area": "Turismo",
-        "tipo_contrato_limpio": "Servicio"
-      },
-      {
-        "fecha_adjudicacion": "2024-10-03T00:00:00",
-        "objeto": "Alquiler de 60 tableros para el Mercadillo de Jóvenes Artesanos, Salón Manga \"Rincón Go\"",
-        "expediente": "4753/24",
-        "importe": 871.2,
-        "area": "Juventud",
-        "tipo_contrato_limpio": "Suministro"
-      },
-      {
-        "fecha_adjudicacion": "2024-09-13T00:00:00",
-        "objeto": "Frigorífico para Sala Mare Nostrum",
-        "expediente": "10907/24",
-        "importe": 459.8,
-        "area": "Cultura",
-        "tipo_contrato_limpio": "Suministro"
-      },
-      {
-        "fecha_adjudicacion": "2024-08-28T00:00:00",
-        "objeto": "Reparto información bares, reparto boquerones y de material, XXI Edición Fiesta del Boquerón Victoriano",
-        "expediente": "8961/24",
-        "importe": 1815.0,
-        "area": "Turismo",
-        "tipo_contrato_limpio": "Servicio"
-      },
-      {
-        "fecha_adjudicacion": "2024-08-21T00:00:00",
-        "objeto": "Televisor y amplificador de antena para el Centro de Participación Activa de Benagalbon",
-        "expediente": "1136/24",
-        "importe": 865.15,
-        "area": "Bienestar Social",
-        "tipo_contrato_limpio": "Suministro"
-      },
-      {
-        "fecha_adjudicacion": "2024-06-20T00:00:00",
-        "objeto": "Alquiler de aparato de aire acondicionado para el acto central por el 50 aniversraio de la Cueva del Tesoro",
-        "expediente": "6959/24",
-        "importe": 1171.28,
-        "area": "Cueva del Tesoro",
-        "tipo_contrato_limpio": "Suministro"
-      },
-      {
-        "fecha_adjudicacion": "2024-06-20T00:00:00",
-        "objeto": "Alquiler de sillas para cubrir diversos eevntos municipales",
-        "expediente": "7765/24",
-        "importe": 871.2,
-        "area": "Obras y Servicios Generales",
-        "tipo_contrato_limpio": "Suministro"
-      },
-      {
-        "fecha_adjudicacion": "2024-06-12T00:00:00",
-        "objeto": "Alquiler de tableros para realización de exámenes del proceso de selección de Policía Local",
-        "expediente": "7462/24",
-        "importe": 726.0,
-        "area": "Recursos Humanos",
-        "tipo_contrato_limpio": "Suministro"
-      },
-      {
-        "fecha_adjudicacion": "2024-05-06T00:00:00",
-        "objeto": "Alquiler de mesas plegables y material fungible para celebración de elecciones europeas",
-        "expediente": "5449/24",
-        "importe": 1765.45,
-        "area": "Obras y Servicios Generales",
-        "tipo_contrato_limpio": "Suministro"
-      },
-      {
-        "fecha_adjudicacion": "2024-05-02T00:00:00",
-        "objeto": "Régimen de alquiler de mesas y sillas",
-        "expediente": "5259/24",
-        "importe": 1355.2,
-        "area": "Obras y Servicios Generales",
-        "tipo_contrato_limpio": "Suministro"
-      },
-      {
-        "fecha_adjudicacion": "2024-03-22T00:00:00",
-        "objeto": "Alquiler de mesas para el evento XVI Encuentro de Ciencias Bezmiliana",
-        "expediente": "359/24",
-        "importe": 871.2,
-        "area": "Educación",
-        "tipo_contrato_limpio": "Suministro"
-      },
-      {
-        "fecha_adjudicacion": "2024-02-13T00:00:00",
-        "objeto": "Reparto de urnas con motivo de la Ruta de la Cuchara",
-        "expediente": "920/24",
-        "importe": 1936.0,
-        "area": "Turismo",
-        "tipo_contrato_limpio": "Servicio"
-      },
-      {
-        "fecha_adjudicacion": "2024-01-23T00:00:00",
-        "objeto": "Tableros para la realización de proceso de selección de 2 plazas aux de biblioteca",
-        "expediente": "484/24",
-        "importe": 1082.95,
-        "area": "Recursos Humanos",
-        "tipo_contrato_limpio": "Suministro"
-      },
-      {
-        "fecha_adjudicacion": "2023-12-11T00:00:00",
-        "objeto": "Mobiliario y electrodomésticos para equipar la vivienda municipal ubicada en calle José Serrano, 4",
-        "expediente": "17070/23",
-        "importe": 1687.95,
-        "area": "Bienestar Social",
-        "tipo_contrato_limpio": "Suministro"
-      },
-      {
-        "fecha_adjudicacion": "2023-11-28T00:00:00",
-        "objeto": "Organización de Campañas Cliente Oro y Concurso de Escaparates 2023",
-        "expediente": "15819/23",
-        "importe": 18029.0,
-        "area": "Comercio",
-        "tipo_contrato_limpio": "Servicio"
-      },
-      {
-        "fecha_adjudicacion": "2023-11-06T00:00:00",
-        "objeto": "Reparto de urnas y de información por la realización de evento gastronómico Ruta de la Tapa",
-        "expediente": "15497/23",
-        "importe": 1815.0,
-        "area": "Cueva del Tesoro",
-        "tipo_contrato_limpio": "Servicio"
-      },
-      {
-        "fecha_adjudicacion": "2023-10-30T00:00:00",
-        "objeto": "Alquiler de tableros para el III Salón Manga Rincón Go",
-        "expediente": "8462/23",
-        "importe": 895.4,
-        "area": "Juventud",
-        "tipo_contrato_limpio": "Suministro"
-      },
-      {
-        "fecha_adjudicacion": "2023-09-29T00:00:00",
-        "objeto": "Alquiler de tableros plegables y sillas para varios actos conmemorativos de la Patrona de la Guardia Civil",
-        "expediente": "14184/23",
-        "importe": 2807.2,
-        "area": "Obras y Servicios Generales",
-        "tipo_contrato_limpio": "Suministro"
-      },
-      {
-        "fecha_adjudicacion": "2023-08-31T00:00:00",
-        "objeto": "Impresión de informacion y reparto de la misma por bares. Asignación boquerones y reparto material por bares y restaurantes. Fiesta boquerón victoriano 2023",
-        "expediente": "11514/23",
-        "importe": 1815.0,
-        "area": "Turismo",
-        "tipo_contrato_limpio": "Servicio"
-      },
-      {
-        "fecha_adjudicacion": "2023-08-25T00:00:00",
-        "objeto": "Grupo musical y presentador para la Gala de Distinciones 2023",
-        "expediente": "10218/23",
-        "importe": 1452.0,
-        "area": "Comercio",
-        "tipo_contrato_limpio": "Servicio"
-      },
-      {
-        "fecha_adjudicacion": "2023-07-12T00:00:00",
-        "objeto": "Alquiler de sillas para celebración fin de curso del colegio Laza Palacio",
-        "expediente": "4119/23",
-        "importe": 326.7,
-        "area": "Educación",
-        "tipo_contrato_limpio": "Suministro"
-      },
-      {
-        "fecha_adjudicacion": "2023-07-07T00:00:00",
-        "objeto": "Material para reparación de lavavajillas del Centro de Participación Activa de Mayores de la Cala del Moral",
-        "expediente": "9613/23",
-        "importe": 284.35,
-        "area": "Bienestar Social",
-        "tipo_contrato_limpio": "Suministro"
-      },
-      {
-        "fecha_adjudicacion": "2023-06-25T00:00:00",
-        "objeto": "Alquiler de mesas plegables así como material fungible con motivo de la celebración de las elecciones generales del 23 de julio",
-        "expediente": "8688/23",
-        "importe": 1422.23,
-        "area": "Obras y Servicios Generales",
-        "tipo_contrato_limpio": "Suministro"
-      },
-      {
-        "fecha_adjudicacion": "2023-06-25T00:00:00",
-        "objeto": "Alquiler de tableros para la exposición Huellas de la Península Ibérica por el Día Internacional del Medio Ambiente",
-        "expediente": "7706/23",
-        "importe": 871.2,
-        "area": "Sostenibilidad Medioambiental",
-        "tipo_contrato_limpio": "Suministro"
-      },
-      {
-        "fecha_adjudicacion": "2023-06-14T00:00:00",
-        "objeto": "Alquiler de sillas para la celebración del Pleno de constitución de la corporación municipal",
-        "expediente": "15795/22",
-        "importe": 629.2,
-        "area": "Protocolo",
-        "tipo_contrato_limpio": "Suministro"
-      },
-      {
-        "fecha_adjudicacion": "2023-05-16T00:00:00",
-        "objeto": "Alquiler de mesas plegables(60), mantel de papel, cinta de embalar y cajas de cartón sin publicidad.",
-        "expediente": "6554/23",
-        "importe": 1643.87,
-        "area": "Obras y Servicios Generales",
-        "tipo_contrato_limpio": "Suministro"
-      },
-      {
-        "fecha_adjudicacion": "2023-04-12T00:00:00",
-        "objeto": "Alquiler de tableros para los participantes en la Copa Málaga de Clubes de Ajedrez",
-        "expediente": "5241/23",
-        "importe": 1500.4,
-        "area": "Deportes (APAL)",
-        "tipo_contrato_limpio": "Suministro"
-      },
-      {
-        "fecha_adjudicacion": "2023-04-03T00:00:00",
-        "objeto": "Alquiler de mesas para el XV Encuentro de Ciencias Bezmiliana",
-        "expediente": "943/23",
-        "importe": 871.2,
-        "area": "Educación",
-        "tipo_contrato_limpio": "Suministro"
-      },
-      {
-        "fecha_adjudicacion": "2023-03-27T00:00:00",
-        "objeto": "Vestuario para encargado de playas",
-        "expediente": "4455/23",
-        "importe": 147.8,
-        "area": "Playas",
-        "tipo_contrato_limpio": "Suministro"
-      },
-      {
-        "fecha_adjudicacion": "2023-02-27T00:00:00",
-        "objeto": "Elaborar una base de datos, difusión de información y reparto de urnas, con motivo de la Ruta de la Cuchara",
-        "expediente": "2633/23",
-        "importe": 1694.0,
-        "area": "Turismo",
-        "tipo_contrato_limpio": "Servicio"
-      },
-      {
-        "fecha_adjudicacion": null,
-        "objeto": "POLOS DE MANGA CORTA, PANTALONES MULTIBOLSILLOS, PARKA, BOTAS DE SEGURIDAD Y POLOS MANGAS LARGAS PARA EL PERSONAL DE MEDIO AMBIENTE",
-        "expediente": "15581/21",
-        "importe": 273.35,
-        "area": null,
-        "tipo_contrato_limpio": "Suministro"
-      },
-      {
-        "fecha_adjudicacion": null,
-        "objeto": "40 CAJAS DE BOLSAS DE BASURAS DE 90X115 Y 30 CAJAS DE BOLSAS DE BASURA 85X105",
-        "expediente": "853/22",
-        "importe": 3509.36,
-        "area": null,
-        "tipo_contrato_limpio": "Suministro"
-      },
-      {
-        "fecha_adjudicacion": null,
-        "objeto": "UNIFORMES Y EPIS PARA PERSONAL DE RENTA BÁSICA",
-        "expediente": "1641/22",
-        "importe": 545.59,
-        "area": null,
-        "tipo_contrato_limpio": "Suministro"
-      },
-      {
-        "fecha_adjudicacion": null,
-        "objeto": "DIFUSIÓN DE INFORMACIÓN A LOS ESTABLECIMIENTOS DE RESTAURACIÓN Y DISTRIBUCIÓN DE URNAS PASAPORTES CON MOTIVO DE LA RUTA DE LA CUCHARA",
-        "expediente": "1620/22",
-        "importe": 1452.0,
-        "area": null,
-        "tipo_contrato_limpio": "Servicio"
-      },
-      {
-        "fecha_adjudicacion": null,
-        "objeto": "BATAS, PANATALONES MULTIBOLSILLOS Y ZAPATOS DE SEGURIDAD PARA EL PERSONAL DEL PLAN DE RENTA BÁSICA",
-        "expediente": "43/22",
-        "importe": 974.5,
-        "area": null,
-        "tipo_contrato_limpio": "Suministro"
-      },
-      {
-        "fecha_adjudicacion": null,
-        "objeto": "ROPA DE TRABAJO NECESARIA PARA EL PERSONAL DE LIMPIEZA Y MANTENIMIENTO INCORPORADO EN EL PLAN DE RENTA BÁSICA DE FEBRERO DE 2022",
-        "expediente": "2051/22",
-        "importe": 135.1,
-        "area": "Deportes (APAL)",
-        "tipo_contrato_limpio": "Suministro"
-      },
-      {
-        "fecha_adjudicacion": null,
-        "objeto": "MOBILIARIO PARA REALIZAR MEJORAS EN EL HOGAR DE MAYORES DE LA CALA DEL MORAL",
-        "expediente": "2312/22",
-        "importe": 1466.46,
-        "area": "Deportes (APAL)",
-        "tipo_contrato_limpio": "Suministro"
-      },
-      {
-        "fecha_adjudicacion": null,
-        "objeto": "BATAS, PANTALONES MULTIBOLSILLOS Y ZAPATOS DE SEGURIDAD PARA EL PERSONAL DE LA RENTA BASICA",
-        "expediente": "43/22",
-        "importe": 168.07,
-        "area": null,
-        "tipo_contrato_limpio": "Suministro"
-      },
-      {
-        "fecha_adjudicacion": null,
-        "objeto": "ALQUILER DE MESAS PARA EL EVENTO XIV ENCUENTRO DE CIENCIAS BEZMILIANA",
-        "expediente": "1649/22",
-        "importe": 750.2,
-        "area": null,
-        "tipo_contrato_limpio": "Suministro"
-      },
-      {
-        "fecha_adjudicacion": null,
-        "objeto": "COORD. Y REPARTO DE INFORMACIÓN PARA PARTICIPAR EN LA CAMPAÑA A TU VERA 2022",
-        "expediente": "7778/22",
-        "importe": 2057.0,
-        "area": null,
-        "tipo_contrato_limpio": "Servicio"
-      },
-      {
-        "fecha_adjudicacion": null,
-        "objeto": "20 TABLEROS DE MESA PARA EL ÁREA DE CULTURA",
-        "expediente": "8953/22",
-        "importe": 1998.1,
-        "area": null,
-        "tipo_contrato_limpio": "Suministro"
-      },
-      {
-        "fecha_adjudicacion": null,
-        "objeto": "ALQUILER DE MESAS PLEGABLES DE RESINA Y BOLSAS DE BASURA CON MOTIVO DE ATENDER LAS NECESIDADES DE MESAS PARA EL MONTAJE DE LOS COLEGIOS ELECTORALES 19/06",
-        "expediente": "9270/22",
-        "importe": 1640.7,
-        "area": null,
-        "tipo_contrato_limpio": "Suministro"
-      },
-      {
-        "fecha_adjudicacion": null,
-        "objeto": "TABLEROS PARA LOS PARTICIPANTES EN LA VIII COPA AJEDREZ MÁLAGA INFANTIL Y COPA AJEDREZ MÁLAGA ADULTOS",
-        "expediente": "8847/22",
-        "importe": 1500.4,
-        "area": "Deportes (APAL)",
-        "tipo_contrato_limpio": "Suministro"
-      },
-      {
-        "fecha_adjudicacion": null,
-        "objeto": "ALQUILER DE TABLEROS PARA LA CELEBRACIÓN DEL VI TORNEO DE AJEDREZ DE RINCÓN DE LA Vª",
-        "expediente": "13799/22",
-        "importe": 496.1,
-        "area": "Deportes (APAL)",
-        "tipo_contrato_limpio": "Suministro"
-      },
-      {
-        "fecha_adjudicacion": null,
-        "objeto": "Urnas y tapapotes del evento Ruta de la Tapa",
-        "expediente": "16056/22",
-        "importe": 1694.0,
-        "area": null,
-        "tipo_contrato_limpio": "Suministro"
-      },
-      {
-        "fecha_adjudicacion": null,
-        "objeto": "Compra de vestuario para el encargado de Sostenibilidad Medioambiental y Playas",
-        "expediente": "17384/22",
-        "importe": 203.92,
-        "area": null,
-        "tipo_contrato_limpio": "Suministro"
-      },
-      {
-        "fecha_adjudicacion": null,
-        "objeto": "TRABAJO DE CAMPO PARA ELABORACIÓN DE BASE DE DATOS DE COMERCIOS PARA EVENTO CLIENTE ORO",
-        "expediente": "17209/22",
-        "importe": 968.0,
-        "area": null,
-        "tipo_contrato_limpio": "Servicio"
-      },
-      {
-        "fecha_adjudicacion": null,
-        "objeto": "MATERIAL DE HOTELERÍA PARA E CENTRO DE PARTICIPACIÓN ACTIVA DE BENAGALBÓN",
-        "expediente": "16923/22",
-        "importe": 337.61,
-        "area": null,
-        "tipo_contrato_limpio": "Suministro"
-      }
-    ],
-    "sector": "Comercio al por mayor de productos de perfumería y cosmética",
-    "sector_cnae": "4645",
-    "fecha_constitucion": "2001",
     "estado_registral": "ACTIVA"
   },
   {
@@ -29357,6 +29461,65 @@
     "estado_registral": "ACTIVA"
   },
   {
+    "cif": "B92050681",
+    "nombre": "GAP Producciones-Cine-Video-Televisión y Publicidad, S.L.",
+    "direccion": "Paseo Miramar, 10, 29001 Málaga",
+    "tipo_entidad": "SL",
+    "tipo_id": "CIF",
+    "total_importe": 44823.740000000005,
+    "num_contratos": 6,
+    "contratos": [
+      {
+        "fecha_adjudicacion": "2026-06-06T00:00:00",
+        "objeto": "Camisetas para fin de curso Área de Mayores",
+        "expediente": "06893/26",
+        "importe": 2276.68,
+        "area": "Promoción a la Tercera Edad",
+        "tipo_contrato_limpio": "Suministro"
+      },
+      {
+        "fecha_adjudicacion": "2025-12-10T00:00:00",
+        "objeto": "Atril fabricado en aluminio para eventos del Área de Cultura",
+        "expediente": "14264/25",
+        "importe": 2758.8,
+        "area": "Cultura",
+        "tipo_contrato_limpio": "Suministro"
+      },
+      {
+        "fecha_adjudicacion": "2025-07-02T00:00:00",
+        "objeto": "Servicio de comunicación, información, jornada de Formación, talleres escolares, monitor educativo y folletos informativos Plan de Recuperación, Transformación y Resiliencia (PRTR) –Financiado por la Unión Europea– NextGenerationEU, (línea 1, sublínea 1.1), y se efectúa su convocatoria en el año 2023",
+        "expediente": "5314/25",
+        "importe": 10693.17,
+        "area": "Sostenibilidad Medioambiental",
+        "tipo_contrato_limpio": "Servicio"
+      },
+      {
+        "fecha_adjudicacion": "2024-04-12T00:00:00",
+        "objeto": "Campaña de comunicación sobre recogida de residuos (Next Generation)",
+        "expediente": "14355/23",
+        "importe": 7260.0,
+        "area": "Sostenibilidad Medioambiental",
+        "tipo_contrato_limpio": "Servicio"
+      },
+      {
+        "fecha_adjudicacion": "2024-02-13T00:00:00",
+        "objeto": "Animación para la inauguración del Parque Baluma",
+        "expediente": "1236/24",
+        "importe": 3686.3,
+        "area": "Presidencia",
+        "tipo_contrato_limpio": "Servicio"
+      },
+      {
+        "fecha_adjudicacion": null,
+        "objeto": "PROYECTO ANUAL DE EDUCACIÓN Y PROGRAMA AMBIENTAL 2022",
+        "expediente": "14999/22",
+        "importe": 18148.79,
+        "area": null,
+        "tipo_contrato_limpio": "Servicio"
+      }
+    ]
+  },
+  {
     "cif": "B93520997",
     "nombre": "RENTADAPTADOS SL",
     "direccion": "C/ Benadalid, 65, 29006 Málaga",
@@ -29510,64 +29673,13 @@
     "estado_registral": "ACTIVA"
   },
   {
-    "cif": "B56532013",
-    "nombre": "Bárbol Garden Grass, S.L.",
-    "direccion": "Cortijo Cañada de la Fuente, 4, Puerta 5, 29730 Rincón de la Victoria (Málaga)",
-    "tipo_entidad": "SL",
-    "tipo_id": "CIF",
-    "total_importe": 43708.94,
-    "num_contratos": 5,
-    "contratos": [
-      {
-        "fecha_adjudicacion": "2026-04-15T00:00:00",
-        "objeto": "Instalación de césped artificial en la Piscina Municipal del Polideportivo de Calle Malvaloca",
-        "expediente": "03939/26",
-        "importe": 17860.2,
-        "area": "Deportes (APAL)",
-        "tipo_contrato_limpio": "Suministro"
-      },
-      {
-        "fecha_adjudicacion": "2025-06-26T00:00:00",
-        "objeto": "Césped artificial para Piscina Municipal de Rincón de la Victoria",
-        "expediente": "8356/25",
-        "importe": 9675.16,
-        "area": "Deportes (APAL)",
-        "tipo_contrato_limpio": "Suministro"
-      },
-      {
-        "fecha_adjudicacion": "2025-06-06T00:00:00",
-        "objeto": "Instalación de césped artificial para Piscina Municipal de Benagalbón",
-        "expediente": "7244/25",
-        "importe": 6097.31,
-        "area": "Deportes (APAL)",
-        "tipo_contrato_limpio": "Suministro"
-      },
-      {
-        "fecha_adjudicacion": "2025-02-13T00:00:00",
-        "objeto": "Reparacion de césped en Campo de Futbol de La Cala del Moral",
-        "expediente": "01424/25",
-        "importe": 762.9,
-        "area": "Deportes (APAL)",
-        "tipo_contrato_limpio": "Servicio"
-      },
-      {
-        "fecha_adjudicacion": "2024-07-10T00:00:00",
-        "objeto": "Colocación de césped artificial en el recinto de la piscina municipal de calle Malvaloca",
-        "expediente": "8684/24",
-        "importe": 9313.37,
-        "area": "Deportes (APAL)",
-        "tipo_contrato_limpio": "Servicio"
-      }
-    ]
-  },
-  {
     "cif": "B93589208",
     "nombre": "COMUNICACION MULTIMEDIA LOCAL DIGITAL SL",
     "direccion": "Pasaje Canasteros, 1, BQ. 4, 1ºC, 29700 Málaga",
     "tipo_entidad": "SL",
     "tipo_id": "CIF",
-    "total_importe": 43408.75,
-    "num_contratos": 20,
+    "total_importe": 43953.25,
+    "num_contratos": 21,
     "contratos": [
       {
         "fecha_adjudicacion": "2026-08-21T00:00:00",
@@ -29723,6 +29835,14 @@
       },
       {
         "fecha_adjudicacion": null,
+        "objeto": "PUBLICIDAD DEL FESTIVAL DE LA CERVEZA QUE SE CELEBRARÁ ENTRE EL 13 Y EL 15 DE MAYO",
+        "expediente": "7195/22",
+        "importe": 544.5,
+        "area": null,
+        "tipo_contrato_limpio": "Servicio"
+      },
+      {
+        "fecha_adjudicacion": null,
         "objeto": "CAMPAÑA DE PROMOCIÓN DE LA XIX EDICIÓN DE LA FIESTA DEL BOQUERÓN VICTORIANO DE RINCÓN DE LA VICTORIA",
         "expediente": "12759/22",
         "importe": 998.25,
@@ -29734,6 +29854,57 @@
     "sector_cnae": "6391",
     "fecha_constitucion": "2017",
     "estado_registral": "ACTIVA"
+  },
+  {
+    "cif": "B56532013",
+    "nombre": "Bárbol Garden Grass, S.L.",
+    "direccion": "Cortijo Cañada de la Fuente, 4, Puerta 5, 29730 Rincón de la Victoria (Málaga)",
+    "tipo_entidad": "SL",
+    "tipo_id": "CIF",
+    "total_importe": 43708.94,
+    "num_contratos": 5,
+    "contratos": [
+      {
+        "fecha_adjudicacion": "2026-04-15T00:00:00",
+        "objeto": "Instalación de césped artificial en la Piscina Municipal del Polideportivo de Calle Malvaloca",
+        "expediente": "03939/26",
+        "importe": 17860.2,
+        "area": "Deportes (APAL)",
+        "tipo_contrato_limpio": "Suministro"
+      },
+      {
+        "fecha_adjudicacion": "2025-06-26T00:00:00",
+        "objeto": "Césped artificial para Piscina Municipal de Rincón de la Victoria",
+        "expediente": "8356/25",
+        "importe": 9675.16,
+        "area": "Deportes (APAL)",
+        "tipo_contrato_limpio": "Suministro"
+      },
+      {
+        "fecha_adjudicacion": "2025-06-06T00:00:00",
+        "objeto": "Instalación de césped artificial para Piscina Municipal de Benagalbón",
+        "expediente": "7244/25",
+        "importe": 6097.31,
+        "area": "Deportes (APAL)",
+        "tipo_contrato_limpio": "Suministro"
+      },
+      {
+        "fecha_adjudicacion": "2025-02-13T00:00:00",
+        "objeto": "Reparacion de césped en Campo de Futbol de La Cala del Moral",
+        "expediente": "01424/25",
+        "importe": 762.9,
+        "area": "Deportes (APAL)",
+        "tipo_contrato_limpio": "Servicio"
+      },
+      {
+        "fecha_adjudicacion": "2024-07-10T00:00:00",
+        "objeto": "Colocación de césped artificial en el recinto de la piscina municipal de calle Malvaloca",
+        "expediente": "8684/24",
+        "importe": 9313.37,
+        "area": "Deportes (APAL)",
+        "tipo_contrato_limpio": "Servicio"
+      }
+    ]
   },
   {
     "cif": "44****81S",
@@ -31572,6 +31743,49 @@
     "estado_registral": null
   },
   {
+    "cif": "24****97R",
+    "nombre": "ANTONIO RUIZ CALVO",
+    "direccion": "No disponible",
+    "tipo_entidad": "Autónomo",
+    "tipo_id": "NIF",
+    "total_importe": 37552.18,
+    "num_contratos": 4,
+    "contratos": [
+      {
+        "fecha_adjudicacion": null,
+        "objeto": "ENTOLDADO DE TERRAZAS DEL CEIP MARÍA DEL MAR ROMERA",
+        "expediente": "10239/22",
+        "importe": 9246.65,
+        "area": null,
+        "tipo_contrato_limpio": "Suministro"
+      },
+      {
+        "fecha_adjudicacion": null,
+        "objeto": "SOMBREADO EN CALLE MALVALOCA EDIFICIO MUNICIPAL",
+        "expediente": "14712/22",
+        "importe": 13785.53,
+        "area": null,
+        "tipo_contrato_limpio": "Suministro"
+      },
+      {
+        "fecha_adjudicacion": null,
+        "objeto": "SOMBREADO EN EL CEIP LOS JARALES",
+        "expediente": "15012/22",
+        "importe": 6050.0,
+        "area": null,
+        "tipo_contrato_limpio": "Suministro"
+      },
+      {
+        "fecha_adjudicacion": null,
+        "objeto": "SOMBREADO DE PANELES DE SANDWICH CON ESTRUCTURA FIJA DE ALUMINIO BLANCO",
+        "expediente": "15006/22",
+        "importe": 8470.0,
+        "area": null,
+        "tipo_contrato_limpio": "Suministro"
+      }
+    ]
+  },
+  {
     "cif": "B24997447",
     "nombre": "DRAFT MEDIA SL",
     "direccion": "C/ Estados Unidos, 10, Urb. Balcón de Añoreta, 29738 Torre de Benagalbón (Málaga)",
@@ -32492,8 +32706,8 @@
     "direccion": ". Cortijo Los Palmas, 12 29738 Torre de Benagalbón. Málaga",
     "tipo_entidad": "SL",
     "tipo_id": "CIF",
-    "total_importe": 34775.23,
-    "num_contratos": 6,
+    "total_importe": 35380.23,
+    "num_contratos": 7,
     "contratos": [
       {
         "fecha_adjudicacion": "2023-06-16T00:00:00",
@@ -32517,6 +32731,14 @@
         "expediente": "000229/23",
         "importe": 145.2,
         "area": "Sostenibilidad Medioambiental",
+        "tipo_contrato_limpio": "Servicio"
+      },
+      {
+        "fecha_adjudicacion": null,
+        "objeto": "DESBROCE Y LIMPIEZA DE PARCELA MUNICIPAL UBICADA EN CALLE LEBECHE DE TORRE DE BENAGALBÓN",
+        "expediente": "7827/22",
+        "importe": 605.0,
+        "area": null,
         "tipo_contrato_limpio": "Servicio"
       },
       {
@@ -34896,6 +35118,201 @@
     ]
   },
   {
+    "cif": "25****67V",
+    "nombre": "Macarena Albarracín Jodar",
+    "direccion": "C/ Arabia, 23, ***************",
+    "tipo_entidad": "Autónomo",
+    "tipo_id": "NIF",
+    "total_importe": 28846.98,
+    "num_contratos": 23,
+    "contratos": [
+      {
+        "fecha_adjudicacion": "2026-05-29T00:00:00",
+        "objeto": "Presentación actos Feria de Rincón de la Victoria",
+        "expediente": "05756/26",
+        "importe": 847.0,
+        "area": "Ferias y Fiestas",
+        "tipo_contrato_limpio": "Servicio"
+      },
+      {
+        "fecha_adjudicacion": "2026-05-28T00:00:00",
+        "objeto": "Presentación del Festival Intergeneracional",
+        "expediente": "03101/26",
+        "importe": 363.0,
+        "area": "Bienestar Social",
+        "tipo_contrato_limpio": "Servicio"
+      },
+      {
+        "fecha_adjudicacion": "2026-05-26T00:00:00",
+        "objeto": "Presentación de actos en III Festival Flamenco Noctiluca",
+        "expediente": "06658/26",
+        "importe": 1210.0,
+        "area": "Cultura",
+        "tipo_contrato_limpio": "Servicio"
+      },
+      {
+        "fecha_adjudicacion": "2026-02-12T00:00:00",
+        "objeto": "Presentación Carnaval de Rincón de la Victoria 2026",
+        "expediente": "01530/26",
+        "importe": 423.5,
+        "area": "Ferias y Fiestas",
+        "tipo_contrato_limpio": "Servicio"
+      },
+      {
+        "fecha_adjudicacion": "2025-10-31T00:00:00",
+        "objeto": "Presentación y animación eventos Programación Navidad 2025",
+        "expediente": "11813/25",
+        "importe": 847.0,
+        "area": "Ferias y Fiestas",
+        "tipo_contrato_limpio": "Servicio"
+      },
+      {
+        "fecha_adjudicacion": "2025-10-10T00:00:00",
+        "objeto": "Espectáculo \"La Marimorena\", Programación Navidad 2025",
+        "expediente": "11813/25",
+        "importe": 7260.0,
+        "area": "Ferias y Fiestas",
+        "tipo_contrato_limpio": "Servicio"
+      },
+      {
+        "fecha_adjudicacion": "2025-06-02T00:00:00",
+        "objeto": "Presentación de diversos eventos en la Feria de Rincón de la Victoria 2025",
+        "expediente": "5681/25",
+        "importe": 1452.0,
+        "area": "Ferias y Fiestas",
+        "tipo_contrato_limpio": "Servicio"
+      },
+      {
+        "fecha_adjudicacion": "2025-03-03T00:00:00",
+        "objeto": "Presentadora para Carnaval de Rincón de la Victoria",
+        "expediente": "01361/25",
+        "importe": 363.0,
+        "area": "Ferias y Fiestas",
+        "tipo_contrato_limpio": "Servicio"
+      },
+      {
+        "fecha_adjudicacion": "2025-01-17T00:00:00",
+        "objeto": "Presentación y animación de las actividades de la Feria de Benagalbón 2025",
+        "expediente": "00112/25",
+        "importe": 1089.0,
+        "area": "Ferias y Fiestas",
+        "tipo_contrato_limpio": "Servicio"
+      },
+      {
+        "fecha_adjudicacion": "2024-12-04T00:00:00",
+        "objeto": "Presentación y animación de eventos en Casa Fuerte Bezmiliana y Pza. Al Andalus",
+        "expediente": "11195/24",
+        "importe": 1815.0,
+        "area": "Ferias y Fiestas",
+        "tipo_contrato_limpio": "Servicio"
+      },
+      {
+        "fecha_adjudicacion": "2024-10-30T00:00:00",
+        "objeto": "Actuación musical la Marimorena, Programación Navidad 2024",
+        "expediente": "11195/24",
+        "importe": 7260.0,
+        "area": "Ferias y Fiestas",
+        "tipo_contrato_limpio": "Servicio"
+      },
+      {
+        "fecha_adjudicacion": "2024-02-12T00:00:00",
+        "objeto": "Presentación y animación del Carnaval 2024",
+        "expediente": "1125/24",
+        "importe": 363.0,
+        "area": "Cultura",
+        "tipo_contrato_limpio": "Servicio"
+      },
+      {
+        "fecha_adjudicacion": "2023-11-22T00:00:00",
+        "objeto": "Presentación de concierto de Ortigosa y Coral",
+        "expediente": "14904/23",
+        "importe": 275.0,
+        "area": "Ferias y Fiestas",
+        "tipo_contrato_limpio": "Servicio"
+      },
+      {
+        "fecha_adjudicacion": "2023-11-22T00:00:00",
+        "objeto": "Presentación del evento de Inauguración del alumbrado de Navidad",
+        "expediente": "14904/23",
+        "importe": 275.0,
+        "area": "Ferias y Fiestas",
+        "tipo_contrato_limpio": "Servicio"
+      },
+      {
+        "fecha_adjudicacion": "2023-11-14T00:00:00",
+        "objeto": "Presentación en el concierto de Santa Cecilia",
+        "expediente": "14914/23",
+        "importe": 275.0,
+        "area": "Cultura",
+        "tipo_contrato_limpio": "Servicio"
+      },
+      {
+        "fecha_adjudicacion": "2023-06-28T00:00:00",
+        "objeto": "Presentación y animación del acto inaugural de la Feria de La Cala del Moral 2023",
+        "expediente": "3931/23",
+        "importe": 302.5,
+        "area": "Ferias y Fiestas",
+        "tipo_contrato_limpio": "Servicio"
+      },
+      {
+        "fecha_adjudicacion": "2023-06-20T00:00:00",
+        "objeto": "Presentación y animación de la Feria de Rincón de la Victoria 2023",
+        "expediente": "5218/23",
+        "importe": 2420.0,
+        "area": "Ferias y Fiestas",
+        "tipo_contrato_limpio": "Servicio"
+      },
+      {
+        "fecha_adjudicacion": "2023-02-10T00:00:00",
+        "objeto": "Presentación y animación fiesta en el Carnaval de Rincón de la Victoria",
+        "expediente": "1210/23",
+        "importe": 330.0,
+        "area": "Cultura",
+        "tipo_contrato_limpio": "Servicio"
+      },
+      {
+        "fecha_adjudicacion": null,
+        "objeto": "ACTUACIÓN DE COPLA EN LA COMIDA DE SOCIOS/AS DEL HOGAR DE MAYORES DE BENAGALBÓN EL 03/02/2022",
+        "expediente": "442/22",
+        "importe": 289.48,
+        "area": null,
+        "tipo_contrato_limpio": "Servicio"
+      },
+      {
+        "fecha_adjudicacion": null,
+        "objeto": "PRESENTACIÓN DE LA FERIA DE RINCÓN DE LA VICTORIA DE LA FINAL DEL CONCURSO DE COPLA IN MEMORIAM MARIFÉ DE TRIANA",
+        "expediente": "9367/22",
+        "importe": 287.5,
+        "area": null,
+        "tipo_contrato_limpio": "Servicio"
+      },
+      {
+        "fecha_adjudicacion": null,
+        "objeto": "Presentación Inauguración Alumbrado de Navidad 2022",
+        "expediente": "14203/22",
+        "importe": 275.0,
+        "area": null,
+        "tipo_contrato_limpio": "Servicio"
+      },
+      {
+        "fecha_adjudicacion": null,
+        "objeto": "Presentación Concierto Santa Cecilia 2022",
+        "expediente": "16262/22",
+        "importe": 275.0,
+        "area": null,
+        "tipo_contrato_limpio": "Servicio"
+      },
+      {
+        "fecha_adjudicacion": null,
+        "objeto": "PRESENTACIÓN ACTIVIDADES QUE SE VAN A REALIZAR LOS DÍAS 10 Y 11 DE DIC. ENCUENTRO DE CORALES Y ENCUENTRO MUNICIPAL DE PASTORALES",
+        "expediente": "14203/22",
+        "importe": 550.0,
+        "area": null,
+        "tipo_contrato_limpio": "Servicio"
+      }
+    ]
+  },
+  {
     "cif": "B93621415",
     "nombre": "Éltitecondecoraciones SL",
     "direccion": "C/ óscar Arias Sánchez, 33. Alhaurín de la Torre (Málaga)",
@@ -35005,41 +35422,6 @@
         "objeto": "Adjudicación de \"26 Banderas de exterior\" de 133 x 200 cm de poliéster",
         "expediente": "000320/22",
         "importe": 1240.25,
-        "area": null,
-        "tipo_contrato_limpio": "Suministro"
-      }
-    ]
-  },
-  {
-    "cif": "24****97R",
-    "nombre": "ANTONIO RUIZ CALVO",
-    "direccion": "No disponible",
-    "tipo_entidad": "Autónomo",
-    "tipo_id": "NIF",
-    "total_importe": 28305.53,
-    "num_contratos": 3,
-    "contratos": [
-      {
-        "fecha_adjudicacion": null,
-        "objeto": "SOMBREADO EN CALLE MALVALOCA EDIFICIO MUNICIPAL",
-        "expediente": "14712/22",
-        "importe": 13785.53,
-        "area": null,
-        "tipo_contrato_limpio": "Suministro"
-      },
-      {
-        "fecha_adjudicacion": null,
-        "objeto": "SOMBREADO EN EL CEIP LOS JARALES",
-        "expediente": "15012/22",
-        "importe": 6050.0,
-        "area": null,
-        "tipo_contrato_limpio": "Suministro"
-      },
-      {
-        "fecha_adjudicacion": null,
-        "objeto": "SOMBREADO DE PANELES DE SANDWICH CON ESTRUCTURA FIJA DE ALUMINIO BLANCO",
-        "expediente": "15006/22",
-        "importe": 8470.0,
         "area": null,
         "tipo_contrato_limpio": "Suministro"
       }
@@ -35211,177 +35593,6 @@
         "objeto": "SUSCRIPCIÓN A LA REVISTA PRÁCTICA URBANÍSTICA EL CONSULTOR URBANÍSTICO",
         "expediente": "6283/22",
         "importe": 431.6,
-        "area": null,
-        "tipo_contrato_limpio": "Servicio"
-      }
-    ]
-  },
-  {
-    "cif": "25****67V",
-    "nombre": "Macarena Albarracín Jodar",
-    "direccion": "C/ Arabia, 23, ***************",
-    "tipo_entidad": "Autónomo",
-    "tipo_id": "NIF",
-    "total_importe": 27746.98,
-    "num_contratos": 20,
-    "contratos": [
-      {
-        "fecha_adjudicacion": "2026-05-29T00:00:00",
-        "objeto": "Presentación actos Feria de Rincón de la Victoria",
-        "expediente": "05756/26",
-        "importe": 847.0,
-        "area": "Ferias y Fiestas",
-        "tipo_contrato_limpio": "Servicio"
-      },
-      {
-        "fecha_adjudicacion": "2026-05-28T00:00:00",
-        "objeto": "Presentación del Festival Intergeneracional",
-        "expediente": "03101/26",
-        "importe": 363.0,
-        "area": "Bienestar Social",
-        "tipo_contrato_limpio": "Servicio"
-      },
-      {
-        "fecha_adjudicacion": "2026-05-26T00:00:00",
-        "objeto": "Presentación de actos en III Festival Flamenco Noctiluca",
-        "expediente": "06658/26",
-        "importe": 1210.0,
-        "area": "Cultura",
-        "tipo_contrato_limpio": "Servicio"
-      },
-      {
-        "fecha_adjudicacion": "2026-02-12T00:00:00",
-        "objeto": "Presentación Carnaval de Rincón de la Victoria 2026",
-        "expediente": "01530/26",
-        "importe": 423.5,
-        "area": "Ferias y Fiestas",
-        "tipo_contrato_limpio": "Servicio"
-      },
-      {
-        "fecha_adjudicacion": "2025-10-31T00:00:00",
-        "objeto": "Presentación y animación eventos Programación Navidad 2025",
-        "expediente": "11813/25",
-        "importe": 847.0,
-        "area": "Ferias y Fiestas",
-        "tipo_contrato_limpio": "Servicio"
-      },
-      {
-        "fecha_adjudicacion": "2025-10-10T00:00:00",
-        "objeto": "Espectáculo \"La Marimorena\", Programación Navidad 2025",
-        "expediente": "11813/25",
-        "importe": 7260.0,
-        "area": "Ferias y Fiestas",
-        "tipo_contrato_limpio": "Servicio"
-      },
-      {
-        "fecha_adjudicacion": "2025-06-02T00:00:00",
-        "objeto": "Presentación de diversos eventos en la Feria de Rincón de la Victoria 2025",
-        "expediente": "5681/25",
-        "importe": 1452.0,
-        "area": "Ferias y Fiestas",
-        "tipo_contrato_limpio": "Servicio"
-      },
-      {
-        "fecha_adjudicacion": "2025-03-03T00:00:00",
-        "objeto": "Presentadora para Carnaval de Rincón de la Victoria",
-        "expediente": "01361/25",
-        "importe": 363.0,
-        "area": "Ferias y Fiestas",
-        "tipo_contrato_limpio": "Servicio"
-      },
-      {
-        "fecha_adjudicacion": "2025-01-17T00:00:00",
-        "objeto": "Presentación y animación de las actividades de la Feria de Benagalbón 2025",
-        "expediente": "00112/25",
-        "importe": 1089.0,
-        "area": "Ferias y Fiestas",
-        "tipo_contrato_limpio": "Servicio"
-      },
-      {
-        "fecha_adjudicacion": "2024-12-04T00:00:00",
-        "objeto": "Presentación y animación de eventos en Casa Fuerte Bezmiliana y Pza. Al Andalus",
-        "expediente": "11195/24",
-        "importe": 1815.0,
-        "area": "Ferias y Fiestas",
-        "tipo_contrato_limpio": "Servicio"
-      },
-      {
-        "fecha_adjudicacion": "2024-10-30T00:00:00",
-        "objeto": "Actuación musical la Marimorena, Programación Navidad 2024",
-        "expediente": "11195/24",
-        "importe": 7260.0,
-        "area": "Ferias y Fiestas",
-        "tipo_contrato_limpio": "Servicio"
-      },
-      {
-        "fecha_adjudicacion": "2024-02-12T00:00:00",
-        "objeto": "Presentación y animación del Carnaval 2024",
-        "expediente": "1125/24",
-        "importe": 363.0,
-        "area": "Cultura",
-        "tipo_contrato_limpio": "Servicio"
-      },
-      {
-        "fecha_adjudicacion": "2023-11-22T00:00:00",
-        "objeto": "Presentación de concierto de Ortigosa y Coral",
-        "expediente": "14904/23",
-        "importe": 275.0,
-        "area": "Ferias y Fiestas",
-        "tipo_contrato_limpio": "Servicio"
-      },
-      {
-        "fecha_adjudicacion": "2023-11-22T00:00:00",
-        "objeto": "Presentación del evento de Inauguración del alumbrado de Navidad",
-        "expediente": "14904/23",
-        "importe": 275.0,
-        "area": "Ferias y Fiestas",
-        "tipo_contrato_limpio": "Servicio"
-      },
-      {
-        "fecha_adjudicacion": "2023-11-14T00:00:00",
-        "objeto": "Presentación en el concierto de Santa Cecilia",
-        "expediente": "14914/23",
-        "importe": 275.0,
-        "area": "Cultura",
-        "tipo_contrato_limpio": "Servicio"
-      },
-      {
-        "fecha_adjudicacion": "2023-06-28T00:00:00",
-        "objeto": "Presentación y animación del acto inaugural de la Feria de La Cala del Moral 2023",
-        "expediente": "3931/23",
-        "importe": 302.5,
-        "area": "Ferias y Fiestas",
-        "tipo_contrato_limpio": "Servicio"
-      },
-      {
-        "fecha_adjudicacion": "2023-06-20T00:00:00",
-        "objeto": "Presentación y animación de la Feria de Rincón de la Victoria 2023",
-        "expediente": "5218/23",
-        "importe": 2420.0,
-        "area": "Ferias y Fiestas",
-        "tipo_contrato_limpio": "Servicio"
-      },
-      {
-        "fecha_adjudicacion": "2023-02-10T00:00:00",
-        "objeto": "Presentación y animación fiesta en el Carnaval de Rincón de la Victoria",
-        "expediente": "1210/23",
-        "importe": 330.0,
-        "area": "Cultura",
-        "tipo_contrato_limpio": "Servicio"
-      },
-      {
-        "fecha_adjudicacion": null,
-        "objeto": "ACTUACIÓN DE COPLA EN LA COMIDA DE SOCIOS/AS DEL HOGAR DE MAYORES DE BENAGALBÓN EL 03/02/2022",
-        "expediente": "442/22",
-        "importe": 289.48,
-        "area": null,
-        "tipo_contrato_limpio": "Servicio"
-      },
-      {
-        "fecha_adjudicacion": null,
-        "objeto": "PRESENTACIÓN DE LA FERIA DE RINCÓN DE LA VICTORIA DE LA FINAL DEL CONCURSO DE COPLA IN MEMORIAM MARIFÉ DE TRIANA",
-        "expediente": "9367/22",
-        "importe": 287.5,
         "area": null,
         "tipo_contrato_limpio": "Servicio"
       }
@@ -36452,57 +36663,6 @@
         "expediente": "9673/22",
         "importe": 9680.0,
         "area": null,
-        "tipo_contrato_limpio": "Servicio"
-      }
-    ]
-  },
-  {
-    "cif": "B92050681",
-    "nombre": "GAP Producciones-Cine-Video-Televisión y Publicidad, S.L.",
-    "direccion": "Paseo Miramar, 10, 29001 Málaga",
-    "tipo_entidad": "SL",
-    "tipo_id": "CIF",
-    "total_importe": 26674.95,
-    "num_contratos": 5,
-    "contratos": [
-      {
-        "fecha_adjudicacion": "2026-06-06T00:00:00",
-        "objeto": "Camisetas para fin de curso Área de Mayores",
-        "expediente": "06893/26",
-        "importe": 2276.68,
-        "area": "Promoción a la Tercera Edad",
-        "tipo_contrato_limpio": "Suministro"
-      },
-      {
-        "fecha_adjudicacion": "2025-12-10T00:00:00",
-        "objeto": "Atril fabricado en aluminio para eventos del Área de Cultura",
-        "expediente": "14264/25",
-        "importe": 2758.8,
-        "area": "Cultura",
-        "tipo_contrato_limpio": "Suministro"
-      },
-      {
-        "fecha_adjudicacion": "2025-07-02T00:00:00",
-        "objeto": "Servicio de comunicación, información, jornada de Formación, talleres escolares, monitor educativo y folletos informativos Plan de Recuperación, Transformación y Resiliencia (PRTR) –Financiado por la Unión Europea– NextGenerationEU, (línea 1, sublínea 1.1), y se efectúa su convocatoria en el año 2023",
-        "expediente": "5314/25",
-        "importe": 10693.17,
-        "area": "Sostenibilidad Medioambiental",
-        "tipo_contrato_limpio": "Servicio"
-      },
-      {
-        "fecha_adjudicacion": "2024-04-12T00:00:00",
-        "objeto": "Campaña de comunicación sobre recogida de residuos (Next Generation)",
-        "expediente": "14355/23",
-        "importe": 7260.0,
-        "area": "Sostenibilidad Medioambiental",
-        "tipo_contrato_limpio": "Servicio"
-      },
-      {
-        "fecha_adjudicacion": "2024-02-13T00:00:00",
-        "objeto": "Animación para la inauguración del Parque Baluma",
-        "expediente": "1236/24",
-        "importe": 3686.3,
-        "area": "Presidencia",
         "tipo_contrato_limpio": "Servicio"
       }
     ]
@@ -46924,6 +47084,73 @@
     ]
   },
   {
+    "cif": "B93146264",
+    "nombre": "Publired Impresión, S.L.",
+    "direccion": "C/ Polideportivo , 3, Local 8, 29700 Vélez Málaga",
+    "tipo_entidad": "SL",
+    "tipo_id": "CIF",
+    "total_importe": 10522.81,
+    "num_contratos": 7,
+    "contratos": [
+      {
+        "fecha_adjudicacion": "2026-02-27T00:00:00",
+        "objeto": "Camisetas para voluntarios del XIII Desafío Granadillas",
+        "expediente": "02230/26",
+        "importe": 2524.06,
+        "area": "Deportes (APAL)",
+        "tipo_contrato_limpio": "Suministro"
+      },
+      {
+        "fecha_adjudicacion": "2025-10-09T00:00:00",
+        "objeto": "Camisetas para los participantes del Día del Pedal de Rincón de la Victoria",
+        "expediente": "11950/25",
+        "importe": 2705.56,
+        "area": "Deportes (APAL)",
+        "tipo_contrato_limpio": "Suministro"
+      },
+      {
+        "fecha_adjudicacion": "2025-06-02T00:00:00",
+        "objeto": "2 Kits de Fly banners para evento deportivo \"Imparables Contra la Ela Non Stop 2025\"",
+        "expediente": "7055/25",
+        "importe": 291.05,
+        "area": "Deportes (APAL)",
+        "tipo_contrato_limpio": "Suministro"
+      },
+      {
+        "fecha_adjudicacion": "2025-02-21T00:00:00",
+        "objeto": "Camisetas para voluntarios del XII Desafío Granadillas",
+        "expediente": "01930/25",
+        "importe": 1340.68,
+        "area": "Deportes (APAL)",
+        "tipo_contrato_limpio": "Suministro"
+      },
+      {
+        "fecha_adjudicacion": "2024-02-05T00:00:00",
+        "objeto": "Camisetas para los voluntarios del XI Desafío Granadillas",
+        "expediente": "1257/24",
+        "importe": 1241.46,
+        "area": "Deportes (APAL)",
+        "tipo_contrato_limpio": "Suministro"
+      },
+      {
+        "fecha_adjudicacion": "2023-03-07T00:00:00",
+        "objeto": "Camisetas para voluntarios participantes en el X Desafío Granadillas",
+        "expediente": "3347/23",
+        "importe": 1197.9,
+        "area": "Deportes (APAL)",
+        "tipo_contrato_limpio": "Suministro"
+      },
+      {
+        "fecha_adjudicacion": null,
+        "objeto": "CAMISETAS PARA EL PERSONAL VOLUNTARIO Y ORGANIZADORES DE LA PRUEBA CICLISTA DESAFIO GRANADILLAS",
+        "expediente": "2159/22",
+        "importe": 1222.1,
+        "area": "Deportes (APAL)",
+        "tipo_contrato_limpio": "Suministro"
+      }
+    ]
+  },
+  {
     "cif": "01****35R",
     "nombre": "Rocío Carmona Horta",
     "direccion": "Avda. de los Ab***************",
@@ -47363,6 +47590,81 @@
         "expediente": "14203/22",
         "importe": 3850.0,
         "area": null,
+        "tipo_contrato_limpio": "Servicio"
+      }
+    ]
+  },
+  {
+    "cif": "G14085674",
+    "nombre": "Federación Andaluza de Baloncesto",
+    "direccion": "Avda. de Guerrita, 31, 14005 Córdoba",
+    "tipo_entidad": "Asociación",
+    "tipo_id": "CIF",
+    "total_importe": 9817.49,
+    "num_contratos": 8,
+    "contratos": [
+      {
+        "fecha_adjudicacion": "2026-05-26T00:00:00",
+        "objeto": "Organización del Circuito Provincial 3x3 de Baloncesto",
+        "expediente": "06705/26",
+        "importe": 1100.0,
+        "area": "Deportes (APAL)",
+        "tipo_contrato_limpio": "Servicio"
+      },
+      {
+        "fecha_adjudicacion": "2026-02-23T00:00:00",
+        "objeto": "Organización, gestión y licencias de la Liga Educativa de Baloncesto de Diputación Provincial de Málaga, Temporada 2025/2026",
+        "expediente": "01875/26",
+        "importe": 1163.5,
+        "area": "Deportes (APAL)",
+        "tipo_contrato_limpio": "Servicio"
+      },
+      {
+        "fecha_adjudicacion": "2025-01-17T00:00:00",
+        "objeto": "Organización y gestión Liga Educativa de Baloncesto Diputación Provincial de Málaga, Temporada 2024/2025",
+        "expediente": "00205/25",
+        "importe": 1281.59,
+        "area": "Deportes (APAL)",
+        "tipo_contrato_limpio": "Servicio"
+      },
+      {
+        "fecha_adjudicacion": "2024-08-20T00:00:00",
+        "objeto": "Ampliación de licencias liga educativa baloncesto de la Dip. Prov. De Málaga",
+        "expediente": "9745/24",
+        "importe": 1500.9,
+        "area": "Deportes (APAL)",
+        "tipo_contrato_limpio": "Servicio"
+      },
+      {
+        "fecha_adjudicacion": "2024-07-01T00:00:00",
+        "objeto": "Organización de circuito Provincial de Baloncesto 3x3, Diputación de Málaga",
+        "expediente": "8335/24",
+        "importe": 1055.0,
+        "area": "Deportes (APAL)",
+        "tipo_contrato_limpio": "Servicio"
+      },
+      {
+        "fecha_adjudicacion": "2023-09-20T00:00:00",
+        "objeto": "Organización y gestión de la Liga Educativa de Baloncesto de la Diputación Provincial de Málaga Temporada 2023-2024",
+        "expediente": "13534/23",
+        "importe": 1606.5,
+        "area": "Deportes (APAL)",
+        "tipo_contrato_limpio": "Servicio"
+      },
+      {
+        "fecha_adjudicacion": "2023-05-31T00:00:00",
+        "objeto": "Organización y gestión del Circuito Provincial 3x3 de Baloncesto",
+        "expediente": "7505/23",
+        "importe": 1055.0,
+        "area": "Deportes (APAL)",
+        "tipo_contrato_limpio": "Servicio"
+      },
+      {
+        "fecha_adjudicacion": null,
+        "objeto": "ORGANIZACIÓN DE CIRCUITO PROVINCIAL DE BALONCESTO 3X3",
+        "expediente": "5258/22",
+        "importe": 1055.0,
+        "area": "Deportes (APAL)",
         "tipo_contrato_limpio": "Servicio"
       }
     ]
@@ -48062,65 +48364,6 @@
     ]
   },
   {
-    "cif": "B93146264",
-    "nombre": "Publired Impresión, S.L.",
-    "direccion": "C/ Polideportivo , 3, Local 8, 29700 Vélez Málaga",
-    "tipo_entidad": "SL",
-    "tipo_id": "CIF",
-    "total_importe": 9300.71,
-    "num_contratos": 6,
-    "contratos": [
-      {
-        "fecha_adjudicacion": "2026-02-27T00:00:00",
-        "objeto": "Camisetas para voluntarios del XIII Desafío Granadillas",
-        "expediente": "02230/26",
-        "importe": 2524.06,
-        "area": "Deportes (APAL)",
-        "tipo_contrato_limpio": "Suministro"
-      },
-      {
-        "fecha_adjudicacion": "2025-10-09T00:00:00",
-        "objeto": "Camisetas para los participantes del Día del Pedal de Rincón de la Victoria",
-        "expediente": "11950/25",
-        "importe": 2705.56,
-        "area": "Deportes (APAL)",
-        "tipo_contrato_limpio": "Suministro"
-      },
-      {
-        "fecha_adjudicacion": "2025-06-02T00:00:00",
-        "objeto": "2 Kits de Fly banners para evento deportivo \"Imparables Contra la Ela Non Stop 2025\"",
-        "expediente": "7055/25",
-        "importe": 291.05,
-        "area": "Deportes (APAL)",
-        "tipo_contrato_limpio": "Suministro"
-      },
-      {
-        "fecha_adjudicacion": "2025-02-21T00:00:00",
-        "objeto": "Camisetas para voluntarios del XII Desafío Granadillas",
-        "expediente": "01930/25",
-        "importe": 1340.68,
-        "area": "Deportes (APAL)",
-        "tipo_contrato_limpio": "Suministro"
-      },
-      {
-        "fecha_adjudicacion": "2024-02-05T00:00:00",
-        "objeto": "Camisetas para los voluntarios del XI Desafío Granadillas",
-        "expediente": "1257/24",
-        "importe": 1241.46,
-        "area": "Deportes (APAL)",
-        "tipo_contrato_limpio": "Suministro"
-      },
-      {
-        "fecha_adjudicacion": "2023-03-07T00:00:00",
-        "objeto": "Camisetas para voluntarios participantes en el X Desafío Granadillas",
-        "expediente": "3347/23",
-        "importe": 1197.9,
-        "area": "Deportes (APAL)",
-        "tipo_contrato_limpio": "Suministro"
-      }
-    ]
-  },
-  {
     "cif": "B29726205",
     "nombre": "Ferrandiz 48 GIA SL",
     "direccion": "C/ Ferrandiz, 48, 1º-A. Málaga",
@@ -48661,73 +48904,6 @@
         "importe": 8776.13,
         "area": "Cementerios y Servicios Fúnebres",
         "tipo_contrato_limpio": "Suministro"
-      }
-    ]
-  },
-  {
-    "cif": "G14085674",
-    "nombre": "Federación Andaluza de Baloncesto",
-    "direccion": "Avda. de Guerrita, 31, 14005 Córdoba",
-    "tipo_entidad": "Asociación",
-    "tipo_id": "CIF",
-    "total_importe": 8762.49,
-    "num_contratos": 7,
-    "contratos": [
-      {
-        "fecha_adjudicacion": "2026-05-26T00:00:00",
-        "objeto": "Organización del Circuito Provincial 3x3 de Baloncesto",
-        "expediente": "06705/26",
-        "importe": 1100.0,
-        "area": "Deportes (APAL)",
-        "tipo_contrato_limpio": "Servicio"
-      },
-      {
-        "fecha_adjudicacion": "2026-02-23T00:00:00",
-        "objeto": "Organización, gestión y licencias de la Liga Educativa de Baloncesto de Diputación Provincial de Málaga, Temporada 2025/2026",
-        "expediente": "01875/26",
-        "importe": 1163.5,
-        "area": "Deportes (APAL)",
-        "tipo_contrato_limpio": "Servicio"
-      },
-      {
-        "fecha_adjudicacion": "2025-01-17T00:00:00",
-        "objeto": "Organización y gestión Liga Educativa de Baloncesto Diputación Provincial de Málaga, Temporada 2024/2025",
-        "expediente": "00205/25",
-        "importe": 1281.59,
-        "area": "Deportes (APAL)",
-        "tipo_contrato_limpio": "Servicio"
-      },
-      {
-        "fecha_adjudicacion": "2024-08-20T00:00:00",
-        "objeto": "Ampliación de licencias liga educativa baloncesto de la Dip. Prov. De Málaga",
-        "expediente": "9745/24",
-        "importe": 1500.9,
-        "area": "Deportes (APAL)",
-        "tipo_contrato_limpio": "Servicio"
-      },
-      {
-        "fecha_adjudicacion": "2024-07-01T00:00:00",
-        "objeto": "Organización de circuito Provincial de Baloncesto 3x3, Diputación de Málaga",
-        "expediente": "8335/24",
-        "importe": 1055.0,
-        "area": "Deportes (APAL)",
-        "tipo_contrato_limpio": "Servicio"
-      },
-      {
-        "fecha_adjudicacion": "2023-09-20T00:00:00",
-        "objeto": "Organización y gestión de la Liga Educativa de Baloncesto de la Diputación Provincial de Málaga Temporada 2023-2024",
-        "expediente": "13534/23",
-        "importe": 1606.5,
-        "area": "Deportes (APAL)",
-        "tipo_contrato_limpio": "Servicio"
-      },
-      {
-        "fecha_adjudicacion": "2023-05-31T00:00:00",
-        "objeto": "Organización y gestión del Circuito Provincial 3x3 de Baloncesto",
-        "expediente": "7505/23",
-        "importe": 1055.0,
-        "area": "Deportes (APAL)",
-        "tipo_contrato_limpio": "Servicio"
       }
     ]
   },
@@ -53125,6 +53301,57 @@
     ]
   },
   {
+    "cif": "44****95M",
+    "nombre": "Lorenzo Olea Guerrero",
+    "direccion": "C/ Juan Montoya***************",
+    "tipo_entidad": "Autónomo",
+    "tipo_id": "NIF",
+    "total_importe": 5882.9800000000005,
+    "num_contratos": 5,
+    "contratos": [
+      {
+        "fecha_adjudicacion": "2024-06-03T00:00:00",
+        "objeto": "Packs de bocadillos, refrescos y agua para los voluntarios de protección civil con motivo de evento San Juan",
+        "expediente": "2724/24",
+        "importe": 21.56,
+        "area": "Juventud",
+        "tipo_contrato_limpio": "Suministro"
+      },
+      {
+        "fecha_adjudicacion": "2023-12-21T00:00:00",
+        "objeto": "8 Pack de picnic para voluntarios del III Salón Manga Rincón Go",
+        "expediente": "8462/23",
+        "importe": 22.97,
+        "area": "Juventud",
+        "tipo_contrato_limpio": "Suministro"
+      },
+      {
+        "fecha_adjudicacion": "2023-11-23T00:00:00",
+        "objeto": "Tardeo de música durante el período navideño en Plaza de la Constitución",
+        "expediente": "15869/23",
+        "importe": 3100.0,
+        "area": "Juventud",
+        "tipo_contrato_limpio": "Servicio"
+      },
+      {
+        "fecha_adjudicacion": null,
+        "objeto": "ACTUACIÓN MUSICAL PARA EL EVENTO RINCÓN URBANO",
+        "expediente": "349/22",
+        "importe": 390.5,
+        "area": null,
+        "tipo_contrato_limpio": "Servicio"
+      },
+      {
+        "fecha_adjudicacion": null,
+        "objeto": "PRODUCCIÓN Y ORGANIZACIÓN DEL EVENTO CONCURSO DE FREESTYLE RINCÓN BOOM BAP 2022",
+        "expediente": "1114/22",
+        "importe": 2347.95,
+        "area": null,
+        "tipo_contrato_limpio": "Servicio"
+      }
+    ]
+  },
+  {
     "cif": "52****82D",
     "nombre": "Alfonso Fernández Ocón",
     "direccion": "C/ Campo de Bor***************",
@@ -57472,6 +57699,57 @@
     ]
   },
   {
+    "cif": "44****54D",
+    "nombre": "Álvaro Alcaide Molina",
+    "direccion": ". Calle Malaqui***************",
+    "tipo_entidad": "Autónomo",
+    "tipo_id": "NIF",
+    "total_importe": 3662.13,
+    "num_contratos": 5,
+    "contratos": [
+      {
+        "fecha_adjudicacion": "2023-03-22T00:00:00",
+        "objeto": "Actuación Álvaro Alcaide en la comida de mayores",
+        "expediente": "4037/23",
+        "importe": 347.37,
+        "area": "Bienestar Social",
+        "tipo_contrato_limpio": "Servicio"
+      },
+      {
+        "fecha_adjudicacion": "2023-03-03T00:00:00",
+        "objeto": "Actuación Álvaro Alcaide en la comida Homenaje a los Mayores",
+        "expediente": "3197/23",
+        "importe": 318.42,
+        "area": "Bienestar Social",
+        "tipo_contrato_limpio": "Servicio"
+      },
+      {
+        "fecha_adjudicacion": null,
+        "objeto": "ACTUACIÓN DE ALVARO ALCAIDE EN LA COMIDA DE SOCIOS/AS HOGAR DE JUBILADOS DE LA CALA DEL MORAL",
+        "expediente": "7624/22",
+        "importe": 318.42,
+        "area": null,
+        "tipo_contrato_limpio": "Servicio"
+      },
+      {
+        "fecha_adjudicacion": null,
+        "objeto": "ACTUACIÓN DE ÁLVARO ALCAIDE EN LA COMIDA DE MAYORES",
+        "expediente": "9274/22",
+        "importe": 318.42,
+        "area": null,
+        "tipo_contrato_limpio": "Servicio"
+      },
+      {
+        "fecha_adjudicacion": null,
+        "objeto": "ACTUACIÓN MUSICAL DE ÁLVARO ALCAIDE",
+        "expediente": "9367/22",
+        "importe": 2359.5,
+        "area": null,
+        "tipo_contrato_limpio": "Servicio"
+      }
+    ]
+  },
+  {
     "cif": "B90476367",
     "nombre": "Servievent 2000, SL",
     "direccion": "– Calle La Unión n.º 63 piso 7 2 29006 Málaga",
@@ -58560,41 +58838,6 @@
     ]
   },
   {
-    "cif": "44****95M",
-    "nombre": "Lorenzo Olea Guerrero",
-    "direccion": "C/ Juan Montoya***************",
-    "tipo_entidad": "Autónomo",
-    "tipo_id": "NIF",
-    "total_importe": 3144.5299999999997,
-    "num_contratos": 3,
-    "contratos": [
-      {
-        "fecha_adjudicacion": "2024-06-03T00:00:00",
-        "objeto": "Packs de bocadillos, refrescos y agua para los voluntarios de protección civil con motivo de evento San Juan",
-        "expediente": "2724/24",
-        "importe": 21.56,
-        "area": "Juventud",
-        "tipo_contrato_limpio": "Suministro"
-      },
-      {
-        "fecha_adjudicacion": "2023-12-21T00:00:00",
-        "objeto": "8 Pack de picnic para voluntarios del III Salón Manga Rincón Go",
-        "expediente": "8462/23",
-        "importe": 22.97,
-        "area": "Juventud",
-        "tipo_contrato_limpio": "Suministro"
-      },
-      {
-        "fecha_adjudicacion": "2023-11-23T00:00:00",
-        "objeto": "Tardeo de música durante el período navideño en Plaza de la Constitución",
-        "expediente": "15869/23",
-        "importe": 3100.0,
-        "area": "Juventud",
-        "tipo_contrato_limpio": "Servicio"
-      }
-    ]
-  },
-  {
     "cif": "B61193124",
     "nombre": "Geseme 1996, S.L.",
     "direccion": "Avda, del Comandante Benítez, 14, 15, Distrito Centro, 29001 Málaga",
@@ -58974,6 +59217,25 @@
         "expediente": "12191/22",
         "importe": 3000.0,
         "area": "Deportes (APAL)",
+        "tipo_contrato_limpio": "Servicio"
+      }
+    ]
+  },
+  {
+    "cif": "77****99Z",
+    "nombre": "EMILIO ORTIGOSA CARRANQUE",
+    "direccion": "No disponible",
+    "tipo_entidad": "Autónomo",
+    "tipo_id": "NIF",
+    "total_importe": 3000.0,
+    "num_contratos": 1,
+    "contratos": [
+      {
+        "fecha_adjudicacion": null,
+        "objeto": "PROMOCIÓN DEL MUNICIPIO DE RINCÓN DE LA VICTORIA A NIVEL AUTONÓMICO Y NACIONAL A TRAVÉS DEL VIDEOCLIP VEN A VIVIR LA NAVIDAD",
+        "expediente": "17430/22",
+        "importe": 3000.0,
+        "area": null,
         "tipo_contrato_limpio": "Servicio"
       }
     ]
@@ -59579,6 +59841,25 @@
         "importe": 2147.75,
         "area": "Deportes (APAL)",
         "tipo_contrato_limpio": "Servicio"
+      }
+    ]
+  },
+  {
+    "cif": "24****37S",
+    "nombre": "SALVADOR ALBA MUÑOZ",
+    "direccion": "No disponible",
+    "tipo_entidad": "Autónomo",
+    "tipo_id": "NIF",
+    "total_importe": 2864.4,
+    "num_contratos": 1,
+    "contratos": [
+      {
+        "fecha_adjudicacion": null,
+        "objeto": "BOQUERONES PARA LA XIX EDICIÓN DE LA FIESTA DEL BOQUERÓN VICTORIANO",
+        "expediente": "12759/22",
+        "importe": 2864.4,
+        "area": null,
+        "tipo_contrato_limpio": "Suministro"
       }
     ]
   },
@@ -63439,6 +63720,25 @@
     ]
   },
   {
+    "cif": "B06843114",
+    "nombre": "PROGRATIM 2000 SL",
+    "direccion": "",
+    "tipo_entidad": "SL",
+    "tipo_id": "CIF",
+    "total_importe": 1452.0,
+    "num_contratos": 1,
+    "contratos": [
+      {
+        "fecha_adjudicacion": null,
+        "objeto": "ACTUACIÓN MUSICAL PARA AMENIZAR LA XIX EDICIÓN DE LA FIESTA DEL BOQUERÓN VICTORIANO DE RINCÓN DE LA VICTORIA",
+        "expediente": "12759/22",
+        "importe": 1452.0,
+        "area": null,
+        "tipo_contrato_limpio": "Servicio"
+      }
+    ]
+  },
+  {
     "cif": "G93720787",
     "nombre": "CD MÁLAGA BREAKING",
     "direccion": "",
@@ -63833,6 +64133,41 @@
     ]
   },
   {
+    "cif": "76****76V",
+    "nombre": "MARTA MÉNDEZ VÁZQUEZ",
+    "direccion": "No disponible",
+    "tipo_entidad": "Autónomo",
+    "tipo_id": "NIF",
+    "total_importe": 1355.2,
+    "num_contratos": 3,
+    "contratos": [
+      {
+        "fecha_adjudicacion": null,
+        "objeto": "LIMPIEZA MEDIANTE TÉCNICAS DE TRABAJOS VERTICALES EN ZONA EL CANTAL DE RINCÓN DE LA VICTORIA",
+        "expediente": "16192/21",
+        "importe": 423.5,
+        "area": null,
+        "tipo_contrato_limpio": "Servicio"
+      },
+      {
+        "fecha_adjudicacion": null,
+        "objeto": "LIMPIEZA MEDIANTE TÉCNICAS DE TRABAJOS VERTICALES EN ZONA DE EL MIRADOR DEL CARMEN EN RINCÓN DE LA VICTORIA",
+        "expediente": "3466/22",
+        "importe": 447.7,
+        "area": null,
+        "tipo_contrato_limpio": "Servicio"
+      },
+      {
+        "fecha_adjudicacion": null,
+        "objeto": "DESBROCE DE ZONA VERDE MUNICIPAL UBICADA EN CALLE NOGAL DE RINCÓN DE LA Vª",
+        "expediente": "14503/22",
+        "importe": 484.0,
+        "area": null,
+        "tipo_contrato_limpio": "Servicio"
+      }
+    ]
+  },
+  {
     "cif": "A29233681",
     "nombre": "Palacio de Ferias y Congresos de Málaga - Fycma",
     "direccion": ". Avda. Ortega y Gasset, 201. 29006 Málaga",
@@ -64020,49 +64355,6 @@
         "expediente": "12649/25",
         "importe": 1306.8,
         "area": "Obras y Servicios Generales",
-        "tipo_contrato_limpio": "Servicio"
-      }
-    ]
-  },
-  {
-    "cif": "44****54D",
-    "nombre": "Álvaro Alcaide Molina",
-    "direccion": ". Calle Malaqui***************",
-    "tipo_entidad": "Autónomo",
-    "tipo_id": "NIF",
-    "total_importe": 1302.63,
-    "num_contratos": 4,
-    "contratos": [
-      {
-        "fecha_adjudicacion": "2023-03-22T00:00:00",
-        "objeto": "Actuación Álvaro Alcaide en la comida de mayores",
-        "expediente": "4037/23",
-        "importe": 347.37,
-        "area": "Bienestar Social",
-        "tipo_contrato_limpio": "Servicio"
-      },
-      {
-        "fecha_adjudicacion": "2023-03-03T00:00:00",
-        "objeto": "Actuación Álvaro Alcaide en la comida Homenaje a los Mayores",
-        "expediente": "3197/23",
-        "importe": 318.42,
-        "area": "Bienestar Social",
-        "tipo_contrato_limpio": "Servicio"
-      },
-      {
-        "fecha_adjudicacion": null,
-        "objeto": "ACTUACIÓN DE ALVARO ALCAIDE EN LA COMIDA DE SOCIOS/AS HOGAR DE JUBILADOS DE LA CALA DEL MORAL",
-        "expediente": "7624/22",
-        "importe": 318.42,
-        "area": null,
-        "tipo_contrato_limpio": "Servicio"
-      },
-      {
-        "fecha_adjudicacion": null,
-        "objeto": "ACTUACIÓN DE ÁLVARO ALCAIDE EN LA COMIDA DE MAYORES",
-        "expediente": "9274/22",
-        "importe": 318.42,
-        "area": null,
         "tipo_contrato_limpio": "Servicio"
       }
     ]
@@ -66245,33 +66537,6 @@
     ]
   },
   {
-    "cif": "76****76V",
-    "nombre": "MARTA MÉNDEZ VÁQUEZ",
-    "direccion": "No disponible",
-    "tipo_entidad": "Autónomo",
-    "tipo_id": "NIF",
-    "total_importe": 871.2,
-    "num_contratos": 2,
-    "contratos": [
-      {
-        "fecha_adjudicacion": null,
-        "objeto": "LIMPIEZA MEDIANTE TÉCNICAS DE TRABAJOS VERTICALES EN ZONA EL CANTAL DE RINCÓN DE LA VICTORIA",
-        "expediente": "16192/21",
-        "importe": 423.5,
-        "area": null,
-        "tipo_contrato_limpio": "Servicio"
-      },
-      {
-        "fecha_adjudicacion": null,
-        "objeto": "LIMPIEZA MEDIANTE TÉCNICAS DE TRABAJOS VERTICALES EN ZONA DE EL MIRADOR DEL CARMEN EN RINCÓN DE LA VICTORIA",
-        "expediente": "3466/22",
-        "importe": 447.7,
-        "area": null,
-        "tipo_contrato_limpio": "Servicio"
-      }
-    ]
-  },
-  {
     "cif": "24****77N",
     "nombre": "Dolores Diaz García",
     "direccion": ". Avda. de Mála***************",
@@ -67424,6 +67689,25 @@
     ]
   },
   {
+    "cif": "74****07B",
+    "nombre": "ASUNCIÓN DÍAZ GARCÍA",
+    "direccion": "No disponible",
+    "tipo_entidad": "Autónomo",
+    "tipo_id": "NIF",
+    "total_importe": 600.0,
+    "num_contratos": 1,
+    "contratos": [
+      {
+        "fecha_adjudicacion": null,
+        "objeto": "ACTIVIDAD ENMARCADA DENTRO DE CAD 2021 , DENTRO DE LAS RINCOLIMPIADAS 2021/2022, 4 TALLERES DE MANUALIDADES ONLINE",
+        "expediente": "510/22",
+        "importe": 600.0,
+        "area": null,
+        "tipo_contrato_limpio": "Servicio"
+      }
+    ]
+  },
+  {
     "cif": "G29224163",
     "nombre": "Asociación Cultural Coro Romeros del Carmen",
     "direccion": "Bajos de la Casa de la Cultura. Cala del Moral (Málaga)",
@@ -68463,6 +68747,25 @@
         "importe": 278.3,
         "area": "Obras y Servicios Generales",
         "tipo_contrato_limpio": "Servicio"
+      }
+    ]
+  },
+  {
+    "cif": "24****61S",
+    "nombre": "ANDRÉS OLIVARES MORILLA",
+    "direccion": "No disponible",
+    "tipo_entidad": "Autónomo",
+    "tipo_id": "NIF",
+    "total_importe": 371.13,
+    "num_contratos": 1,
+    "contratos": [
+      {
+        "fecha_adjudicacion": null,
+        "objeto": "TROFEOS PARA LA CELEBRACIÓN DEL TORNEO AÑORETA GOLF",
+        "expediente": "14682/22",
+        "importe": 371.13,
+        "area": "Deportes (APAL)",
+        "tipo_contrato_limpio": "Suministro"
       }
     ]
   },

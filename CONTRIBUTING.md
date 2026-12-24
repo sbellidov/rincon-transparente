@@ -29,14 +29,18 @@ pip install -r requirements-dev.txt
 
 ```bash
 pytest tests/ -v
+node --test tests/test_frontend_xss.mjs   # requiere Node 20+, sin dependencias
 ```
 
-Los tests se organizan en dos módulos:
+Los tests se organizan en estos módulos:
 
 | Fichero | Descripción |
 |---|---|
 | `tests/test_process_data.py` | Tests unitarios de las funciones puras del ETL |
 | `tests/test_integration.py` | Tests de integración: pipeline completo con Excel sintético |
+| `tests/test_publish_data.py` | Ningún NIF de persona física se publica en claro |
+| `tests/test_enrich_data.py` | Los fallos de la API no se guardan como «no encontrado» |
+| `tests/test_frontend_xss.mjs` | Los datos externos se escapan antes de pintarse en la web |
 
 ## Servidor local del frontend
 

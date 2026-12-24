@@ -52,8 +52,20 @@ MAX_RETRIES   = 3
 RETRY_BACKOFF = 2.0  # segundos base para backoff exponencial
 
 
+class ConsultaFallida(Exception):
+    """La API no ha respondido: no se sabe si la empresa existe, así que no se cachea."""
+
+
+class ApiNoDisponible(ConsultaFallida):
+    """Clave inválida o cuota agotada: las siguientes consultas fallarían igual."""
+
+
 def fetch_company(cif: str, api_key: str) -> Optional[dict]:
-    """Consulta la API con reintentos y devuelve los campos útiles, o None si no hay datos."""
+    """Consulta la API con reintentos y devuelve los campos útiles.
+
+    Devuelve None solo si la API confirma que no hay datos de la empresa.
+    Lanza ConsultaFallida o ApiNoDisponible si no se ha podido saber.
+    """
     headers = {**HEADERS, 'X-API-KEY': api_key}
     for attempt in range(1, MAX_RETRIES + 1):
         try:
@@ -66,8 +78,9 @@ def fetch_company(cif: str, api_key: str) -> Optional[dict]:
             if resp.status_code == 404:
                 return None
             if resp.status_code == 401:
-                print(f'  ⚠  API key inválida (401) — verifica APIEMPRESAS_KEY')
-                return None
+                raise ApiNoDisponible('API key inválida (401) — verifica APIEMPRESAS_KEY')
+            if resp.status_code == 429:
+                raise ApiNoDisponible('cuota agotada (429)')
             resp.raise_for_status()
             data = resp.json().get('data') or {}
             if not data:
@@ -92,8 +105,7 @@ def fetch_company(cif: str, api_key: str) -> Optional[dict]:
                 print(f'  ⚠  Intento {attempt}/{MAX_RETRIES} fallido para {cif}: {exc} — reintentando en {wait}s')
                 time.sleep(wait)
             else:
-                print(f'  ⚠  Error definitivo consultando {cif}: {exc}')
-    return None
+                raise ConsultaFallida(str(exc)) from exc
 
 
 def enrich():
@@ -130,8 +142,15 @@ def enrich():
     for contractor in to_query:
         cif    = contractor['cif']
         nombre = contractor.get('nombre', cif)
-        result = fetch_company(cif, api_key)
-        cache[cif] = result  # None = no encontrado, también se cachea
+        try:
+            result = fetch_company(cif, api_key)
+        except ApiNoDisponible as exc:
+            print(f'  ⚠  API no disponible: {exc} — se detiene el enriquecimiento hasta la próxima ejecución')
+            break
+        except ConsultaFallida as exc:
+            print(f'  ⚠  {cif} sin respuesta: {exc} — se reintentará en la próxima ejecución')
+            continue
+        cache[cif] = result  # None = la API confirma que no hay datos
         estado = result.get('status', '—') if result else 'no encontrado'
         print(f'  {cif}  {nombre[:45]:<45}  {estado}')
         nuevos += 1
