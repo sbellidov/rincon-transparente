@@ -392,6 +392,13 @@
     "tipo_id": "CIF"
   },
   {
+    "cif": "B92526995",
+    "nombre": "Instalaciónes Díaz y Serrano, S.L.L.",
+    "direccion": "C/ Clavel, 14, Pol. Cotomar, 29730 Rincón de la Victoria (Málaga)",
+    "tipo_entidad": "SL",
+    "tipo_id": "None"
+  },
+  {
     "cif": "44****59F",
     "nombre": "JOSE ANTONIO LÓPEZ LISBONA",
     "direccion": "No disponible",
@@ -1306,13 +1313,6 @@
     "nombre": "CD MÁLAGA BREAKING",
     "direccion": "",
     "tipo_entidad": "Asociación",
-    "tipo_id": "CIF"
-  },
-  {
-    "cif": "B92526995",
-    "nombre": "Instalaciónes Díaz y Serrano, S.L.L.",
-    "direccion": "C/ Clavel, 14, Pol. Cotomar, 29730 Rincón de la Victoria (Málaga)",
-    "tipo_entidad": "SL",
     "tipo_id": "CIF"
   },
   {

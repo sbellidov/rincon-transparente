@@ -924,7 +924,7 @@
   },
   {
     "contrato_id": "ce5cea5c0033c22b1232b2bf81cb1846",
-    "cif": null,
+    "cif": "B92526995",
     "area_id": NaN,
     "tipo_id": 3,
     "importe": 2041.88,
@@ -1106,7 +1106,7 @@
   },
   {
     "contrato_id": "f5b10c63c7f70f5fb13f6aff1f47f0f5",
-    "cif": null,
+    "cif": "B92202852",
     "area_id": NaN,
     "tipo_id": 4,
     "importe": 166.29,
@@ -1522,7 +1522,7 @@
   },
   {
     "contrato_id": "b2d4af2623be69ccd3de2c5b5dd381b5",
-    "cif": null,
+    "cif": "B92526995",
     "area_id": NaN,
     "tipo_id": 3,
     "importe": 1225.26,
@@ -12026,7 +12026,7 @@
   },
   {
     "contrato_id": "2168db1500f1560a892e5391d41b4514",
-    "cif": null,
+    "cif": "B67515817",
     "area_id": NaN,
     "tipo_id": 3,
     "importe": 868.78,
@@ -14587,7 +14587,7 @@
   },
   {
     "contrato_id": "148457952abf049d5376d006593e3cdf",
-    "cif": null,
+    "cif": "G41036047",
     "area_id": 8.0,
     "tipo_id": 3,
     "importe": 427.0,

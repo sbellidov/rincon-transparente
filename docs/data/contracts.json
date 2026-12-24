@@ -211,7 +211,7 @@
   },
   {
     "fecha_adjudicacion": null,
-    "adjudicatario": "SAVIA SOLUCIONES AVANZADAS EN INFORMÁTICA APLICADA SL. CIF 80004732. CALLE DOCTOR ZAMENHOF, 36.28027 MADRID",
+    "adjudicatario": "SAVIA SOLUCIONES AVANZADAS EN INFORMÁTICA APLICADA SL. CIF 80004732",
     "cif": null,
     "tipo_entidad": "Desconocido",
     "objeto": "SOPORTE Y MANTENIMIENTO DE LA APLICACIÓN GINPIX 7",
@@ -519,7 +519,7 @@
   },
   {
     "fecha_adjudicacion": null,
-    "adjudicatario": "ANTONIO MIGUEL GARCÍA DELGADO-SPORTDIRECT RADIO. AVDA DE LA CANDELARIA, 16, BLOQUE 3, 1º-A. 29730 RINCÓN DE LA VICTORIA (MÁLAGA)",
+    "adjudicatario": "ANTONIO MIGUEL GARCÍA DELGADO-SPORTDIRECT RADIO",
     "cif": null,
     "tipo_entidad": "Desconocido",
     "objeto": "CAMPAÑA PUBLICITARÍA PARA AYUNTAMIENTO DE RINCÓN DE LA VICTORIA",
@@ -757,7 +757,7 @@
   },
   {
     "fecha_adjudicacion": null,
-    "adjudicatario": "ANTONIO MIGUEL GARCÍA DELGADO-SPORTDIRECT RADIO. AVDA DE LA CANDELARIA, 16, BLOQUE 3, 1º-A. 29730 RINCÓN DE LA VICTORIA (MÁLAGA)",
+    "adjudicatario": "ANTONIO MIGUEL GARCÍA DELGADO-SPORTDIRECT RADIO",
     "cif": null,
     "tipo_entidad": "Desconocido",
     "objeto": "CAMPAÑA DE PROMOCIÓN, ENTREVISTAS Y COBERTURA FITUR 2022-PROGRAMA EN DIRECTO CONEXIÓN CON FITUR ENTREVISTAS AUTORIDADES, ETC",
@@ -995,9 +995,9 @@
   },
   {
     "fecha_adjudicacion": null,
-    "adjudicatario": "INSTALACIONES DÍAZ Y SERRANO SLL. CALLE BEZMILIANA, 5, BLOQUE 1º. 29730 RINCÓN DE LA VICTORIA (MÁLAGA)",
-    "cif": null,
-    "tipo_entidad": "Desconocido",
+    "adjudicatario": "INSTALACIONES DÍAZ Y SERRANO SLL",
+    "cif": "B92526995",
+    "tipo_entidad": "SL",
     "objeto": "ALQUILER, MONTAJE Y DESMONTAJE DE CARTEL LUMINOSO FERIA DE BENAGALBÓN Y ARCOS DE LUZ DE LA FERIA DE BENAGALBON 2022",
     "area": null,
     "importe": 2041.88,
@@ -1191,9 +1191,9 @@
   },
   {
     "fecha_adjudicacion": null,
-    "adjudicatario": "SUMINISTROS DE HOSTELERÍA EL GATO SL. AVDA DEL MEDITERRÁNEO, 203-I. 29730 RINCÓN DE LA VICTORIA (MÁLAGA)",
-    "cif": null,
-    "tipo_entidad": "Desconocido",
+    "adjudicatario": "SUMINISTROS DE HOSTELERÍA EL GATO SL",
+    "cif": "B92202852",
+    "tipo_entidad": "SL",
     "objeto": "POLOS DE MANGA CORTA, PANTALONES MULTIBOLSILLOS, PARKA, POLOS MANGAS LARGAS PARA EL PERSONAL DE MEDIO AMBIENTE",
     "area": null,
     "importe": 166.29,
@@ -1639,9 +1639,9 @@
   },
   {
     "fecha_adjudicacion": null,
-    "adjudicatario": "INSTALACIONES DÍAZ Y SERRANO SLL. CALLE BEZMILIANA, 5, BLOQUE 1º. 29730 RINCÓN DE LA VICTORIA (MÁLAGA)",
-    "cif": null,
-    "tipo_entidad": "Desconocido",
+    "adjudicatario": "INSTALACIONES DÍAZ Y SERRANO SLL",
+    "cif": "B92526995",
+    "tipo_entidad": "SL",
     "objeto": "REPARACIÓN DE ALUMBRADO PÚBLICO EN CALLE RIBEIRO DE URB. PARQUE VICTORIA",
     "area": null,
     "importe": 1225.26,
@@ -7603,7 +7603,7 @@
   },
   {
     "fecha_adjudicacion": null,
-    "adjudicatario": "SAVIA SOLUCIONES AVANZADAS EN INFORMÁTICA APLICADA SL. CALLE DOCTOR ZAMENHOF, 36. 28027 MADRID",
+    "adjudicatario": "SAVIA SOLUCIONES AVANZADAS EN INFORMÁTICA APLICADA SL",
     "cif": null,
     "tipo_entidad": "Desconocido",
     "objeto": "FORMACIÓN EN APLICACIÓN GINPIX 7 BONO SOPORTE EXTENDIDO 72 HORAS",
@@ -8443,7 +8443,7 @@
   },
   {
     "fecha_adjudicacion": null,
-    "adjudicatario": "BIOMETRICS & SAFETY IBÉRICA (BST GROUP). AVDA DE FUENCARRAL, 14-16. 28102 ALCOBENDAS (MADRID)",
+    "adjudicatario": "BIOMETRICS & SAFETY IBÉRICA (BST GROUP)",
     "cif": null,
     "tipo_entidad": "Desconocido",
     "objeto": "MANTENIMIENTO DE ASISTENCIA DE ALERTAS E INCIDENCIAS TÉCNICA DE DESFIBRILADORES",
@@ -10137,7 +10137,7 @@
   },
   {
     "fecha_adjudicacion": null,
-    "adjudicatario": "VIVESOGESPORT SL.CIF B-9220169. POL. IND. VILLA ROSA, CALLE CARRIL DE GUETARA, 72. 29004 MÁLAGA",
+    "adjudicatario": "VIVESOGESPORT SL.CIF B-9220169",
     "cif": null,
     "tipo_entidad": "Desconocido",
     "objeto": "EQUIPACIONES DEPORTIVAS DE LOS ALUMNOS DE LA ESCUELA MUNICIPAL DE BALONCESTO TEMPORADA 21/22",
@@ -10165,7 +10165,7 @@
   },
   {
     "fecha_adjudicacion": null,
-    "adjudicatario": "OCIO Y DEPORTE TORRESOL SL. CIF 01619089. CALLE CEUTA, 6. 29730 RINCÓN DE LA VICTORIA (MÁLAGA)",
+    "adjudicatario": "OCIO Y DEPORTE TORRESOL SL. CIF 01619089",
     "cif": null,
     "tipo_entidad": "Desconocido",
     "objeto": "ALQUILER DE CAMPO DE FUTBOL TORRESOL",
@@ -10221,7 +10221,7 @@
   },
   {
     "fecha_adjudicacion": null,
-    "adjudicatario": "VIVESOGESPORT SL.CIF B-9220169. POL. IND. VILLA ROSA, CALLE CARRIL DE GUETARA, 72. 29004 MÁLAGA",
+    "adjudicatario": "VIVESOGESPORT SL.CIF B-9220169",
     "cif": null,
     "tipo_entidad": "Desconocido",
     "objeto": "CAMISETAS PARA EL TORNEO ORGANIZADO POR APAL DEPORTES QUE TENDRÁ LUGAR DEL 20 AL 22 DE MAYO I TORNEO DE BALONCESTO RINCÓN-BASKET NOVASCHOOL LLENO DE VIDA",
@@ -10431,7 +10431,7 @@
   },
   {
     "fecha_adjudicacion": null,
-    "adjudicatario": "BIOMETRICS&SAFETY IBÉRICA (BST GROUP) CIF B-864790178. AVDA DE FUENCARRAL 14-16. 28102 ALCOBENDAS (MADRID)",
+    "adjudicatario": "BIOMETRICS&SAFETY IBÉRICA (BST GROUP) CIF B-864790178",
     "cif": null,
     "tipo_entidad": "Desconocido",
     "objeto": "MANTENIMIENTO Y ASISTENCIA E INCIDENCIAS TÉCNICAS DESFIBRILADORES DEL PABELLÓN RUBÉ RUZAFA",
@@ -12489,7 +12489,7 @@
   },
   {
     "fecha_adjudicacion": null,
-    "adjudicatario": "JAVIER RODRÍGUEZ RODRÍGUEZ. BOULEVARD DE LOUIS PASTEUR, 18 A, 3º-A. MÁLAGA",
+    "adjudicatario": "JAVIER RODRÍGUEZ RODRÍGUEZ",
     "cif": null,
     "tipo_entidad": "Desconocido",
     "objeto": "MÚSICA Y ANIMACIÓN EN EL HOMANAJE A LA DISCOTECA YO",
@@ -12853,7 +12853,7 @@
   },
   {
     "fecha_adjudicacion": null,
-    "adjudicatario": "PROYECTO HIDALTRI SL. CIF B-9866128. CALLE SIERRA DE GRAZALEMA, 7. MÁLAGA",
+    "adjudicatario": "PROYECTO HIDALTRI SL. CIF B-9866128",
     "cif": null,
     "tipo_entidad": "Desconocido",
     "objeto": "REPRESENTACIÓN DEL ESPECTÁCULO HARA EL ESPIRITU DE LA SELVA EN EL FESTIVAL DE TEATRO FAMILIAR",
@@ -12951,9 +12951,9 @@
   },
   {
     "fecha_adjudicacion": null,
-    "adjudicatario": "ARTISTAMENTE SL. CALLE BOLIVIA, 239, 1º PLANTA. 08020 BARCELONA",
-    "cif": null,
-    "tipo_entidad": "Desconocido",
+    "adjudicatario": "ARTISTAMENTE SL",
+    "cif": "B67515817",
+    "tipo_entidad": "SL",
     "objeto": "ACTUACIÓN MUSICAL EN EL PATIO DEL AYUNTAMIENTO CON MOTIVO DEL 187 ANIV DE LA CONSTITUCIÓN DEL PRIMER AYTO DEL MUNICIPIO",
     "area": null,
     "importe": 868.78,
@@ -13077,7 +13077,7 @@
   },
   {
     "fecha_adjudicacion": null,
-    "adjudicatario": "OHLA SERVICIOS-INGESAN SA. CALLE PEPITA BARRIENTOS , 7, EDIF GALIALITORAL OF. 404. 29004 MÁLAGA",
+    "adjudicatario": "OHLA SERVICIOS-INGESAN SA",
     "cif": null,
     "tipo_entidad": "Desconocido",
     "objeto": "LIMPIEZA DE ASEOS PÚBLICOS UBICADOS FRENTE A LA OFIC. DE TURISMO POR LA CELEBRACIÓN DE LA TRAIL NOCTURNA LA JÁBEGA",
@@ -14477,7 +14477,7 @@
   },
   {
     "fecha_adjudicacion": null,
-    "adjudicatario": "VIVESOGESTSPORT.SL. POL. IND. VILLA ROSA, CALLE CARRIL DE GUETARA, 72. 29004 MÁLAGA",
+    "adjudicatario": "VIVESOGESTSPORT.SL",
     "cif": null,
     "tipo_entidad": "Desconocido",
     "objeto": "PUBLICIDAD A TRAVÉS DE LA INSERCIÓN DEL NOMBRE Y LOGO DE LA CUEVA DEL TESORO DE LA ESCUELA MUNICIPAL DE FUTBOL SALA",
@@ -14589,7 +14589,7 @@
   },
   {
     "fecha_adjudicacion": null,
-    "adjudicatario": "GRANADA COMUNICACIONES 2012, SLU. CALLE CHILE, 14. 18191 PINOS GENIL (GRANADA)",
+    "adjudicatario": "GRANADA COMUNICACIONES 2012, SLU",
     "cif": null,
     "tipo_entidad": "Desconocido",
     "objeto": "PUENTE DE LUCES PARA LOS VEHÍCULOS Y EQUIPAMIENTO NECESARIO PARA EL BUEN FUNCIONAMIENTO DE ELLOS PARA LAS EMERGENCIAS",
@@ -15709,9 +15709,9 @@
   },
   {
     "fecha_adjudicacion": null,
-    "adjudicatario": "REAL FEDERACIÓN ANDALUZA DE FÚTBOL. CALLE TOMÁS PÉREZ, 57. 41006 SEVILLA",
-    "cif": null,
-    "tipo_entidad": "Desconocido",
+    "adjudicatario": "REAL FEDERACIÓN ANDALUZA DE FÚTBOL",
+    "cif": "G41036047",
+    "tipo_entidad": "Asociación",
     "objeto": "GESTIÓN DE LOS DERECHOS DE INSCRIPCIÓN EN LIGA FEDERADA DE LOS EQUIPOS SENIOR Y JUVENIL DE FÚTBOL SALA 2022/2023",
     "area": "Deportes (APAL)",
     "importe": 427.0,
@@ -15751,7 +15751,7 @@
   },
   {
     "fecha_adjudicacion": null,
-    "adjudicatario": "I2A PROYECTOS INFORM´TICOS SA. CALLE FUERTEVENTURA, 4, OFICINA 0,3. 28703 SAN SEBASTÍAN DE LOS REYES (MADRID)",
+    "adjudicatario": "I2A PROYECTOS INFORM´TICOS SA",
     "cif": null,
     "tipo_entidad": "Desconocido",
     "objeto": "REACTIVACIÓN DE LA APLICACIÓN CRONOS, PARA GESTIÓN DE INSTALACIONES DEPORTIVAS Y CONTROL DE ACCESOS",
@@ -20049,7 +20049,7 @@
   },
   {
     "fecha_adjudicacion": null,
-    "adjudicatario": "GRUPO EOSIBÉRICA SL. CIF 14461511. POL. IND. DE LA TORRECILLA, CENTRO DE LA TORRE II, NAVE 17, OFICINA 114. 14103 CÓRDOBA",
+    "adjudicatario": "GRUPO EOSIBÉRICA SL. CIF 14461511",
     "cif": null,
     "tipo_entidad": "Desconocido",
     "objeto": "1 TOTEM Y 1 NUC PARA IMPLANTAR UNA GESTIÓN DE COLAS EN EL ÁREA DE BIENESTAR SOCIAL",
@@ -20385,7 +20385,7 @@
   },
   {
     "fecha_adjudicacion": null,
-    "adjudicatario": "EUDITA. CIF 2945877S. CALLE GRANADA, 44, 3 D. 29015 MÁLAGA",
+    "adjudicatario": "EUDITA. CIF 2945877S",
     "cif": null,
     "tipo_entidad": "Desconocido",
     "objeto": "ELABORACIÓN DE INFORME PERICIAL PARA SER APORTADO EN EL PROCED.ORD. 353/2021",

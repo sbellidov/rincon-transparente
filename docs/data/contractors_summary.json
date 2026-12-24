@@ -18524,6 +18524,285 @@
     ]
   },
   {
+    "cif": "B92526995",
+    "nombre": "Instalaciónes Díaz y Serrano, S.L.L.",
+    "direccion": "C/ Clavel, 14, Pol. Cotomar, 29730 Rincón de la Victoria (Málaga)",
+    "tipo_entidad": "SL",
+    "tipo_id": "None",
+    "total_importe": 99745.86,
+    "num_contratos": 33,
+    "contratos": [
+      {
+        "fecha_adjudicacion": "2026-05-08T00:00:00",
+        "objeto": "Reparación del videomarcador electrónico del Campo de Fútbol de Rincón de la Victoria",
+        "expediente": "05856/26",
+        "importe": 552.41,
+        "area": "Deportes (APAL)",
+        "tipo_contrato_limpio": "Servicio"
+      },
+      {
+        "fecha_adjudicacion": "2026-04-22T00:00:00",
+        "objeto": "Instalación de vidiomarcador electrónico en Campo de Fútbol de Benagalbón",
+        "expediente": "04923/26",
+        "importe": 14628.34,
+        "area": "Deportes (APAL)",
+        "tipo_contrato_limpio": "Suministro"
+      },
+      {
+        "fecha_adjudicacion": "2026-02-05T00:00:00",
+        "objeto": "Anemómetro para fuente en Casa Fuerte Bezmiliana",
+        "expediente": "00333/26",
+        "importe": 413.34,
+        "area": "Obras y Servicios Generales",
+        "tipo_contrato_limpio": "Suministro"
+      },
+      {
+        "fecha_adjudicacion": "2025-11-29T00:00:00",
+        "objeto": "Reparación marcador del Campo de Fútbol de Rincón de la Victoria",
+        "expediente": "14223/25",
+        "importe": 3351.86,
+        "area": "Deportes (APAL)",
+        "tipo_contrato_limpio": "Servicio"
+      },
+      {
+        "fecha_adjudicacion": "2025-10-16T00:00:00",
+        "objeto": "Cambio ubicación cuadro alumbrado público CM0052 en Plaza San Francisco",
+        "expediente": "11932/25",
+        "importe": 10921.54,
+        "area": "Obras y Servicios Generales",
+        "tipo_contrato_limpio": "Obras"
+      },
+      {
+        "fecha_adjudicacion": "2025-06-02T00:00:00",
+        "objeto": "Montaje y reconexión de protectores led del Pabellón Deportivo Municipal Rubén Ruzafa",
+        "expediente": "7074/25",
+        "importe": 729.03,
+        "area": "Deportes (APAL)",
+        "tipo_contrato_limpio": "Suministro"
+      },
+      {
+        "fecha_adjudicacion": "2025-03-25T00:00:00",
+        "objeto": "Sustitución del reloj programador de iluminación de la fachada del Ayuntamiento",
+        "expediente": "03162/25",
+        "importe": 272.25,
+        "area": "Obras y Servicios Generales",
+        "tipo_contrato_limpio": "Suministro"
+      },
+      {
+        "fecha_adjudicacion": "2025-03-19T00:00:00",
+        "objeto": "Reparación avería existente en las torretas del Campo de Fútbol de Benagalbón",
+        "expediente": "02585/25",
+        "importe": 574.75,
+        "area": "Deportes (APAL)",
+        "tipo_contrato_limpio": "Servicio"
+      },
+      {
+        "fecha_adjudicacion": "2024-12-18T00:00:00",
+        "objeto": "Modificación cable aereo de alumbrado público en el Lagar Bajo",
+        "expediente": "14069/24",
+        "importe": 1709.13,
+        "area": "Infraestructuras",
+        "tipo_contrato_limpio": "Suministro"
+      },
+      {
+        "fecha_adjudicacion": "2024-11-26T00:00:00",
+        "objeto": "Focos para sustitución de campanas led en Pabellón Cubierto de Torre de Benagalbón",
+        "expediente": "13784/24",
+        "importe": 4555.73,
+        "area": "Deportes (APAL)",
+        "tipo_contrato_limpio": "Suministro"
+      },
+      {
+        "fecha_adjudicacion": "2024-09-25T00:00:00",
+        "objeto": "Sustitución iluminación LED RGBW en fachada de Ayuntamiento",
+        "expediente": "10182/24",
+        "importe": 4978.79,
+        "area": "Obras y Servicios Generales",
+        "tipo_contrato_limpio": "Suministro"
+      },
+      {
+        "fecha_adjudicacion": "2024-07-23T00:00:00",
+        "objeto": "Instalación de farolas en pasaje entre Avda. Jábega y la guardería municipal de La Cala del Moral",
+        "expediente": "8635/24",
+        "importe": 5862.7,
+        "area": "Obras y Servicios Generales",
+        "tipo_contrato_limpio": "Obras"
+      },
+      {
+        "fecha_adjudicacion": "2024-06-26T00:00:00",
+        "objeto": "Colocación de banderitas por las calles del pueblo con motivo de la Feria de la Cala del Moral 2024",
+        "expediente": "5983/24",
+        "importe": 1542.75,
+        "area": "Ferias y Fiestas",
+        "tipo_contrato_limpio": "Servicio"
+      },
+      {
+        "fecha_adjudicacion": "2024-05-02T00:00:00",
+        "objeto": "Canalización línea de alumbrado público en Parque la Candelaria",
+        "expediente": "5318/24",
+        "importe": 2856.74,
+        "area": "Obras y Servicios Generales",
+        "tipo_contrato_limpio": "Obras"
+      },
+      {
+        "fecha_adjudicacion": "2023-10-23T00:00:00",
+        "objeto": "Columna de alumbrado público en zona de aparcamiento de la Estación de Torre de Benagalbón",
+        "expediente": "4516/23",
+        "importe": 1390.62,
+        "area": "Obras y Servicios Generales",
+        "tipo_contrato_limpio": "Suministro"
+      },
+      {
+        "fecha_adjudicacion": "2023-09-29T00:00:00",
+        "objeto": "Legalización e instalación eléctrica en Sala Mare Nostrum",
+        "expediente": "8986/23",
+        "importe": 2976.2,
+        "area": "Cultura",
+        "tipo_contrato_limpio": "Servicio"
+      },
+      {
+        "fecha_adjudicacion": "2023-09-05T00:00:00",
+        "objeto": "Sustitución de algunas lámparas y pantallas LED en pabellón Rubén Ruzafa para celebración XII Torneo Baloncesto Costa del Sol",
+        "expediente": "12513/23",
+        "importe": 2470.69,
+        "area": "Deportes (APAL)",
+        "tipo_contrato_limpio": "Servicio"
+      },
+      {
+        "fecha_adjudicacion": "2023-06-28T00:00:00",
+        "objeto": "Montaje y desmontaje de banderolas en la Feria de Rincón de la Victoria 2023",
+        "expediente": "5218/23",
+        "importe": 1415.7,
+        "area": "Ferias y Fiestas",
+        "tipo_contrato_limpio": "Servicio"
+      },
+      {
+        "fecha_adjudicacion": "2023-06-20T00:00:00",
+        "objeto": "Montaje y desmontaje de banderolas en la Feria de La Cala del Moral 2023",
+        "expediente": "3931/23",
+        "importe": 1497.38,
+        "area": "Ferias y Fiestas",
+        "tipo_contrato_limpio": "Servicio"
+      },
+      {
+        "fecha_adjudicacion": "2023-01-20T00:00:00",
+        "objeto": "Campanas led en el Pabellón Cubierto de Torre de Benagalbón",
+        "expediente": "1098/23",
+        "importe": 2719.51,
+        "area": "Deportes (APAL)",
+        "tipo_contrato_limpio": "Suministro"
+      },
+      {
+        "fecha_adjudicacion": "2023-01-20T00:00:00",
+        "objeto": "Suministro y montaje cartel Feria 2023 y alquiler y montaje de 6 arcos con iluminación led para la Feria de Benagalbón 2023",
+        "expediente": "15118/22",
+        "importe": 3182.36,
+        "area": "Ferias y Fiestas",
+        "tipo_contrato_limpio": "Suministro"
+      },
+      {
+        "fecha_adjudicacion": null,
+        "objeto": "ALQUILER, MONTAJE Y DESMONTAJE DE CARTEL LUMINOSO FERIA DE BENAGALBÓN Y ARCOS DE LUZ DE LA FERIA DE BENAGALBON 2022",
+        "expediente": "14696/21",
+        "importe": 2041.88,
+        "area": null,
+        "tipo_contrato_limpio": "Servicio"
+      },
+      {
+        "fecha_adjudicacion": null,
+        "objeto": "REPARACIÓN DE ALUMBRADO PÚBLICO EN CALLE RIBEIRO DE URB. PARQUE VICTORIA",
+        "expediente": "310/22",
+        "importe": 1225.26,
+        "area": null,
+        "tipo_contrato_limpio": "Servicio"
+      },
+      {
+        "fecha_adjudicacion": null,
+        "objeto": "ACOMETIDA ALUMBRADO PÚBLICO DESDE CEMENTERIO DE RINCÓN DE LA Vª A PARQUE LAS CANTERAS",
+        "expediente": "4259/22",
+        "importe": 2612.05,
+        "area": null,
+        "tipo_contrato_limpio": "Servicio"
+      },
+      {
+        "fecha_adjudicacion": null,
+        "objeto": "INSTALACIÓN ELÉCTRICA PARA NUEVO CONTADOR DE ALUMBRADO PÚBLICO EN CALLE LA CORTA",
+        "expediente": "4230/22",
+        "importe": 2918.01,
+        "area": null,
+        "tipo_contrato_limpio": "Servicio"
+      },
+      {
+        "fecha_adjudicacion": null,
+        "objeto": "REFORMA Y LEGALIZACIÓN DE INSTALACIÓN ELÉCTRICA HOGAR DEL JUBILADO DE LA CALA DEL MORAL",
+        "expediente": "2215/21",
+        "importe": 3505.98,
+        "area": null,
+        "tipo_contrato_limpio": "Servicio"
+      },
+      {
+        "fecha_adjudicacion": null,
+        "objeto": "DESPLAZAMIENTO DE FAROLA EN AVDA DE LA CANDELARIA",
+        "expediente": "5719/22",
+        "importe": 533.99,
+        "area": null,
+        "tipo_contrato_limpio": "Servicio"
+      },
+      {
+        "fecha_adjudicacion": null,
+        "objeto": "AMPLIACIÓN E ILUMINACIÓN ALUMBRADO PÚBLICO EN PASEO MARÍTIMO PASAJE SAN DIEGO",
+        "expediente": "3619/22",
+        "importe": 6381.64,
+        "area": null,
+        "tipo_contrato_limpio": "Obras"
+      },
+      {
+        "fecha_adjudicacion": null,
+        "objeto": "LEGALIZACIÓN DE LA INSTALACIÓN ELECTRICA DEL HOGAR DEL JUBILADO DE TORRE DE BENAGALBÓN",
+        "expediente": "6593/22",
+        "importe": 3561.85,
+        "area": null,
+        "tipo_contrato_limpio": "Servicio"
+      },
+      {
+        "fecha_adjudicacion": null,
+        "objeto": "MONTAJE Y DESMONTAJE DE BANDEROLAS EN LA FERIA DE LA CALA DEL MORAL 2022",
+        "expediente": "9357/22",
+        "importe": 2622.68,
+        "area": null,
+        "tipo_contrato_limpio": "Servicio"
+      },
+      {
+        "fecha_adjudicacion": null,
+        "objeto": "REUBICACIÓN CONTADOR EN INSTALACIONES DE SKATEPARK",
+        "expediente": "8152/22",
+        "importe": 3260.2,
+        "area": "Deportes (APAL)",
+        "tipo_contrato_limpio": "Servicio"
+      },
+      {
+        "fecha_adjudicacion": null,
+        "objeto": "MONTAJE Y DESMONTAJE DE BANDEROLAS EN LA FERIA DE RINCÓN DE LA Vª 2022",
+        "expediente": "9367/22",
+        "importe": 2480.5,
+        "area": null,
+        "tipo_contrato_limpio": "Servicio"
+      },
+      {
+        "fecha_adjudicacion": null,
+        "objeto": "Reparación alumbrado exterior del cementerio de La Cala del Moral",
+        "expediente": "16937/22",
+        "importe": 0.0,
+        "area": null,
+        "tipo_contrato_limpio": "Suministro"
+      }
+    ],
+    "sector": "Instalaciones eléctricas",
+    "sector_cnae": "4321",
+    "fecha_constitucion": null,
+    "estado_registral": null
+  },
+  {
     "cif": "B38277000",
     "nombre": "Olimata, S.L.",
     "direccion": "C/ Rosal, 23, Urb. Cotomar, 29730 Rincón de la Victoria (Málaga)",
@@ -19404,269 +19683,6 @@
     ]
   },
   {
-    "cif": "B92526995",
-    "nombre": "Instalaciónes Díaz y Serrano, S.L.L.",
-    "direccion": "C/ Clavel, 14, Pol. Cotomar, 29730 Rincón de la Victoria (Málaga)",
-    "tipo_entidad": "SL",
-    "tipo_id": "CIF",
-    "total_importe": 96478.71999999999,
-    "num_contratos": 31,
-    "contratos": [
-      {
-        "fecha_adjudicacion": "2026-05-08T00:00:00",
-        "objeto": "Reparación del videomarcador electrónico del Campo de Fútbol de Rincón de la Victoria",
-        "expediente": "05856/26",
-        "importe": 552.41,
-        "area": "Deportes (APAL)",
-        "tipo_contrato_limpio": "Servicio"
-      },
-      {
-        "fecha_adjudicacion": "2026-04-22T00:00:00",
-        "objeto": "Instalación de vidiomarcador electrónico en Campo de Fútbol de Benagalbón",
-        "expediente": "04923/26",
-        "importe": 14628.34,
-        "area": "Deportes (APAL)",
-        "tipo_contrato_limpio": "Suministro"
-      },
-      {
-        "fecha_adjudicacion": "2026-02-05T00:00:00",
-        "objeto": "Anemómetro para fuente en Casa Fuerte Bezmiliana",
-        "expediente": "00333/26",
-        "importe": 413.34,
-        "area": "Obras y Servicios Generales",
-        "tipo_contrato_limpio": "Suministro"
-      },
-      {
-        "fecha_adjudicacion": "2025-11-29T00:00:00",
-        "objeto": "Reparación marcador del Campo de Fútbol de Rincón de la Victoria",
-        "expediente": "14223/25",
-        "importe": 3351.86,
-        "area": "Deportes (APAL)",
-        "tipo_contrato_limpio": "Servicio"
-      },
-      {
-        "fecha_adjudicacion": "2025-10-16T00:00:00",
-        "objeto": "Cambio ubicación cuadro alumbrado público CM0052 en Plaza San Francisco",
-        "expediente": "11932/25",
-        "importe": 10921.54,
-        "area": "Obras y Servicios Generales",
-        "tipo_contrato_limpio": "Obras"
-      },
-      {
-        "fecha_adjudicacion": "2025-06-02T00:00:00",
-        "objeto": "Montaje y reconexión de protectores led del Pabellón Deportivo Municipal Rubén Ruzafa",
-        "expediente": "7074/25",
-        "importe": 729.03,
-        "area": "Deportes (APAL)",
-        "tipo_contrato_limpio": "Suministro"
-      },
-      {
-        "fecha_adjudicacion": "2025-03-25T00:00:00",
-        "objeto": "Sustitución del reloj programador de iluminación de la fachada del Ayuntamiento",
-        "expediente": "03162/25",
-        "importe": 272.25,
-        "area": "Obras y Servicios Generales",
-        "tipo_contrato_limpio": "Suministro"
-      },
-      {
-        "fecha_adjudicacion": "2025-03-19T00:00:00",
-        "objeto": "Reparación avería existente en las torretas del Campo de Fútbol de Benagalbón",
-        "expediente": "02585/25",
-        "importe": 574.75,
-        "area": "Deportes (APAL)",
-        "tipo_contrato_limpio": "Servicio"
-      },
-      {
-        "fecha_adjudicacion": "2024-12-18T00:00:00",
-        "objeto": "Modificación cable aereo de alumbrado público en el Lagar Bajo",
-        "expediente": "14069/24",
-        "importe": 1709.13,
-        "area": "Infraestructuras",
-        "tipo_contrato_limpio": "Suministro"
-      },
-      {
-        "fecha_adjudicacion": "2024-11-26T00:00:00",
-        "objeto": "Focos para sustitución de campanas led en Pabellón Cubierto de Torre de Benagalbón",
-        "expediente": "13784/24",
-        "importe": 4555.73,
-        "area": "Deportes (APAL)",
-        "tipo_contrato_limpio": "Suministro"
-      },
-      {
-        "fecha_adjudicacion": "2024-09-25T00:00:00",
-        "objeto": "Sustitución iluminación LED RGBW en fachada de Ayuntamiento",
-        "expediente": "10182/24",
-        "importe": 4978.79,
-        "area": "Obras y Servicios Generales",
-        "tipo_contrato_limpio": "Suministro"
-      },
-      {
-        "fecha_adjudicacion": "2024-07-23T00:00:00",
-        "objeto": "Instalación de farolas en pasaje entre Avda. Jábega y la guardería municipal de La Cala del Moral",
-        "expediente": "8635/24",
-        "importe": 5862.7,
-        "area": "Obras y Servicios Generales",
-        "tipo_contrato_limpio": "Obras"
-      },
-      {
-        "fecha_adjudicacion": "2024-06-26T00:00:00",
-        "objeto": "Colocación de banderitas por las calles del pueblo con motivo de la Feria de la Cala del Moral 2024",
-        "expediente": "5983/24",
-        "importe": 1542.75,
-        "area": "Ferias y Fiestas",
-        "tipo_contrato_limpio": "Servicio"
-      },
-      {
-        "fecha_adjudicacion": "2024-05-02T00:00:00",
-        "objeto": "Canalización línea de alumbrado público en Parque la Candelaria",
-        "expediente": "5318/24",
-        "importe": 2856.74,
-        "area": "Obras y Servicios Generales",
-        "tipo_contrato_limpio": "Obras"
-      },
-      {
-        "fecha_adjudicacion": "2023-10-23T00:00:00",
-        "objeto": "Columna de alumbrado público en zona de aparcamiento de la Estación de Torre de Benagalbón",
-        "expediente": "4516/23",
-        "importe": 1390.62,
-        "area": "Obras y Servicios Generales",
-        "tipo_contrato_limpio": "Suministro"
-      },
-      {
-        "fecha_adjudicacion": "2023-09-29T00:00:00",
-        "objeto": "Legalización e instalación eléctrica en Sala Mare Nostrum",
-        "expediente": "8986/23",
-        "importe": 2976.2,
-        "area": "Cultura",
-        "tipo_contrato_limpio": "Servicio"
-      },
-      {
-        "fecha_adjudicacion": "2023-09-05T00:00:00",
-        "objeto": "Sustitución de algunas lámparas y pantallas LED en pabellón Rubén Ruzafa para celebración XII Torneo Baloncesto Costa del Sol",
-        "expediente": "12513/23",
-        "importe": 2470.69,
-        "area": "Deportes (APAL)",
-        "tipo_contrato_limpio": "Servicio"
-      },
-      {
-        "fecha_adjudicacion": "2023-06-28T00:00:00",
-        "objeto": "Montaje y desmontaje de banderolas en la Feria de Rincón de la Victoria 2023",
-        "expediente": "5218/23",
-        "importe": 1415.7,
-        "area": "Ferias y Fiestas",
-        "tipo_contrato_limpio": "Servicio"
-      },
-      {
-        "fecha_adjudicacion": "2023-06-20T00:00:00",
-        "objeto": "Montaje y desmontaje de banderolas en la Feria de La Cala del Moral 2023",
-        "expediente": "3931/23",
-        "importe": 1497.38,
-        "area": "Ferias y Fiestas",
-        "tipo_contrato_limpio": "Servicio"
-      },
-      {
-        "fecha_adjudicacion": "2023-01-20T00:00:00",
-        "objeto": "Campanas led en el Pabellón Cubierto de Torre de Benagalbón",
-        "expediente": "1098/23",
-        "importe": 2719.51,
-        "area": "Deportes (APAL)",
-        "tipo_contrato_limpio": "Suministro"
-      },
-      {
-        "fecha_adjudicacion": "2023-01-20T00:00:00",
-        "objeto": "Suministro y montaje cartel Feria 2023 y alquiler y montaje de 6 arcos con iluminación led para la Feria de Benagalbón 2023",
-        "expediente": "15118/22",
-        "importe": 3182.36,
-        "area": "Ferias y Fiestas",
-        "tipo_contrato_limpio": "Suministro"
-      },
-      {
-        "fecha_adjudicacion": null,
-        "objeto": "ACOMETIDA ALUMBRADO PÚBLICO DESDE CEMENTERIO DE RINCÓN DE LA Vª A PARQUE LAS CANTERAS",
-        "expediente": "4259/22",
-        "importe": 2612.05,
-        "area": null,
-        "tipo_contrato_limpio": "Servicio"
-      },
-      {
-        "fecha_adjudicacion": null,
-        "objeto": "INSTALACIÓN ELÉCTRICA PARA NUEVO CONTADOR DE ALUMBRADO PÚBLICO EN CALLE LA CORTA",
-        "expediente": "4230/22",
-        "importe": 2918.01,
-        "area": null,
-        "tipo_contrato_limpio": "Servicio"
-      },
-      {
-        "fecha_adjudicacion": null,
-        "objeto": "REFORMA Y LEGALIZACIÓN DE INSTALACIÓN ELÉCTRICA HOGAR DEL JUBILADO DE LA CALA DEL MORAL",
-        "expediente": "2215/21",
-        "importe": 3505.98,
-        "area": null,
-        "tipo_contrato_limpio": "Servicio"
-      },
-      {
-        "fecha_adjudicacion": null,
-        "objeto": "DESPLAZAMIENTO DE FAROLA EN AVDA DE LA CANDELARIA",
-        "expediente": "5719/22",
-        "importe": 533.99,
-        "area": null,
-        "tipo_contrato_limpio": "Servicio"
-      },
-      {
-        "fecha_adjudicacion": null,
-        "objeto": "AMPLIACIÓN E ILUMINACIÓN ALUMBRADO PÚBLICO EN PASEO MARÍTIMO PASAJE SAN DIEGO",
-        "expediente": "3619/22",
-        "importe": 6381.64,
-        "area": null,
-        "tipo_contrato_limpio": "Obras"
-      },
-      {
-        "fecha_adjudicacion": null,
-        "objeto": "LEGALIZACIÓN DE LA INSTALACIÓN ELECTRICA DEL HOGAR DEL JUBILADO DE TORRE DE BENAGALBÓN",
-        "expediente": "6593/22",
-        "importe": 3561.85,
-        "area": null,
-        "tipo_contrato_limpio": "Servicio"
-      },
-      {
-        "fecha_adjudicacion": null,
-        "objeto": "MONTAJE Y DESMONTAJE DE BANDEROLAS EN LA FERIA DE LA CALA DEL MORAL 2022",
-        "expediente": "9357/22",
-        "importe": 2622.68,
-        "area": null,
-        "tipo_contrato_limpio": "Servicio"
-      },
-      {
-        "fecha_adjudicacion": null,
-        "objeto": "REUBICACIÓN CONTADOR EN INSTALACIONES DE SKATEPARK",
-        "expediente": "8152/22",
-        "importe": 3260.2,
-        "area": "Deportes (APAL)",
-        "tipo_contrato_limpio": "Servicio"
-      },
-      {
-        "fecha_adjudicacion": null,
-        "objeto": "MONTAJE Y DESMONTAJE DE BANDEROLAS EN LA FERIA DE RINCÓN DE LA Vª 2022",
-        "expediente": "9367/22",
-        "importe": 2480.5,
-        "area": null,
-        "tipo_contrato_limpio": "Servicio"
-      },
-      {
-        "fecha_adjudicacion": null,
-        "objeto": "Reparación alumbrado exterior del cementerio de La Cala del Moral",
-        "expediente": "16937/22",
-        "importe": 0.0,
-        "area": null,
-        "tipo_contrato_limpio": "Suministro"
-      }
-    ],
-    "sector": "Instalaciones eléctricas",
-    "sector_cnae": "4321",
-    "fecha_constitucion": null,
-    "estado_registral": null
-  },
-  {
     "cif": "44****10X",
     "nombre": "Manuel Arévalo Gómez",
     "direccion": "Calaplaya, Bloq***************",
@@ -19964,268 +19980,13 @@
     "estado_registral": "ACTIVA"
   },
   {
-    "cif": "B09887928",
-    "nombre": "Meta Producciones Escénicas, S.L.",
-    "direccion": "C/ Marqués de la Sonora, 20, 29738 Torre de Benagalbón (Málaga)",
-    "tipo_entidad": "SL",
-    "tipo_id": "CIF",
-    "total_importe": 88732.18,
-    "num_contratos": 30,
-    "contratos": [
-      {
-        "fecha_adjudicacion": "2026-09-25T00:00:00",
-        "objeto": "Representación obra \"Podrías ser tú\" en IES Bezmiliana, Día Mundial de la Salud Mental",
-        "expediente": "013883/26",
-        "importe": 3025.0,
-        "area": "Bienestar Social",
-        "tipo_contrato_limpio": "Servicio"
-      },
-      {
-        "fecha_adjudicacion": "2026-04-10T00:00:00",
-        "objeto": "Representación de la obra \"Hambre\", Programación Proyecto \"De la Escuela al Teatro\"",
-        "expediente": "01333/26",
-        "importe": 2843.5,
-        "area": "Cultura",
-        "tipo_contrato_limpio": "Servicio"
-      },
-      {
-        "fecha_adjudicacion": "2025-12-03T00:00:00",
-        "objeto": "Actuación del Grupo Musical Sótano Sur en el Parque Infantil de la Torre con motivo de la Programación de Navidad",
-        "expediente": "11813/25",
-        "importe": 3267.0,
-        "area": "Ferias y Fiestas",
-        "tipo_contrato_limpio": "Servicio"
-      },
-      {
-        "fecha_adjudicacion": "2025-11-10T00:00:00",
-        "objeto": "Representación obra \"Manuela, la Koala\", Programación Navidad 2025",
-        "expediente": "3706/25",
-        "importe": 1210.0,
-        "area": "Cultura",
-        "tipo_contrato_limpio": "Servicio"
-      },
-      {
-        "fecha_adjudicacion": "2025-10-21T00:00:00",
-        "objeto": "Escape Room, Programación\" Día Internacional de las Bibliotecas\"",
-        "expediente": "12263/25",
-        "importe": 1815.0,
-        "area": "Cultura",
-        "tipo_contrato_limpio": "Servicio"
-      },
-      {
-        "fecha_adjudicacion": "2025-10-17T00:00:00",
-        "objeto": "Representación teatral Obra \"La Linterna de Jack\"",
-        "expediente": "3706/25",
-        "importe": 1028.5,
-        "area": "Cultura",
-        "tipo_contrato_limpio": "Servicio"
-      },
-      {
-        "fecha_adjudicacion": "2025-04-11T00:00:00",
-        "objeto": "Actuación de Mónica Tapiador en el Centro de Folclore, Programació Cultural de Rincón de la Victoria 2025",
-        "expediente": "3706/25",
-        "importe": 363.0,
-        "area": "Cultura",
-        "tipo_contrato_limpio": "Servicio"
-      },
-      {
-        "fecha_adjudicacion": "2025-04-11T00:00:00",
-        "objeto": "Actuación de Patricia Rodríguez-Shabanna en el Centro de Folclore, Programación Cultural de Rincón de la Victoria 2025",
-        "expediente": "3706/25",
-        "importe": 363.0,
-        "area": "Cultura",
-        "tipo_contrato_limpio": "Servicio"
-      },
-      {
-        "fecha_adjudicacion": "2025-04-11T00:00:00",
-        "objeto": "Actuación de Patricia Rodríguez-Alejandro Flores en el Centro de Folclore, Programación Cultural de Rincón de la Victoria 2025",
-        "expediente": "3706/25",
-        "importe": 580.8,
-        "area": "Cultura",
-        "tipo_contrato_limpio": "Servicio"
-      },
-      {
-        "fecha_adjudicacion": "2025-04-11T00:00:00",
-        "objeto": "Actuación de Patricia Rodríguez en el Centro de Folclore, Programación Cultural de Rincón de la Victoria 2025",
-        "expediente": "3706/25",
-        "importe": 242.0,
-        "area": "Cultura",
-        "tipo_contrato_limpio": "Servicio"
-      },
-      {
-        "fecha_adjudicacion": "2025-04-11T00:00:00",
-        "objeto": "Actuación de Inma Montalvo en el Centro de Folclore, Programación Cultural de Rincón de la Victoria 2025",
-        "expediente": "3706/25",
-        "importe": 484.0,
-        "area": "Cultura",
-        "tipo_contrato_limpio": "Servicio"
-      },
-      {
-        "fecha_adjudicacion": "2025-03-27T00:00:00",
-        "objeto": "Proyecto de la Escuela a la Escena con representación de :\"Ellas son el 27\", \"No hay burlas con el amor\" y \"Hamlet ensayo en la tormenta\"",
-        "expediente": "3706/25",
-        "importe": 3630.0,
-        "area": "Cultura",
-        "tipo_contrato_limpio": "Servicio"
-      },
-      {
-        "fecha_adjudicacion": "2024-07-05T00:00:00",
-        "objeto": "Decoración de graffiti del centro de Día Gerardo López",
-        "expediente": "7154/24",
-        "importe": 847.0,
-        "area": "Bienestar Social",
-        "tipo_contrato_limpio": "Servicio"
-      },
-      {
-        "fecha_adjudicacion": "2024-02-26T00:00:00",
-        "objeto": "Representación teatral de la obra el Sí de las Niñas",
-        "expediente": "1446/24",
-        "importe": 3267.0,
-        "area": "Bienestar Social",
-        "tipo_contrato_limpio": "Servicio"
-      },
-      {
-        "fecha_adjudicacion": "2024-02-14T00:00:00",
-        "objeto": "Representación de obra de teatro Julio César para celebrar el 50ª Aniversario de la Cueva del Tesoro",
-        "expediente": "1797/24",
-        "importe": 2710.4,
-        "area": "Cueva del Tesoro",
-        "tipo_contrato_limpio": "Servicio"
-      },
-      {
-        "fecha_adjudicacion": "2024-01-23T00:00:00",
-        "objeto": "Visitas temáticas y teatralizadas para ampliar la oferta de la Cueva del Tesoro",
-        "expediente": "31/24",
-        "importe": 18143.95,
-        "area": "Cueva del Tesoro",
-        "tipo_contrato_limpio": "Servicio"
-      },
-      {
-        "fecha_adjudicacion": "2024-01-17T00:00:00",
-        "objeto": "Puesta en escena teatralizada sobre la Cueva del Tesoro en Fitur",
-        "expediente": "17580/23",
-        "importe": 3303.3,
-        "area": "Turismo",
-        "tipo_contrato_limpio": "Servicio"
-      },
-      {
-        "fecha_adjudicacion": "2023-12-14T00:00:00",
-        "objeto": "Pasacalles Magos, Circo, Fantasía en cabalgata de RRMM",
-        "expediente": "16385/23",
-        "importe": 5571.88,
-        "area": "Ferias y Fiestas",
-        "tipo_contrato_limpio": "Servicio"
-      },
-      {
-        "fecha_adjudicacion": "2023-11-15T00:00:00",
-        "objeto": "Obra de teatro con motivo del Día Internacional para la Eliminación de la Violencia de Género",
-        "expediente": "16138/23",
-        "importe": 1815.0,
-        "area": "Bienestar Social",
-        "tipo_contrato_limpio": "Servicio"
-      },
-      {
-        "fecha_adjudicacion": "2023-03-22T00:00:00",
-        "objeto": "Representación del espectáculo Ellas de Oro a cargo de la compañía La Líquida Teatro",
-        "expediente": "2383/23",
-        "importe": 2662.0,
-        "area": "Cultura",
-        "tipo_contrato_limpio": "Servicio"
-      },
-      {
-        "fecha_adjudicacion": "2023-03-14T00:00:00",
-        "objeto": "Representación del espectáculo La Vida Divina a cargo de la compaía TyT Creaciones",
-        "expediente": "2383/23",
-        "importe": 1815.0,
-        "area": "Cultura",
-        "tipo_contrato_limpio": "Servicio"
-      },
-      {
-        "fecha_adjudicacion": "2023-02-16T00:00:00",
-        "objeto": "Representación del espectáculo Inés de Ulloa",
-        "expediente": "2383/23",
-        "importe": 1815.0,
-        "area": "Cultura",
-        "tipo_contrato_limpio": "Servicio"
-      },
-      {
-        "fecha_adjudicacion": "2023-02-16T00:00:00",
-        "objeto": "Representación del espectáculo Aguirre a cargo de la compañía T y T Creaciones",
-        "expediente": "2383/23",
-        "importe": 3630.0,
-        "area": "Cultura",
-        "tipo_contrato_limpio": "Servicio"
-      },
-      {
-        "fecha_adjudicacion": "2023-01-20T00:00:00",
-        "objeto": "Vistas temáticas y teatralizadas para ampliar la oferta y atraer a todo tipo de público a la Cueva del Tesoro",
-        "expediente": "44/23",
-        "importe": 18089.5,
-        "area": "Cueva del Tesoro",
-        "tipo_contrato_limpio": "Servicio"
-      },
-      {
-        "fecha_adjudicacion": null,
-        "objeto": "PROYECTO EDUCATIVO TEATRO DE MUJERES",
-        "expediente": "4457/22",
-        "importe": 889.35,
-        "area": null,
-        "tipo_contrato_limpio": "Servicio"
-      },
-      {
-        "fecha_adjudicacion": null,
-        "objeto": "ESPECTÁCULO SOBREVIVIRÉ DE CARMEN MARQUEZ EN EL CENTRO DE FOLCLORE DE BENAGALBÓN",
-        "expediente": "5282/22",
-        "importe": 1028.5,
-        "area": null,
-        "tipo_contrato_limpio": "Servicio"
-      },
-      {
-        "fecha_adjudicacion": null,
-        "objeto": "REPRESENTACIÓN DE LA OBRA DE TEATRO EL TIEMPO NO TIENE NADA QUE VER EN EL II FESTIVAL DE TEATRO NOCTILUCA 2022",
-        "expediente": "7785/22",
-        "importe": 847.0,
-        "area": null,
-        "tipo_contrato_limpio": "Servicio"
-      },
-      {
-        "fecha_adjudicacion": null,
-        "objeto": "ACTUACIÓN DEL GRUPO MUSICAL MUELLE 6",
-        "expediente": "9367/22",
-        "importe": 605.0,
-        "area": null,
-        "tipo_contrato_limpio": "Servicio"
-      },
-      {
-        "fecha_adjudicacion": null,
-        "objeto": "REPRESENTACIÓN DEL ESPECTÁCULO MUSEUM: LA HISTORIA DEL ARTE PARA NIÑOS Y NIÑAS EN EL FESTIVAL DE TEATRO FAMILIAR",
-        "expediente": "12309/22",
-        "importe": 1936.0,
-        "area": null,
-        "tipo_contrato_limpio": "Servicio"
-      },
-      {
-        "fecha_adjudicacion": null,
-        "objeto": "Representación teatral matinal el Sí de las Niñas",
-        "expediente": "1446/24",
-        "importe": 904.5,
-        "area": "Bienestar Social",
-        "tipo_contrato_limpio": "Servicio"
-      }
-    ],
-    "sector": "Actividades de artes escénicas",
-    "sector_cnae": "9020",
-    "fecha_constitucion": "2022",
-    "estado_registral": "ACTIVA"
-  },
-  {
     "cif": "B92202852",
     "nombre": "Suministros de Hostelería El Gato, S.L.",
     "direccion": "Avda. del Mediterráneo, 203-i, 29730 Rincón de la Victoria (Málaga)",
     "tipo_entidad": "SL",
     "tipo_id": "CIF",
-    "total_importe": 88663.54000000001,
-    "num_contratos": 63,
+    "total_importe": 88829.83000000002,
+    "num_contratos": 64,
     "contratos": [
       {
         "fecha_adjudicacion": "2026-09-22T00:00:00",
@@ -20573,6 +20334,14 @@
       },
       {
         "fecha_adjudicacion": null,
+        "objeto": "POLOS DE MANGA CORTA, PANTALONES MULTIBOLSILLOS, PARKA, POLOS MANGAS LARGAS PARA EL PERSONAL DE MEDIO AMBIENTE",
+        "expediente": "876/22",
+        "importe": 166.29,
+        "area": null,
+        "tipo_contrato_limpio": "Suministro"
+      },
+      {
+        "fecha_adjudicacion": null,
         "objeto": "40 CAJAS DE BOLSAS DE BASURAS DE 90X115 Y 30 CAJAS DE BOLSAS DE BASURA 85X105",
         "expediente": "853/22",
         "importe": 3509.36,
@@ -20735,6 +20504,261 @@
     "sector": "Comercio al por mayor de productos de perfumería y cosmética",
     "sector_cnae": "4645",
     "fecha_constitucion": "2001",
+    "estado_registral": "ACTIVA"
+  },
+  {
+    "cif": "B09887928",
+    "nombre": "Meta Producciones Escénicas, S.L.",
+    "direccion": "C/ Marqués de la Sonora, 20, 29738 Torre de Benagalbón (Málaga)",
+    "tipo_entidad": "SL",
+    "tipo_id": "CIF",
+    "total_importe": 88732.18,
+    "num_contratos": 30,
+    "contratos": [
+      {
+        "fecha_adjudicacion": "2026-09-25T00:00:00",
+        "objeto": "Representación obra \"Podrías ser tú\" en IES Bezmiliana, Día Mundial de la Salud Mental",
+        "expediente": "013883/26",
+        "importe": 3025.0,
+        "area": "Bienestar Social",
+        "tipo_contrato_limpio": "Servicio"
+      },
+      {
+        "fecha_adjudicacion": "2026-04-10T00:00:00",
+        "objeto": "Representación de la obra \"Hambre\", Programación Proyecto \"De la Escuela al Teatro\"",
+        "expediente": "01333/26",
+        "importe": 2843.5,
+        "area": "Cultura",
+        "tipo_contrato_limpio": "Servicio"
+      },
+      {
+        "fecha_adjudicacion": "2025-12-03T00:00:00",
+        "objeto": "Actuación del Grupo Musical Sótano Sur en el Parque Infantil de la Torre con motivo de la Programación de Navidad",
+        "expediente": "11813/25",
+        "importe": 3267.0,
+        "area": "Ferias y Fiestas",
+        "tipo_contrato_limpio": "Servicio"
+      },
+      {
+        "fecha_adjudicacion": "2025-11-10T00:00:00",
+        "objeto": "Representación obra \"Manuela, la Koala\", Programación Navidad 2025",
+        "expediente": "3706/25",
+        "importe": 1210.0,
+        "area": "Cultura",
+        "tipo_contrato_limpio": "Servicio"
+      },
+      {
+        "fecha_adjudicacion": "2025-10-21T00:00:00",
+        "objeto": "Escape Room, Programación\" Día Internacional de las Bibliotecas\"",
+        "expediente": "12263/25",
+        "importe": 1815.0,
+        "area": "Cultura",
+        "tipo_contrato_limpio": "Servicio"
+      },
+      {
+        "fecha_adjudicacion": "2025-10-17T00:00:00",
+        "objeto": "Representación teatral Obra \"La Linterna de Jack\"",
+        "expediente": "3706/25",
+        "importe": 1028.5,
+        "area": "Cultura",
+        "tipo_contrato_limpio": "Servicio"
+      },
+      {
+        "fecha_adjudicacion": "2025-04-11T00:00:00",
+        "objeto": "Actuación de Mónica Tapiador en el Centro de Folclore, Programació Cultural de Rincón de la Victoria 2025",
+        "expediente": "3706/25",
+        "importe": 363.0,
+        "area": "Cultura",
+        "tipo_contrato_limpio": "Servicio"
+      },
+      {
+        "fecha_adjudicacion": "2025-04-11T00:00:00",
+        "objeto": "Actuación de Patricia Rodríguez-Shabanna en el Centro de Folclore, Programación Cultural de Rincón de la Victoria 2025",
+        "expediente": "3706/25",
+        "importe": 363.0,
+        "area": "Cultura",
+        "tipo_contrato_limpio": "Servicio"
+      },
+      {
+        "fecha_adjudicacion": "2025-04-11T00:00:00",
+        "objeto": "Actuación de Patricia Rodríguez-Alejandro Flores en el Centro de Folclore, Programación Cultural de Rincón de la Victoria 2025",
+        "expediente": "3706/25",
+        "importe": 580.8,
+        "area": "Cultura",
+        "tipo_contrato_limpio": "Servicio"
+      },
+      {
+        "fecha_adjudicacion": "2025-04-11T00:00:00",
+        "objeto": "Actuación de Patricia Rodríguez en el Centro de Folclore, Programación Cultural de Rincón de la Victoria 2025",
+        "expediente": "3706/25",
+        "importe": 242.0,
+        "area": "Cultura",
+        "tipo_contrato_limpio": "Servicio"
+      },
+      {
+        "fecha_adjudicacion": "2025-04-11T00:00:00",
+        "objeto": "Actuación de Inma Montalvo en el Centro de Folclore, Programación Cultural de Rincón de la Victoria 2025",
+        "expediente": "3706/25",
+        "importe": 484.0,
+        "area": "Cultura",
+        "tipo_contrato_limpio": "Servicio"
+      },
+      {
+        "fecha_adjudicacion": "2025-03-27T00:00:00",
+        "objeto": "Proyecto de la Escuela a la Escena con representación de :\"Ellas son el 27\", \"No hay burlas con el amor\" y \"Hamlet ensayo en la tormenta\"",
+        "expediente": "3706/25",
+        "importe": 3630.0,
+        "area": "Cultura",
+        "tipo_contrato_limpio": "Servicio"
+      },
+      {
+        "fecha_adjudicacion": "2024-07-05T00:00:00",
+        "objeto": "Decoración de graffiti del centro de Día Gerardo López",
+        "expediente": "7154/24",
+        "importe": 847.0,
+        "area": "Bienestar Social",
+        "tipo_contrato_limpio": "Servicio"
+      },
+      {
+        "fecha_adjudicacion": "2024-02-26T00:00:00",
+        "objeto": "Representación teatral de la obra el Sí de las Niñas",
+        "expediente": "1446/24",
+        "importe": 3267.0,
+        "area": "Bienestar Social",
+        "tipo_contrato_limpio": "Servicio"
+      },
+      {
+        "fecha_adjudicacion": "2024-02-14T00:00:00",
+        "objeto": "Representación de obra de teatro Julio César para celebrar el 50ª Aniversario de la Cueva del Tesoro",
+        "expediente": "1797/24",
+        "importe": 2710.4,
+        "area": "Cueva del Tesoro",
+        "tipo_contrato_limpio": "Servicio"
+      },
+      {
+        "fecha_adjudicacion": "2024-01-23T00:00:00",
+        "objeto": "Visitas temáticas y teatralizadas para ampliar la oferta de la Cueva del Tesoro",
+        "expediente": "31/24",
+        "importe": 18143.95,
+        "area": "Cueva del Tesoro",
+        "tipo_contrato_limpio": "Servicio"
+      },
+      {
+        "fecha_adjudicacion": "2024-01-17T00:00:00",
+        "objeto": "Puesta en escena teatralizada sobre la Cueva del Tesoro en Fitur",
+        "expediente": "17580/23",
+        "importe": 3303.3,
+        "area": "Turismo",
+        "tipo_contrato_limpio": "Servicio"
+      },
+      {
+        "fecha_adjudicacion": "2023-12-14T00:00:00",
+        "objeto": "Pasacalles Magos, Circo, Fantasía en cabalgata de RRMM",
+        "expediente": "16385/23",
+        "importe": 5571.88,
+        "area": "Ferias y Fiestas",
+        "tipo_contrato_limpio": "Servicio"
+      },
+      {
+        "fecha_adjudicacion": "2023-11-15T00:00:00",
+        "objeto": "Obra de teatro con motivo del Día Internacional para la Eliminación de la Violencia de Género",
+        "expediente": "16138/23",
+        "importe": 1815.0,
+        "area": "Bienestar Social",
+        "tipo_contrato_limpio": "Servicio"
+      },
+      {
+        "fecha_adjudicacion": "2023-03-22T00:00:00",
+        "objeto": "Representación del espectáculo Ellas de Oro a cargo de la compañía La Líquida Teatro",
+        "expediente": "2383/23",
+        "importe": 2662.0,
+        "area": "Cultura",
+        "tipo_contrato_limpio": "Servicio"
+      },
+      {
+        "fecha_adjudicacion": "2023-03-14T00:00:00",
+        "objeto": "Representación del espectáculo La Vida Divina a cargo de la compaía TyT Creaciones",
+        "expediente": "2383/23",
+        "importe": 1815.0,
+        "area": "Cultura",
+        "tipo_contrato_limpio": "Servicio"
+      },
+      {
+        "fecha_adjudicacion": "2023-02-16T00:00:00",
+        "objeto": "Representación del espectáculo Inés de Ulloa",
+        "expediente": "2383/23",
+        "importe": 1815.0,
+        "area": "Cultura",
+        "tipo_contrato_limpio": "Servicio"
+      },
+      {
+        "fecha_adjudicacion": "2023-02-16T00:00:00",
+        "objeto": "Representación del espectáculo Aguirre a cargo de la compañía T y T Creaciones",
+        "expediente": "2383/23",
+        "importe": 3630.0,
+        "area": "Cultura",
+        "tipo_contrato_limpio": "Servicio"
+      },
+      {
+        "fecha_adjudicacion": "2023-01-20T00:00:00",
+        "objeto": "Vistas temáticas y teatralizadas para ampliar la oferta y atraer a todo tipo de público a la Cueva del Tesoro",
+        "expediente": "44/23",
+        "importe": 18089.5,
+        "area": "Cueva del Tesoro",
+        "tipo_contrato_limpio": "Servicio"
+      },
+      {
+        "fecha_adjudicacion": null,
+        "objeto": "PROYECTO EDUCATIVO TEATRO DE MUJERES",
+        "expediente": "4457/22",
+        "importe": 889.35,
+        "area": null,
+        "tipo_contrato_limpio": "Servicio"
+      },
+      {
+        "fecha_adjudicacion": null,
+        "objeto": "ESPECTÁCULO SOBREVIVIRÉ DE CARMEN MARQUEZ EN EL CENTRO DE FOLCLORE DE BENAGALBÓN",
+        "expediente": "5282/22",
+        "importe": 1028.5,
+        "area": null,
+        "tipo_contrato_limpio": "Servicio"
+      },
+      {
+        "fecha_adjudicacion": null,
+        "objeto": "REPRESENTACIÓN DE LA OBRA DE TEATRO EL TIEMPO NO TIENE NADA QUE VER EN EL II FESTIVAL DE TEATRO NOCTILUCA 2022",
+        "expediente": "7785/22",
+        "importe": 847.0,
+        "area": null,
+        "tipo_contrato_limpio": "Servicio"
+      },
+      {
+        "fecha_adjudicacion": null,
+        "objeto": "ACTUACIÓN DEL GRUPO MUSICAL MUELLE 6",
+        "expediente": "9367/22",
+        "importe": 605.0,
+        "area": null,
+        "tipo_contrato_limpio": "Servicio"
+      },
+      {
+        "fecha_adjudicacion": null,
+        "objeto": "REPRESENTACIÓN DEL ESPECTÁCULO MUSEUM: LA HISTORIA DEL ARTE PARA NIÑOS Y NIÑAS EN EL FESTIVAL DE TEATRO FAMILIAR",
+        "expediente": "12309/22",
+        "importe": 1936.0,
+        "area": null,
+        "tipo_contrato_limpio": "Servicio"
+      },
+      {
+        "fecha_adjudicacion": null,
+        "objeto": "Representación teatral matinal el Sí de las Niñas",
+        "expediente": "1446/24",
+        "importe": 904.5,
+        "area": "Bienestar Social",
+        "tipo_contrato_limpio": "Servicio"
+      }
+    ],
+    "sector": "Actividades de artes escénicas",
+    "sector_cnae": "9020",
+    "fecha_constitucion": "2022",
     "estado_registral": "ACTIVA"
   },
   {
@@ -43602,6 +43626,93 @@
     "estado_registral": null
   },
   {
+    "cif": "B67515817",
+    "nombre": "ARTISTAMENTE S.L",
+    "direccion": "C/ Bolivia, 239, 08020 Barcelona",
+    "tipo_entidad": "SL",
+    "tipo_id": "CIF",
+    "total_importe": 14251.380000000001,
+    "num_contratos": 9,
+    "contratos": [
+      {
+        "fecha_adjudicacion": "2025-08-25T00:00:00",
+        "objeto": "Actuacion de la ganadora del Concurso de Copla In Memoriam Marifé de Triana 2025",
+        "expediente": "5681/25",
+        "importe": 605.0,
+        "area": "Ferias y Fiestas",
+        "tipo_contrato_limpio": "Servicio"
+      },
+      {
+        "fecha_adjudicacion": "2025-03-17T00:00:00",
+        "objeto": "Actuación de violinista en evento networking que tendrá lugar en la Sala Las Musas",
+        "expediente": "00427/25",
+        "importe": 242.0,
+        "area": "Comercio",
+        "tipo_contrato_limpio": "Servicio"
+      },
+      {
+        "fecha_adjudicacion": "2025-01-24T00:00:00",
+        "objeto": "Actuación musical del Grupo Alejados en la Feria de Benagalbón 2025",
+        "expediente": "00112/25",
+        "importe": 1936.0,
+        "area": "Ferias y Fiestas",
+        "tipo_contrato_limpio": "Servicio"
+      },
+      {
+        "fecha_adjudicacion": "2024-12-12T00:00:00",
+        "objeto": "Actuación de Raquel Pelayo Caro, como vocalista, y de Juanma Nieto, como percusionista, en el Concierto \"Raquel Pelayo Quintet\", en Casa Fuerte Bezmiliana",
+        "expediente": "11195/24",
+        "importe": 677.6,
+        "area": "Ferias y Fiestas",
+        "tipo_contrato_limpio": "Servicio"
+      },
+      {
+        "fecha_adjudicacion": "2024-11-28T00:00:00",
+        "objeto": "Espectáculo de Navidad \"Ven a Vivir la Navidad\" a cargo del Grupo Ortigosa",
+        "expediente": "11195/24",
+        "importe": 4840.0,
+        "area": "Ferias y Fiestas",
+        "tipo_contrato_limpio": "Servicio"
+      },
+      {
+        "fecha_adjudicacion": "2024-11-22T00:00:00",
+        "objeto": "Actuación \"Comando Banderas\" en Pza. Constitución, Campaña \"Consume en el comercio local\"",
+        "expediente": "13682/24",
+        "importe": 2541.0,
+        "area": "Comercio",
+        "tipo_contrato_limpio": "Servicio"
+      },
+      {
+        "fecha_adjudicacion": "2024-04-17T00:00:00",
+        "objeto": "Espéctaculo Cabaret cinco estrellas con motivo del Día Internacional del Circo en Plaza Pepe El Boticario",
+        "expediente": "4709/24",
+        "importe": 1815.0,
+        "area": "Cultura",
+        "tipo_contrato_limpio": "Servicio"
+      },
+      {
+        "fecha_adjudicacion": null,
+        "objeto": "ACTUACIÓN DE MARÍA CORTÉS CON MOTIVO DEL DÍA INTERNACIONAL DEL PUEBLO GITANO",
+        "expediente": "3302/22",
+        "importe": 726.0,
+        "area": null,
+        "tipo_contrato_limpio": "Servicio"
+      },
+      {
+        "fecha_adjudicacion": null,
+        "objeto": "ACTUACIÓN MUSICAL EN EL PATIO DEL AYUNTAMIENTO CON MOTIVO DEL 187 ANIV DE LA CONSTITUCIÓN DEL PRIMER AYTO DEL MUNICIPIO",
+        "expediente": "11406/22",
+        "importe": 868.78,
+        "area": null,
+        "tipo_contrato_limpio": "Servicio"
+      }
+    ],
+    "sector": null,
+    "sector_cnae": null,
+    "fecha_constitucion": "2019",
+    "estado_registral": "ACTIVA"
+  },
+  {
     "cif": "B06940217",
     "nombre": "WHATSON SOLUTIONS SL",
     "direccion": "C/ Juan Martínez Montañez, 3, 1B. Málaga",
@@ -44124,85 +44235,6 @@
         "tipo_contrato_limpio": "Suministro"
       }
     ]
-  },
-  {
-    "cif": "B67515817",
-    "nombre": "ARTISTAMENTE S.L",
-    "direccion": "C/ Bolivia, 239, 08020 Barcelona",
-    "tipo_entidad": "SL",
-    "tipo_id": "CIF",
-    "total_importe": 13382.6,
-    "num_contratos": 8,
-    "contratos": [
-      {
-        "fecha_adjudicacion": "2025-08-25T00:00:00",
-        "objeto": "Actuacion de la ganadora del Concurso de Copla In Memoriam Marifé de Triana 2025",
-        "expediente": "5681/25",
-        "importe": 605.0,
-        "area": "Ferias y Fiestas",
-        "tipo_contrato_limpio": "Servicio"
-      },
-      {
-        "fecha_adjudicacion": "2025-03-17T00:00:00",
-        "objeto": "Actuación de violinista en evento networking que tendrá lugar en la Sala Las Musas",
-        "expediente": "00427/25",
-        "importe": 242.0,
-        "area": "Comercio",
-        "tipo_contrato_limpio": "Servicio"
-      },
-      {
-        "fecha_adjudicacion": "2025-01-24T00:00:00",
-        "objeto": "Actuación musical del Grupo Alejados en la Feria de Benagalbón 2025",
-        "expediente": "00112/25",
-        "importe": 1936.0,
-        "area": "Ferias y Fiestas",
-        "tipo_contrato_limpio": "Servicio"
-      },
-      {
-        "fecha_adjudicacion": "2024-12-12T00:00:00",
-        "objeto": "Actuación de Raquel Pelayo Caro, como vocalista, y de Juanma Nieto, como percusionista, en el Concierto \"Raquel Pelayo Quintet\", en Casa Fuerte Bezmiliana",
-        "expediente": "11195/24",
-        "importe": 677.6,
-        "area": "Ferias y Fiestas",
-        "tipo_contrato_limpio": "Servicio"
-      },
-      {
-        "fecha_adjudicacion": "2024-11-28T00:00:00",
-        "objeto": "Espectáculo de Navidad \"Ven a Vivir la Navidad\" a cargo del Grupo Ortigosa",
-        "expediente": "11195/24",
-        "importe": 4840.0,
-        "area": "Ferias y Fiestas",
-        "tipo_contrato_limpio": "Servicio"
-      },
-      {
-        "fecha_adjudicacion": "2024-11-22T00:00:00",
-        "objeto": "Actuación \"Comando Banderas\" en Pza. Constitución, Campaña \"Consume en el comercio local\"",
-        "expediente": "13682/24",
-        "importe": 2541.0,
-        "area": "Comercio",
-        "tipo_contrato_limpio": "Servicio"
-      },
-      {
-        "fecha_adjudicacion": "2024-04-17T00:00:00",
-        "objeto": "Espéctaculo Cabaret cinco estrellas con motivo del Día Internacional del Circo en Plaza Pepe El Boticario",
-        "expediente": "4709/24",
-        "importe": 1815.0,
-        "area": "Cultura",
-        "tipo_contrato_limpio": "Servicio"
-      },
-      {
-        "fecha_adjudicacion": null,
-        "objeto": "ACTUACIÓN DE MARÍA CORTÉS CON MOTIVO DEL DÍA INTERNACIONAL DEL PUEBLO GITANO",
-        "expediente": "3302/22",
-        "importe": 726.0,
-        "area": null,
-        "tipo_contrato_limpio": "Servicio"
-      }
-    ],
-    "sector": null,
-    "sector_cnae": null,
-    "fecha_constitucion": "2019",
-    "estado_registral": "ACTIVA"
   },
   {
     "cif": "V93721587",
@@ -50404,6 +50436,81 @@
     ]
   },
   {
+    "cif": "G41036047",
+    "nombre": "Real Federación Andaluza de Fútbol",
+    "direccion": "C/ Tomás Pérez, 57, 41000 Sevilla",
+    "tipo_entidad": "Asociación",
+    "tipo_id": "CIF",
+    "total_importe": 7636.1,
+    "num_contratos": 8,
+    "contratos": [
+      {
+        "fecha_adjudicacion": "2026-05-08T00:00:00",
+        "objeto": "Organización y gestión Liga Educativa Fútbol 7 de la Diputación Provincial de Málaga, Temporada 2025/2026",
+        "expediente": "10651/25",
+        "importe": 320.0,
+        "area": "Deportes (APAL)",
+        "tipo_contrato_limpio": "Servicio"
+      },
+      {
+        "fecha_adjudicacion": "2025-10-31T00:00:00",
+        "objeto": "Gestión Licencias Federativas Escuela Municipal de Fútbol 7, Temporada 2025/2026",
+        "expediente": "12837/25",
+        "importe": 1210.5,
+        "area": "Deportes (APAL)",
+        "tipo_contrato_limpio": "Servicio"
+      },
+      {
+        "fecha_adjudicacion": "2025-04-07T00:00:00",
+        "objeto": "V Circuíto Provincial de Fútbol Sala 2025",
+        "expediente": "02486/25",
+        "importe": 400.0,
+        "area": "Deportes (APAL)",
+        "tipo_contrato_limpio": "Servicio"
+      },
+      {
+        "fecha_adjudicacion": "2024-10-31T00:00:00",
+        "objeto": "Gestión de Licencias Federativas de la Escuela de Fútbol 7, para la temporada 2024/2025",
+        "expediente": "12831/24",
+        "importe": 1083.6,
+        "area": "Deportes (APAL)",
+        "tipo_contrato_limpio": "Servicio"
+      },
+      {
+        "fecha_adjudicacion": "2024-10-31T00:00:00",
+        "objeto": "Organización y gestión de la Liga Educativa de Fútbol 7, Diputación Provincial, Temporada 2024/2025",
+        "expediente": "12163/24",
+        "importe": 320.0,
+        "area": "Deportes (APAL)",
+        "tipo_contrato_limpio": "Servicio"
+      },
+      {
+        "fecha_adjudicacion": "2024-08-08T00:00:00",
+        "objeto": "IV Circuito Provincial de Fútbol Sala 2024",
+        "expediente": "15965/23",
+        "importe": 850.0,
+        "area": "Deportes (APAL)",
+        "tipo_contrato_limpio": "Servicio"
+      },
+      {
+        "fecha_adjudicacion": null,
+        "objeto": "ORGANIZACIÓN Y GESTIÓN DEL CAMPEONATO DE ANDALUCÍA ALEVINES 2022 EN CAMPO DE FUTBOL FCO ROMERO",
+        "expediente": "9816/22",
+        "importe": 3025.0,
+        "area": "Deportes (APAL)",
+        "tipo_contrato_limpio": "Servicio"
+      },
+      {
+        "fecha_adjudicacion": null,
+        "objeto": "GESTIÓN DE LOS DERECHOS DE INSCRIPCIÓN EN LIGA FEDERADA DE LOS EQUIPOS SENIOR Y JUVENIL DE FÚTBOL SALA 2022/2023",
+        "expediente": "12524/22",
+        "importe": 427.0,
+        "area": "Deportes (APAL)",
+        "tipo_contrato_limpio": "Servicio"
+      }
+    ]
+  },
+  {
     "cif": "G29571858",
     "nombre": "Asociación de Comerciantes y Empresarios de Rincón de la Victoria",
     "direccion": "C/ Poeta Manuel Alcántra, Cjto. Rincón de Sidonia, 4 y 5, 29730 Rincón de la Victoria (Málaga)",
@@ -51047,73 +51154,6 @@
         "expediente": "5608/24",
         "importe": 7257.04,
         "area": "Cueva del Tesoro",
-        "tipo_contrato_limpio": "Servicio"
-      }
-    ]
-  },
-  {
-    "cif": "G41036047",
-    "nombre": "Real Federación Andaluza de Fútbol",
-    "direccion": "C/ Tomás Pérez, 57, 41000 Sevilla",
-    "tipo_entidad": "Asociación",
-    "tipo_id": "CIF",
-    "total_importe": 7209.1,
-    "num_contratos": 7,
-    "contratos": [
-      {
-        "fecha_adjudicacion": "2026-05-08T00:00:00",
-        "objeto": "Organización y gestión Liga Educativa Fútbol 7 de la Diputación Provincial de Málaga, Temporada 2025/2026",
-        "expediente": "10651/25",
-        "importe": 320.0,
-        "area": "Deportes (APAL)",
-        "tipo_contrato_limpio": "Servicio"
-      },
-      {
-        "fecha_adjudicacion": "2025-10-31T00:00:00",
-        "objeto": "Gestión Licencias Federativas Escuela Municipal de Fútbol 7, Temporada 2025/2026",
-        "expediente": "12837/25",
-        "importe": 1210.5,
-        "area": "Deportes (APAL)",
-        "tipo_contrato_limpio": "Servicio"
-      },
-      {
-        "fecha_adjudicacion": "2025-04-07T00:00:00",
-        "objeto": "V Circuíto Provincial de Fútbol Sala 2025",
-        "expediente": "02486/25",
-        "importe": 400.0,
-        "area": "Deportes (APAL)",
-        "tipo_contrato_limpio": "Servicio"
-      },
-      {
-        "fecha_adjudicacion": "2024-10-31T00:00:00",
-        "objeto": "Gestión de Licencias Federativas de la Escuela de Fútbol 7, para la temporada 2024/2025",
-        "expediente": "12831/24",
-        "importe": 1083.6,
-        "area": "Deportes (APAL)",
-        "tipo_contrato_limpio": "Servicio"
-      },
-      {
-        "fecha_adjudicacion": "2024-10-31T00:00:00",
-        "objeto": "Organización y gestión de la Liga Educativa de Fútbol 7, Diputación Provincial, Temporada 2024/2025",
-        "expediente": "12163/24",
-        "importe": 320.0,
-        "area": "Deportes (APAL)",
-        "tipo_contrato_limpio": "Servicio"
-      },
-      {
-        "fecha_adjudicacion": "2024-08-08T00:00:00",
-        "objeto": "IV Circuito Provincial de Fútbol Sala 2024",
-        "expediente": "15965/23",
-        "importe": 850.0,
-        "area": "Deportes (APAL)",
-        "tipo_contrato_limpio": "Servicio"
-      },
-      {
-        "fecha_adjudicacion": null,
-        "objeto": "ORGANIZACIÓN Y GESTIÓN DEL CAMPEONATO DE ANDALUCÍA ALEVINES 2022 EN CAMPO DE FUTBOL FCO ROMERO",
-        "expediente": "9816/22",
-        "importe": 3025.0,
-        "area": "Deportes (APAL)",
         "tipo_contrato_limpio": "Servicio"
       }
     ]
